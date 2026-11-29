@@ -20153,3 +20153,26 @@ fluxcap
 tenetindustries
 tenet-industries
 horizontal
+
+# --- YC hiring companies ---
+talkable
+digibuildresilience
+digibuild-resilience
+networkocean
+elipai
+elip-ai
+elip
+10xdental
+10x-dental
+openspec
+corelayer
+sherpa
+elbicformerlykugelaudio
+elbic-formerly-kugelaudio
+elbic
+verdant
+agentcard
+agnostai
+agnost-ai
+agnost
+verdun
