@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-29T01:11:22.784306+00:00",
+  "generated_at": "2026-11-29T13:06:14.405053+00:00",
   "timezone": "America/Chicago",
-  "count": 30,
+  "count": 29,
   "jobs": [
     {
       "source": "greenhouse",
@@ -10,9 +10,9 @@
       "company": "reddit",
       "location": "Remote - United States",
       "url": "https://job-boards.greenhouse.io/reddit/jobs/8282760",
-      "posted_at": "2026-11-28T12:18:51+00:00",
-      "first_seen_at": "2026-11-29T01:01:29.795307+00:00",
-      "last_seen_at": "2026-11-29T01:11:22.777437+00:00",
+      "posted_at": "2026-11-29T04:14:26+00:00",
+      "first_seen_at": "2026-11-29T12:56:23.655336+00:00",
+      "last_seen_at": "2026-11-29T13:06:14.400833+00:00",
       "score": 3
     },
     {
@@ -22,21 +22,9 @@
       "company": "reddit",
       "location": "Remote - United States",
       "url": "https://job-boards.greenhouse.io/reddit/jobs/7330347",
-      "posted_at": "2026-11-28T12:18:51+00:00",
-      "first_seen_at": "2026-11-29T01:01:29.795307+00:00",
-      "last_seen_at": "2026-11-29T01:11:22.777437+00:00",
-      "score": 2
-    },
-    {
-      "source": "greenhouse",
-      "job_id": "8289345",
-      "title": "Principal Data Scientist, User Ecosystem",
-      "company": "reddit",
-      "location": "Remote - United States",
-      "url": "https://job-boards.greenhouse.io/reddit/jobs/8289345",
-      "posted_at": "2026-11-28T12:18:51+00:00",
-      "first_seen_at": "2026-11-29T01:01:29.795307+00:00",
-      "last_seen_at": "2026-11-29T01:11:22.777437+00:00",
+      "posted_at": "2026-11-29T04:14:26+00:00",
+      "first_seen_at": "2026-11-29T12:56:23.655336+00:00",
+      "last_seen_at": "2026-11-29T13:06:14.400833+00:00",
       "score": 2
     },
     {
@@ -46,9 +34,9 @@
       "company": "reddit",
       "location": "Remote - United States",
       "url": "https://job-boards.greenhouse.io/reddit/jobs/8282748",
-      "posted_at": "2026-11-28T12:18:51+00:00",
-      "first_seen_at": "2026-11-29T01:01:29.795307+00:00",
-      "last_seen_at": "2026-11-29T01:11:22.777437+00:00",
+      "posted_at": "2026-11-29T04:14:26+00:00",
+      "first_seen_at": "2026-11-29T12:56:23.655336+00:00",
+      "last_seen_at": "2026-11-29T13:06:14.400833+00:00",
       "score": 2
     },
     {
@@ -58,9 +46,21 @@
       "company": "reddit",
       "location": "Remote - United States",
       "url": "https://job-boards.greenhouse.io/reddit/jobs/8316086",
-      "posted_at": "2026-11-28T12:18:51+00:00",
-      "first_seen_at": "2026-11-29T01:01:29.795307+00:00",
-      "last_seen_at": "2026-11-29T01:11:22.777437+00:00",
+      "posted_at": "2026-11-29T04:14:26+00:00",
+      "first_seen_at": "2026-11-29T12:56:23.655336+00:00",
+      "last_seen_at": "2026-11-29T13:06:14.400833+00:00",
+      "score": 2
+    },
+    {
+      "source": "greenhouse",
+      "job_id": "8289345",
+      "title": "Principal Data Scientist, User Ecosystem",
+      "company": "reddit",
+      "location": "Remote - United States",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8289345",
+      "posted_at": "2026-11-29T04:14:25+00:00",
+      "first_seen_at": "2026-11-29T12:56:23.655336+00:00",
+      "last_seen_at": "2026-11-29T13:06:14.400833+00:00",
       "score": 2
     },
     {
@@ -70,9 +70,9 @@
       "company": "reddit",
       "location": "Remote - United States",
       "url": "https://job-boards.greenhouse.io/reddit/jobs/8368600",
-      "posted_at": "2026-11-28T12:18:50+00:00",
-      "first_seen_at": "2026-11-29T01:01:29.795307+00:00",
-      "last_seen_at": "2026-11-29T01:11:22.777437+00:00",
+      "posted_at": "2026-11-29T04:14:25+00:00",
+      "first_seen_at": "2026-11-29T12:56:23.655336+00:00",
+      "last_seen_at": "2026-11-29T13:06:14.400833+00:00",
       "score": 2
     },
     {
@@ -82,9 +82,9 @@
       "company": "reddit",
       "location": "Remote - United States",
       "url": "https://job-boards.greenhouse.io/reddit/jobs/8334138",
-      "posted_at": "2026-11-28T12:18:50+00:00",
-      "first_seen_at": "2026-11-29T01:01:29.795307+00:00",
-      "last_seen_at": "2026-11-29T01:11:22.777437+00:00",
+      "posted_at": "2026-11-29T04:14:25+00:00",
+      "first_seen_at": "2026-11-29T12:56:23.655336+00:00",
+      "last_seen_at": "2026-11-29T13:06:14.400833+00:00",
       "score": 2
     },
     {
@@ -94,9 +94,9 @@
       "company": "reddit",
       "location": "Remote - United States",
       "url": "https://job-boards.greenhouse.io/reddit/jobs/8029120",
-      "posted_at": "2026-11-28T12:18:49+00:00",
-      "first_seen_at": "2026-11-29T01:01:29.795307+00:00",
-      "last_seen_at": "2026-11-29T01:11:22.777437+00:00",
+      "posted_at": "2026-11-29T04:14:24+00:00",
+      "first_seen_at": "2026-11-29T12:56:23.655336+00:00",
+      "last_seen_at": "2026-11-29T13:06:14.400833+00:00",
       "score": 2
     },
     {
@@ -106,21 +106,9 @@
       "company": "reddit",
       "location": "Remote - United States",
       "url": "https://job-boards.greenhouse.io/reddit/jobs/7974605",
-      "posted_at": "2026-11-28T12:18:49+00:00",
-      "first_seen_at": "2026-11-29T01:01:29.795307+00:00",
-      "last_seen_at": "2026-11-29T01:11:22.777437+00:00",
-      "score": 2
-    },
-    {
-      "source": "greenhouse",
-      "job_id": "8072076",
-      "title": "Staff Data Scientist - Ads Measurement, Signals, Privacy",
-      "company": "reddit",
-      "location": "Remote - United States",
-      "url": "https://job-boards.greenhouse.io/reddit/jobs/8072076",
-      "posted_at": "2026-11-28T12:18:49+00:00",
-      "first_seen_at": "2026-11-29T01:01:29.795307+00:00",
-      "last_seen_at": "2026-11-29T01:11:22.777437+00:00",
+      "posted_at": "2026-11-29T04:14:24+00:00",
+      "first_seen_at": "2026-11-29T12:56:23.655336+00:00",
+      "last_seen_at": "2026-11-29T13:06:14.400833+00:00",
       "score": 2
     },
     {
@@ -130,21 +118,21 @@
       "company": "reddit",
       "location": "Remote - British Columbia, Canada",
       "url": "https://job-boards.greenhouse.io/reddit/jobs/8103609",
-      "posted_at": "2026-11-28T12:18:49+00:00",
-      "first_seen_at": "2026-11-29T01:01:29.795307+00:00",
-      "last_seen_at": "2026-11-29T01:11:22.777437+00:00",
+      "posted_at": "2026-11-29T04:14:24+00:00",
+      "first_seen_at": "2026-11-29T12:56:23.655336+00:00",
+      "last_seen_at": "2026-11-29T13:06:14.400833+00:00",
       "score": 2
     },
     {
       "source": "greenhouse",
-      "job_id": "7445240",
-      "title": "Staff Data Scientist, Marketing",
+      "job_id": "8072076",
+      "title": "Staff Data Scientist - Ads Measurement, Signals, Privacy",
       "company": "reddit",
       "location": "Remote - United States",
-      "url": "https://job-boards.greenhouse.io/reddit/jobs/7445240",
-      "posted_at": "2026-11-28T12:18:48+00:00",
-      "first_seen_at": "2026-11-29T01:01:29.795307+00:00",
-      "last_seen_at": "2026-11-29T01:11:22.777437+00:00",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8072076",
+      "posted_at": "2026-11-29T04:14:24+00:00",
+      "first_seen_at": "2026-11-29T12:56:23.655336+00:00",
+      "last_seen_at": "2026-11-29T13:06:14.400833+00:00",
       "score": 2
     },
     {
@@ -154,9 +142,21 @@
       "company": "reddit",
       "location": "Remote - Ontario, Canada",
       "url": "https://job-boards.greenhouse.io/reddit/jobs/7931000",
-      "posted_at": "2026-11-28T12:18:48+00:00",
-      "first_seen_at": "2026-11-29T01:01:29.795307+00:00",
-      "last_seen_at": "2026-11-29T01:11:22.777437+00:00",
+      "posted_at": "2026-11-29T04:14:24+00:00",
+      "first_seen_at": "2026-11-29T12:56:23.655336+00:00",
+      "last_seen_at": "2026-11-29T13:06:14.400833+00:00",
+      "score": 2
+    },
+    {
+      "source": "greenhouse",
+      "job_id": "7445240",
+      "title": "Staff Data Scientist, Marketing",
+      "company": "reddit",
+      "location": "Remote - United States",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/7445240",
+      "posted_at": "2026-11-29T04:14:24+00:00",
+      "first_seen_at": "2026-11-29T12:56:23.655336+00:00",
+      "last_seen_at": "2026-11-29T13:06:14.400833+00:00",
       "score": 2
     },
     {
@@ -166,9 +166,9 @@
       "company": "reddit",
       "location": "Remote - United States",
       "url": "https://job-boards.greenhouse.io/reddit/jobs/8250389",
-      "posted_at": "2026-11-28T12:18:48+00:00",
-      "first_seen_at": "2026-11-29T01:01:29.795307+00:00",
-      "last_seen_at": "2026-11-29T01:11:22.777437+00:00",
+      "posted_at": "2026-11-29T04:14:24+00:00",
+      "first_seen_at": "2026-11-29T12:56:23.655336+00:00",
+      "last_seen_at": "2026-11-29T13:06:14.400833+00:00",
       "score": 2
     },
     {
@@ -178,9 +178,9 @@
       "company": "reddit",
       "location": "Remote - United States",
       "url": "https://job-boards.greenhouse.io/reddit/jobs/8126946",
-      "posted_at": "2026-11-28T12:18:47+00:00",
-      "first_seen_at": "2026-11-29T01:01:29.795307+00:00",
-      "last_seen_at": "2026-11-29T01:11:22.777437+00:00",
+      "posted_at": "2026-11-29T04:14:23+00:00",
+      "first_seen_at": "2026-11-29T12:56:23.655336+00:00",
+      "last_seen_at": "2026-11-29T13:06:14.400833+00:00",
       "score": 2
     },
     {
@@ -190,21 +190,9 @@
       "company": "reddit",
       "location": "Remote - United States",
       "url": "https://job-boards.greenhouse.io/reddit/jobs/8157275",
-      "posted_at": "2026-11-28T12:18:47+00:00",
-      "first_seen_at": "2026-11-29T01:01:29.795307+00:00",
-      "last_seen_at": "2026-11-29T01:11:22.777437+00:00",
-      "score": 2
-    },
-    {
-      "source": "greenhouse",
-      "job_id": "7721787",
-      "title": "Staff Data Scientist, Ads",
-      "company": "reddit",
-      "location": "Remote - United States",
-      "url": "https://job-boards.greenhouse.io/reddit/jobs/7721787",
-      "posted_at": "2026-11-28T12:18:47+00:00",
-      "first_seen_at": "2026-11-29T01:01:29.795307+00:00",
-      "last_seen_at": "2026-11-29T01:11:22.777437+00:00",
+      "posted_at": "2026-11-29T04:14:23+00:00",
+      "first_seen_at": "2026-11-29T12:56:23.655336+00:00",
+      "last_seen_at": "2026-11-29T13:06:14.400833+00:00",
       "score": 2
     },
     {
@@ -214,9 +202,21 @@
       "company": "reddit",
       "location": "Remote - Ontario, Canada",
       "url": "https://job-boards.greenhouse.io/reddit/jobs/7721851",
-      "posted_at": "2026-11-28T12:18:47+00:00",
-      "first_seen_at": "2026-11-29T01:01:29.795307+00:00",
-      "last_seen_at": "2026-11-29T01:11:22.777437+00:00",
+      "posted_at": "2026-11-29T04:14:23+00:00",
+      "first_seen_at": "2026-11-29T12:56:23.655336+00:00",
+      "last_seen_at": "2026-11-29T13:06:14.400833+00:00",
+      "score": 2
+    },
+    {
+      "source": "greenhouse",
+      "job_id": "7721787",
+      "title": "Staff Data Scientist, Ads",
+      "company": "reddit",
+      "location": "Remote - United States",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/7721787",
+      "posted_at": "2026-11-29T04:14:23+00:00",
+      "first_seen_at": "2026-11-29T12:56:23.655336+00:00",
+      "last_seen_at": "2026-11-29T13:06:14.400833+00:00",
       "score": 2
     },
     {
@@ -226,9 +226,9 @@
       "company": "reddit",
       "location": "Remote - United States",
       "url": "https://job-boards.greenhouse.io/reddit/jobs/8178085",
-      "posted_at": "2026-11-28T12:18:47+00:00",
-      "first_seen_at": "2026-11-29T01:01:29.795307+00:00",
-      "last_seen_at": "2026-11-29T01:11:22.777437+00:00",
+      "posted_at": "2026-11-29T04:14:23+00:00",
+      "first_seen_at": "2026-11-29T12:56:23.655336+00:00",
+      "last_seen_at": "2026-11-29T13:06:14.400833+00:00",
       "score": 2
     },
     {
@@ -238,9 +238,9 @@
       "company": "reddit",
       "location": "Remote - United States",
       "url": "https://job-boards.greenhouse.io/reddit/jobs/8104403",
-      "posted_at": "2026-11-28T12:18:46+00:00",
-      "first_seen_at": "2026-11-29T01:01:29.795307+00:00",
-      "last_seen_at": "2026-11-29T01:11:22.777437+00:00",
+      "posted_at": "2026-11-29T04:14:22+00:00",
+      "first_seen_at": "2026-11-29T12:56:23.655336+00:00",
+      "last_seen_at": "2026-11-29T13:06:14.400833+00:00",
       "score": 2
     },
     {
@@ -251,8 +251,8 @@
       "location": "Remote, United Kingdom",
       "url": "https://job-boards.greenhouse.io/gitlab/jobs/8963786002",
       "posted_at": "2026-11-27T23:05:12+00:00",
-      "first_seen_at": "2026-11-29T01:01:38.244514+00:00",
-      "last_seen_at": "2026-11-29T01:11:22.777437+00:00",
+      "first_seen_at": "2026-11-29T12:56:20.079592+00:00",
+      "last_seen_at": "2026-11-29T13:06:14.400833+00:00",
       "score": 3
     },
     {
@@ -263,8 +263,8 @@
       "location": "United States",
       "url": "https://jobs.lever.co/kpler/e61ceaf6-c5b2-4eff-a38e-93922cc5d373",
       "posted_at": "2026-11-27T17:52:28.186000+00:00",
-      "first_seen_at": "2026-11-29T01:02:45.623162+00:00",
-      "last_seen_at": "2026-11-29T01:11:22.777437+00:00",
+      "first_seen_at": "2026-11-29T12:57:35.305173+00:00",
+      "last_seen_at": "2026-11-29T13:06:14.400833+00:00",
       "score": 1
     },
     {
@@ -275,8 +275,8 @@
       "location": "Remote - India",
       "url": "https://job-boards.greenhouse.io/twilio/jobs/8258593",
       "posted_at": "2026-11-27T15:28:23+00:00",
-      "first_seen_at": "2026-11-29T01:01:45.409136+00:00",
-      "last_seen_at": "2026-11-29T01:11:22.777437+00:00",
+      "first_seen_at": "2026-11-29T12:56:21.247906+00:00",
+      "last_seen_at": "2026-11-29T13:06:14.400833+00:00",
       "score": 2
     },
     {
@@ -287,8 +287,8 @@
       "location": "Remote - Ontario, Canada (DNU)",
       "url": "https://job-boards.greenhouse.io/twilio/jobs/8258589",
       "posted_at": "2026-11-27T15:28:17+00:00",
-      "first_seen_at": "2026-11-29T01:01:45.409136+00:00",
-      "last_seen_at": "2026-11-29T01:11:22.777437+00:00",
+      "first_seen_at": "2026-11-29T12:56:21.247906+00:00",
+      "last_seen_at": "2026-11-29T13:06:14.400833+00:00",
       "score": 2
     },
     {
@@ -299,8 +299,8 @@
       "location": "Remote - India",
       "url": "https://job-boards.greenhouse.io/twilio/jobs/8258587",
       "posted_at": "2026-11-27T15:28:07+00:00",
-      "first_seen_at": "2026-11-29T01:01:45.409136+00:00",
-      "last_seen_at": "2026-11-29T01:11:22.777437+00:00",
+      "first_seen_at": "2026-11-29T12:56:21.247906+00:00",
+      "last_seen_at": "2026-11-29T13:06:14.400833+00:00",
       "score": 3
     },
     {
@@ -311,8 +311,8 @@
       "location": "Remote - Ontario, Canada (DNU)",
       "url": "https://job-boards.greenhouse.io/twilio/jobs/8258581",
       "posted_at": "2026-11-27T15:27:11+00:00",
-      "first_seen_at": "2026-11-29T01:01:45.409136+00:00",
-      "last_seen_at": "2026-11-29T01:11:22.777437+00:00",
+      "first_seen_at": "2026-11-29T12:56:21.247906+00:00",
+      "last_seen_at": "2026-11-29T13:06:14.400833+00:00",
       "score": 2
     },
     {
@@ -323,8 +323,8 @@
       "location": "Remote - Ireland",
       "url": "https://job-boards.greenhouse.io/twilio/jobs/8393933",
       "posted_at": "2026-11-27T15:23:26+00:00",
-      "first_seen_at": "2026-11-29T01:01:45.409136+00:00",
-      "last_seen_at": "2026-11-29T01:11:22.777437+00:00",
+      "first_seen_at": "2026-11-29T12:56:21.247906+00:00",
+      "last_seen_at": "2026-11-29T13:06:14.400833+00:00",
       "score": 2
     },
     {
@@ -335,8 +335,8 @@
       "location": "Remote",
       "url": "https://remoteOK.com/remote-jobs/remote-senior-data-engineer-lemon-io-1138229",
       "posted_at": "2026-11-27T13:32:52+00:00",
-      "first_seen_at": "2026-11-29T01:02:50.484605+00:00",
-      "last_seen_at": "2026-11-29T01:11:22.777437+00:00",
+      "first_seen_at": "2026-11-29T12:57:39.398975+00:00",
+      "last_seen_at": "2026-11-29T13:06:14.400833+00:00",
       "score": 4
     },
     {
@@ -347,20 +347,8 @@
       "location": "Remote, Canada; Remote, United States",
       "url": "https://job-boards.greenhouse.io/gitlab/jobs/8922013002",
       "posted_at": "2026-11-27T00:42:26+00:00",
-      "first_seen_at": "2026-11-29T01:01:38.244514+00:00",
-      "last_seen_at": "2026-11-29T01:11:22.777437+00:00",
-      "score": 2
-    },
-    {
-      "source": "greenhouse",
-      "job_id": "8937275002",
-      "title": "Senior Threat Research Engineer, Security Factory: Threat Research",
-      "company": "gitlab",
-      "location": "Remote, Israel; Remote, Poland; Remote, United Kingdom",
-      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8937275002",
-      "posted_at": "2026-11-26T10:12:15+00:00",
-      "first_seen_at": "2026-11-29T01:01:38.244514+00:00",
-      "last_seen_at": "2026-11-29T01:11:22.777437+00:00",
+      "first_seen_at": "2026-11-29T12:56:20.079592+00:00",
+      "last_seen_at": "2026-11-29T13:06:14.400833+00:00",
       "score": 2
     }
   ]
