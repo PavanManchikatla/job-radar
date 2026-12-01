@@ -1,20 +1,8 @@
 {
-  "generated_at": "2026-11-30T20:57:14.212976+00:00",
+  "generated_at": "2026-12-01T14:25:06.486761+00:00",
   "timezone": "America/Chicago",
-  "count": 26,
+  "count": 31,
   "jobs": [
-    {
-      "source": "greenhouse",
-      "job_id": "8882465002",
-      "title": "Staff Data Scientist, Marketing Analytics",
-      "company": "chime",
-      "location": "San Francisco, CA, USA",
-      "url": "https://boards.greenhouse.io/chime/jobs/8882465002?gh_jid=8882465002",
-      "posted_at": "2026-11-30T20:04:20+00:00",
-      "first_seen_at": "2026-11-30T20:48:40.050016+00:00",
-      "last_seen_at": "2026-11-30T20:57:14.208715+00:00",
-      "score": 0
-    },
     {
       "source": "greenhouse",
       "job_id": "8941673002",
@@ -22,69 +10,21 @@
       "company": "chime",
       "location": "San Francisco, CA, USA",
       "url": "https://boards.greenhouse.io/chime/jobs/8941673002?gh_jid=8941673002",
-      "posted_at": "2026-11-30T20:04:20+00:00",
-      "first_seen_at": "2026-11-30T20:48:40.050016+00:00",
-      "last_seen_at": "2026-11-30T20:57:14.208715+00:00",
+      "posted_at": "2026-12-01T01:34:09+00:00",
+      "first_seen_at": "2026-12-01T14:16:20.704728+00:00",
+      "last_seen_at": "2026-12-01T14:25:06.482335+00:00",
       "score": 0
     },
     {
       "source": "greenhouse",
-      "job_id": "8569366002",
-      "title": "AI/ML Engineer",
-      "company": "chime",
-      "location": "Chicago, IL, USA; New York, NY, USA; San Francisco, CA, USA",
-      "url": "https://boards.greenhouse.io/chime/jobs/8569366002?gh_jid=8569366002",
-      "posted_at": "2026-11-30T20:04:19+00:00",
-      "first_seen_at": "2026-11-30T20:48:40.050016+00:00",
-      "last_seen_at": "2026-11-30T20:57:14.208715+00:00",
-      "score": 1
-    },
-    {
-      "source": "greenhouse",
-      "job_id": "8765690002",
-      "title": "Director, Data Engineering",
+      "job_id": "8882465002",
+      "title": "Staff Data Scientist, Marketing Analytics",
       "company": "chime",
       "location": "San Francisco, CA, USA",
-      "url": "https://boards.greenhouse.io/chime/jobs/8765690002?gh_jid=8765690002",
-      "posted_at": "2026-11-30T20:04:19+00:00",
-      "first_seen_at": "2026-11-30T20:48:40.050016+00:00",
-      "last_seen_at": "2026-11-30T20:57:14.208715+00:00",
-      "score": 1
-    },
-    {
-      "source": "greenhouse",
-      "job_id": "8765680002",
-      "title": "Director, Machine Learning Engineering",
-      "company": "chime",
-      "location": "San Francisco, CA, USA",
-      "url": "https://boards.greenhouse.io/chime/jobs/8765680002?gh_jid=8765680002",
-      "posted_at": "2026-11-30T20:04:19+00:00",
-      "first_seen_at": "2026-11-30T20:48:40.050016+00:00",
-      "last_seen_at": "2026-11-30T20:57:14.208715+00:00",
-      "score": 1
-    },
-    {
-      "source": "greenhouse",
-      "job_id": "8788322002",
-      "title": "Lead Data Scientist, Credit Risk",
-      "company": "chime",
-      "location": "Chicago, IL, USA; San Francisco, CA, USA",
-      "url": "https://boards.greenhouse.io/chime/jobs/8788322002?gh_jid=8788322002",
-      "posted_at": "2026-11-30T20:04:19+00:00",
-      "first_seen_at": "2026-11-30T20:48:40.050016+00:00",
-      "last_seen_at": "2026-11-30T20:57:14.208715+00:00",
-      "score": 0
-    },
-    {
-      "source": "greenhouse",
-      "job_id": "8765684002",
-      "title": "Senior Software Engineer, Machine Learning Platform",
-      "company": "chime",
-      "location": "San Francisco, CA, USA",
-      "url": "https://boards.greenhouse.io/chime/jobs/8765684002?gh_jid=8765684002",
-      "posted_at": "2026-11-30T20:04:19+00:00",
-      "first_seen_at": "2026-11-30T20:48:40.050016+00:00",
-      "last_seen_at": "2026-11-30T20:57:14.208715+00:00",
+      "url": "https://boards.greenhouse.io/chime/jobs/8882465002?gh_jid=8882465002",
+      "posted_at": "2026-12-01T01:33:37+00:00",
+      "first_seen_at": "2026-12-01T14:16:20.704728+00:00",
+      "last_seen_at": "2026-12-01T14:25:06.482335+00:00",
       "score": 0
     },
     {
@@ -94,10 +34,166 @@
       "company": "chime",
       "location": "San Francisco, CA, USA",
       "url": "https://boards.greenhouse.io/chime/jobs/8840205002?gh_jid=8840205002",
-      "posted_at": "2026-11-30T20:04:19+00:00",
-      "first_seen_at": "2026-11-30T20:48:40.050016+00:00",
-      "last_seen_at": "2026-11-30T20:57:14.208715+00:00",
+      "posted_at": "2026-12-01T01:33:15+00:00",
+      "first_seen_at": "2026-12-01T14:16:20.704728+00:00",
+      "last_seen_at": "2026-12-01T14:25:06.482335+00:00",
       "score": 0
+    },
+    {
+      "source": "greenhouse",
+      "job_id": "8788322002",
+      "title": "Lead Data Scientist, Credit Risk",
+      "company": "chime",
+      "location": "Chicago, IL, USA; San Francisco, CA, USA",
+      "url": "https://boards.greenhouse.io/chime/jobs/8788322002?gh_jid=8788322002",
+      "posted_at": "2026-12-01T01:33:07+00:00",
+      "first_seen_at": "2026-12-01T14:16:20.704728+00:00",
+      "last_seen_at": "2026-12-01T14:25:06.482335+00:00",
+      "score": 0
+    },
+    {
+      "source": "greenhouse",
+      "job_id": "8765690002",
+      "title": "Director, Data Engineering",
+      "company": "chime",
+      "location": "San Francisco, CA, USA",
+      "url": "https://boards.greenhouse.io/chime/jobs/8765690002?gh_jid=8765690002",
+      "posted_at": "2026-12-01T01:32:55+00:00",
+      "first_seen_at": "2026-12-01T14:16:20.704728+00:00",
+      "last_seen_at": "2026-12-01T14:25:06.482335+00:00",
+      "score": 1
+    },
+    {
+      "source": "greenhouse",
+      "job_id": "8765684002",
+      "title": "Senior Software Engineer, Machine Learning Platform",
+      "company": "chime",
+      "location": "San Francisco, CA, USA",
+      "url": "https://boards.greenhouse.io/chime/jobs/8765684002?gh_jid=8765684002",
+      "posted_at": "2026-12-01T01:32:52+00:00",
+      "first_seen_at": "2026-12-01T14:16:20.704728+00:00",
+      "last_seen_at": "2026-12-01T14:25:06.482335+00:00",
+      "score": 0
+    },
+    {
+      "source": "greenhouse",
+      "job_id": "8765680002",
+      "title": "Director, Machine Learning Engineering",
+      "company": "chime",
+      "location": "San Francisco, CA, USA",
+      "url": "https://boards.greenhouse.io/chime/jobs/8765680002?gh_jid=8765680002",
+      "posted_at": "2026-12-01T01:32:49+00:00",
+      "first_seen_at": "2026-12-01T14:16:20.704728+00:00",
+      "last_seen_at": "2026-12-01T14:25:06.482335+00:00",
+      "score": 1
+    },
+    {
+      "source": "greenhouse",
+      "job_id": "8505462002",
+      "title": "Senior Software Engineer, Data Engineering",
+      "company": "chime",
+      "location": "San Francisco, CA, USA",
+      "url": "https://boards.greenhouse.io/chime/jobs/8505462002?gh_jid=8505462002",
+      "posted_at": "2026-12-01T01:32:09+00:00",
+      "first_seen_at": "2026-12-01T14:16:20.704728+00:00",
+      "last_seen_at": "2026-12-01T14:25:06.482335+00:00",
+      "score": 0
+    },
+    {
+      "source": "greenhouse",
+      "job_id": "8864214002",
+      "title": "Tech Lead Manager, Machine Learning, Growth and Marketing   ",
+      "company": "chime",
+      "location": "San Francisco, CA, USA",
+      "url": "https://boards.greenhouse.io/chime/jobs/8864214002?gh_jid=8864214002",
+      "posted_at": "2026-12-01T01:32:08+00:00",
+      "first_seen_at": "2026-12-01T14:16:20.704728+00:00",
+      "last_seen_at": "2026-12-01T14:25:06.482335+00:00",
+      "score": -1
+    },
+    {
+      "source": "lever",
+      "job_id": "efe2feb2-4d8d-4ad5-bc01-5a0c3ab526be",
+      "title": "Senior Data Scientist",
+      "company": "15five",
+      "location": "US, Remote",
+      "url": "https://jobs.lever.co/15five/efe2feb2-4d8d-4ad5-bc01-5a0c3ab526be",
+      "posted_at": "2026-11-30T23:01:36.294000+00:00",
+      "first_seen_at": "2026-12-01T14:20:48.831815+00:00",
+      "last_seen_at": "2026-12-01T14:25:06.482335+00:00",
+      "score": 2
+    },
+    {
+      "source": "lever",
+      "job_id": "6f175dca-c53d-4b46-8886-372164e56aa1",
+      "title": "Revenue Data & Analytics Engineer",
+      "company": "esrtreit",
+      "location": "New York, New York, United States",
+      "url": "https://jobs.lever.co/esrtreit/6f175dca-c53d-4b46-8886-372164e56aa1",
+      "posted_at": "2026-11-30T22:36:34.367000+00:00",
+      "first_seen_at": "2026-12-01T14:16:35.422178+00:00",
+      "last_seen_at": "2026-12-01T14:25:06.482335+00:00",
+      "score": 1
+    },
+    {
+      "source": "lever",
+      "job_id": "f81d9938-fef7-4b81-8ec2-94658b79c982",
+      "title": "Machine Learning Engineering Technical Lead",
+      "company": "rai",
+      "location": "Cambridge, MA",
+      "url": "https://jobs.lever.co/rai/f81d9938-fef7-4b81-8ec2-94658b79c982",
+      "posted_at": "2026-11-30T22:00:11.137000+00:00",
+      "first_seen_at": "2026-12-01T14:17:22.059240+00:00",
+      "last_seen_at": "2026-12-01T14:25:06.482335+00:00",
+      "score": 1
+    },
+    {
+      "source": "lever",
+      "job_id": "ec23ff58-f29a-4706-b73d-0874a5f924de",
+      "title": "Data Engineer / Analyst",
+      "company": "sprymethods",
+      "location": "Clarksburg, WV",
+      "url": "https://jobs.lever.co/sprymethods/ec23ff58-f29a-4706-b73d-0874a5f924de",
+      "posted_at": "2026-11-30T21:59:29.440000+00:00",
+      "first_seen_at": "2026-12-01T14:23:55.919685+00:00",
+      "last_seen_at": "2026-12-01T14:25:06.482335+00:00",
+      "score": 2
+    },
+    {
+      "source": "lever",
+      "job_id": "9c70a767-a960-42b8-9b8d-d8924261a518",
+      "title": "Machine Learning Engineer - Reinforcement Learning",
+      "company": "rai",
+      "location": "Cambridge, MA",
+      "url": "https://jobs.lever.co/rai/9c70a767-a960-42b8-9b8d-d8924261a518",
+      "posted_at": "2026-11-30T21:55:54.138000+00:00",
+      "first_seen_at": "2026-12-01T14:17:22.059240+00:00",
+      "last_seen_at": "2026-12-01T14:25:06.482335+00:00",
+      "score": 1
+    },
+    {
+      "source": "lever",
+      "job_id": "e06c4730-59e6-42d0-997c-1c51d863d33b",
+      "title": "Senior Machine Learning Engineer, Personalization",
+      "company": "spotify",
+      "location": "New York, NY",
+      "url": "https://jobs.lever.co/spotify/e06c4730-59e6-42d0-997c-1c51d863d33b",
+      "posted_at": "2026-11-30T20:51:11.012000+00:00",
+      "first_seen_at": "2026-12-01T14:16:23.233568+00:00",
+      "last_seen_at": "2026-12-01T14:25:06.482335+00:00",
+      "score": 1
+    },
+    {
+      "source": "greenhouse",
+      "job_id": "8569366002",
+      "title": "AI/ML Engineer",
+      "company": "chime",
+      "location": "Chicago, IL, USA; New York, NY, USA; San Francisco, CA, USA",
+      "url": "https://boards.greenhouse.io/chime/jobs/8569366002?gh_jid=8569366002",
+      "posted_at": "2026-11-30T20:04:19+00:00",
+      "first_seen_at": "2026-12-01T14:16:20.704728+00:00",
+      "last_seen_at": "2026-12-01T14:25:06.482335+00:00",
+      "score": 1
     },
     {
       "source": "greenhouse",
@@ -107,8 +203,8 @@
       "location": "San Francisco, CA, USA",
       "url": "https://boards.greenhouse.io/chime/jobs/8612037002?gh_jid=8612037002",
       "posted_at": "2026-11-30T20:04:18+00:00",
-      "first_seen_at": "2026-11-30T20:48:40.050016+00:00",
-      "last_seen_at": "2026-11-30T20:57:14.208715+00:00",
+      "first_seen_at": "2026-12-01T14:16:20.704728+00:00",
+      "last_seen_at": "2026-12-01T14:25:06.482335+00:00",
       "score": 0
     },
     {
@@ -119,33 +215,9 @@
       "location": "San Francisco, CA, USA",
       "url": "https://boards.greenhouse.io/chime/jobs/8612045002?gh_jid=8612045002",
       "posted_at": "2026-11-30T20:04:18+00:00",
-      "first_seen_at": "2026-11-30T20:48:40.050016+00:00",
-      "last_seen_at": "2026-11-30T20:57:14.208715+00:00",
+      "first_seen_at": "2026-12-01T14:16:20.704728+00:00",
+      "last_seen_at": "2026-12-01T14:25:06.482335+00:00",
       "score": 0
-    },
-    {
-      "source": "greenhouse",
-      "job_id": "8505462002",
-      "title": "Senior Software Engineer, Data Engineering",
-      "company": "chime",
-      "location": "San Francisco, CA, USA",
-      "url": "https://boards.greenhouse.io/chime/jobs/8505462002?gh_jid=8505462002",
-      "posted_at": "2026-11-30T20:04:18+00:00",
-      "first_seen_at": "2026-11-30T20:48:40.050016+00:00",
-      "last_seen_at": "2026-11-30T20:57:14.208715+00:00",
-      "score": 0
-    },
-    {
-      "source": "greenhouse",
-      "job_id": "8864214002",
-      "title": "Tech Lead Manager, Machine Learning, Growth and Marketing   ",
-      "company": "chime",
-      "location": "San Francisco, CA, USA",
-      "url": "https://boards.greenhouse.io/chime/jobs/8864214002?gh_jid=8864214002",
-      "posted_at": "2026-11-30T20:04:18+00:00",
-      "first_seen_at": "2026-11-30T20:48:40.050016+00:00",
-      "last_seen_at": "2026-11-30T20:57:14.208715+00:00",
-      "score": -1
     },
     {
       "source": "greenhouse",
@@ -155,8 +227,8 @@
       "location": "Menlo Park, California, United States; San Francisco, California, United States",
       "url": "https://a16z.com/about/jobs/?gh_jid=7982023003",
       "posted_at": "2026-11-30T19:49:55+00:00",
-      "first_seen_at": "2026-11-30T20:48:38.269790+00:00",
-      "last_seen_at": "2026-11-30T20:57:14.208715+00:00",
+      "first_seen_at": "2026-12-01T14:16:28.501462+00:00",
+      "last_seen_at": "2026-12-01T14:25:06.482335+00:00",
       "score": 1
     },
     {
@@ -167,8 +239,8 @@
       "location": "Remote",
       "url": "https://www.zoominfo.com/careers?gh_jid=8561611002",
       "posted_at": "2026-11-30T16:15:50+00:00",
-      "first_seen_at": "2026-11-30T20:48:35.977354+00:00",
-      "last_seen_at": "2026-11-30T20:57:14.208715+00:00",
+      "first_seen_at": "2026-12-01T14:16:24.297335+00:00",
+      "last_seen_at": "2026-12-01T14:25:06.482335+00:00",
       "score": 2
     },
     {
@@ -179,8 +251,8 @@
       "location": "Chicago, United States",
       "url": "https://job-boards.eu.greenhouse.io/imc/jobs/4439297101",
       "posted_at": "2026-11-30T13:23:40+00:00",
-      "first_seen_at": "2026-11-30T20:48:37.971062+00:00",
-      "last_seen_at": "2026-11-30T20:57:14.208715+00:00",
+      "first_seen_at": "2026-12-01T14:16:23.714311+00:00",
+      "last_seen_at": "2026-12-01T14:25:06.482335+00:00",
       "score": 1
     },
     {
@@ -191,8 +263,8 @@
       "location": "Chicago, United States",
       "url": "https://job-boards.eu.greenhouse.io/imc/jobs/4945646101",
       "posted_at": "2026-11-30T13:23:40+00:00",
-      "first_seen_at": "2026-11-30T20:48:37.971062+00:00",
-      "last_seen_at": "2026-11-30T20:57:14.208715+00:00",
+      "first_seen_at": "2026-12-01T14:16:23.714311+00:00",
+      "last_seen_at": "2026-12-01T14:25:06.482335+00:00",
       "score": 1
     },
     {
@@ -203,8 +275,8 @@
       "location": "Chicago, United States",
       "url": "https://job-boards.eu.greenhouse.io/imc/jobs/4907368101",
       "posted_at": "2026-11-30T13:23:40+00:00",
-      "first_seen_at": "2026-11-30T20:48:37.971062+00:00",
-      "last_seen_at": "2026-11-30T20:57:14.208715+00:00",
+      "first_seen_at": "2026-12-01T14:16:23.714311+00:00",
+      "last_seen_at": "2026-12-01T14:25:06.482335+00:00",
       "score": 0
     },
     {
@@ -215,8 +287,8 @@
       "location": "Chicago, United States",
       "url": "https://job-boards.eu.greenhouse.io/imc/jobs/4912325101",
       "posted_at": "2026-11-30T13:23:40+00:00",
-      "first_seen_at": "2026-11-30T20:48:37.971062+00:00",
-      "last_seen_at": "2026-11-30T20:57:14.208715+00:00",
+      "first_seen_at": "2026-12-01T14:16:23.714311+00:00",
+      "last_seen_at": "2026-12-01T14:25:06.482335+00:00",
       "score": 0
     },
     {
@@ -227,8 +299,8 @@
       "location": "Chicago, United States; New York, United States",
       "url": "https://job-boards.eu.greenhouse.io/imc/jobs/4713602101",
       "posted_at": "2026-11-30T13:23:40+00:00",
-      "first_seen_at": "2026-11-30T20:48:37.971062+00:00",
-      "last_seen_at": "2026-11-30T20:57:14.208715+00:00",
+      "first_seen_at": "2026-12-01T14:16:23.714311+00:00",
+      "last_seen_at": "2026-12-01T14:25:06.482335+00:00",
       "score": 1
     },
     {
@@ -239,8 +311,8 @@
       "location": "New York, United States",
       "url": "https://job-boards.eu.greenhouse.io/imc/jobs/4430785101",
       "posted_at": "2026-11-30T13:23:40+00:00",
-      "first_seen_at": "2026-11-30T20:48:37.971062+00:00",
-      "last_seen_at": "2026-11-30T20:57:14.208715+00:00",
+      "first_seen_at": "2026-12-01T14:16:23.714311+00:00",
+      "last_seen_at": "2026-12-01T14:25:06.482335+00:00",
       "score": 1
     },
     {
@@ -251,8 +323,8 @@
       "location": "Chicago, United States",
       "url": "https://job-boards.eu.greenhouse.io/imc/jobs/4660792101",
       "posted_at": "2026-11-30T13:23:40+00:00",
-      "first_seen_at": "2026-11-30T20:48:37.971062+00:00",
-      "last_seen_at": "2026-11-30T20:57:14.208715+00:00",
+      "first_seen_at": "2026-12-01T14:16:23.714311+00:00",
+      "last_seen_at": "2026-12-01T14:25:06.482335+00:00",
       "score": 0
     },
     {
@@ -263,8 +335,8 @@
       "location": "Chicago, United States; New York, United States",
       "url": "https://job-boards.eu.greenhouse.io/imc/jobs/4740859101",
       "posted_at": "2026-11-30T13:23:40+00:00",
-      "first_seen_at": "2026-11-30T20:48:37.971062+00:00",
-      "last_seen_at": "2026-11-30T20:57:14.208715+00:00",
+      "first_seen_at": "2026-12-01T14:16:23.714311+00:00",
+      "last_seen_at": "2026-12-01T14:25:06.482335+00:00",
       "score": 0
     },
     {
@@ -275,8 +347,8 @@
       "location": "Chicago, United States",
       "url": "https://job-boards.eu.greenhouse.io/imc/jobs/4286816101",
       "posted_at": "2026-11-30T13:23:40+00:00",
-      "first_seen_at": "2026-11-30T20:48:37.971062+00:00",
-      "last_seen_at": "2026-11-30T20:57:14.208715+00:00",
+      "first_seen_at": "2026-12-01T14:16:23.714311+00:00",
+      "last_seen_at": "2026-12-01T14:25:06.482335+00:00",
       "score": 0
     },
     {
@@ -287,8 +359,8 @@
       "location": "Chicago, United States",
       "url": "https://job-boards.eu.greenhouse.io/imc/jobs/4960533101",
       "posted_at": "2026-11-30T13:23:40+00:00",
-      "first_seen_at": "2026-11-30T20:48:37.971062+00:00",
-      "last_seen_at": "2026-11-30T20:57:14.208715+00:00",
+      "first_seen_at": "2026-12-01T14:16:23.714311+00:00",
+      "last_seen_at": "2026-12-01T14:25:06.482335+00:00",
       "score": 1
     },
     {
@@ -299,21 +371,9 @@
       "location": "New York, NY",
       "url": "https://boards.greenhouse.io/point72/jobs/8945315002?gh_jid=8945315002",
       "posted_at": "2026-11-30T12:58:17+00:00",
-      "first_seen_at": "2026-11-30T20:48:39.518403+00:00",
-      "last_seen_at": "2026-11-30T20:57:14.208715+00:00",
+      "first_seen_at": "2026-12-01T14:16:29.101470+00:00",
+      "last_seen_at": "2026-12-01T14:25:06.482335+00:00",
       "score": 1
-    },
-    {
-      "source": "greenhouse",
-      "job_id": "8963786002",
-      "title": "Data Scientist, Enterprise Analytics",
-      "company": "gitlab",
-      "location": "Remote, United Kingdom",
-      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8963786002",
-      "posted_at": "2026-11-27T23:05:12+00:00",
-      "first_seen_at": "2026-11-30T20:48:34.739171+00:00",
-      "last_seen_at": "2026-11-30T20:57:14.208715+00:00",
-      "score": 3
     }
   ]
 }
