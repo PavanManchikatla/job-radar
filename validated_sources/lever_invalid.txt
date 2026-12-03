@@ -17336,7 +17336,6 @@ pdq	http_404
 peakdentalservices	http_404
 oxman	http_404
 peddie	http_404
-pditechnologies	no_matching_jobs
 peakgames	no_matching_jobs
 panteracapital	http_404
 payfit	http_404
