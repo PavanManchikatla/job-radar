@@ -1,8 +1,92 @@
 {
-  "generated_at": "2026-12-04T10:14:02.545530+00:00",
+  "generated_at": "2026-12-04T20:26:58.401757+00:00",
   "timezone": "America/Chicago",
-  "count": 30,
+  "count": 29,
   "jobs": [
+    {
+      "source": "lever",
+      "job_id": "b75795d9-0757-479e-a4f4-ec8ad4da4e28",
+      "title": "Military Aircraft Data Analyst",
+      "company": "redhorsecorp",
+      "location": "Remote",
+      "url": "https://jobs.lever.co/redhorsecorp/b75795d9-0757-479e-a4f4-ec8ad4da4e28",
+      "posted_at": "2026-12-04T20:17:04.211000+00:00",
+      "first_seen_at": "2026-12-04T20:19:29.713274+00:00",
+      "last_seen_at": "2026-12-04T20:26:58.396417+00:00",
+      "score": 3
+    },
+    {
+      "source": "lever",
+      "job_id": "fffb8ccd-bdca-4013-ac65-de9042a2af2a",
+      "title": "Growth Analytics Manager",
+      "company": "ro",
+      "location": "New York, NY",
+      "url": "https://jobs.lever.co/ro/fffb8ccd-bdca-4013-ac65-de9042a2af2a",
+      "posted_at": "2026-12-04T20:02:08.867000+00:00",
+      "first_seen_at": "2026-12-04T20:18:48.597387+00:00",
+      "last_seen_at": "2026-12-04T20:26:58.396417+00:00",
+      "score": 2
+    },
+    {
+      "source": "greenhouse",
+      "job_id": "8967979002",
+      "title": "Specialist Solutions Architect - Data Engineering (Digital Native Business)",
+      "company": "databricks",
+      "location": "United States",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8967979002",
+      "posted_at": "2026-12-04T20:00:12+00:00",
+      "first_seen_at": "2026-12-04T20:18:19.094611+00:00",
+      "last_seen_at": "2026-12-04T20:26:58.396417+00:00",
+      "score": 1
+    },
+    {
+      "source": "lever",
+      "job_id": "e0e848cc-ec0b-40e4-83ed-4523dfa6e932",
+      "title": "Research Scientist, World Model (Training)",
+      "company": "ifm-us",
+      "location": "Sunnyvale, CA",
+      "url": "https://jobs.lever.co/ifm-us/e0e848cc-ec0b-40e4-83ed-4523dfa6e932",
+      "posted_at": "2026-12-04T19:47:49.209000+00:00",
+      "first_seen_at": "2026-12-04T20:19:19.887381+00:00",
+      "last_seen_at": "2026-12-04T20:26:58.396417+00:00",
+      "score": 4
+    },
+    {
+      "source": "lever",
+      "job_id": "aeccf81c-6995-40b4-8e8d-8a8589590dd7",
+      "title": "Research Scientist, World Model (Evaluations & Safety)",
+      "company": "ifm-us",
+      "location": "Sunnyvale, CA",
+      "url": "https://jobs.lever.co/ifm-us/aeccf81c-6995-40b4-8e8d-8a8589590dd7",
+      "posted_at": "2026-12-04T18:54:42.984000+00:00",
+      "first_seen_at": "2026-12-04T20:19:19.887381+00:00",
+      "last_seen_at": "2026-12-04T20:26:58.396417+00:00",
+      "score": 4
+    },
+    {
+      "source": "lever",
+      "job_id": "5fa35a2a-3e9c-462a-9639-f440e96e90af",
+      "title": "Data & Analytics Manager",
+      "company": "acds",
+      "location": "North Little Rock, AR",
+      "url": "https://jobs.lever.co/acds/5fa35a2a-3e9c-462a-9639-f440e96e90af",
+      "posted_at": "2026-12-04T18:47:33.191000+00:00",
+      "first_seen_at": "2026-12-04T20:23:01.667134+00:00",
+      "last_seen_at": "2026-12-04T20:26:58.396417+00:00",
+      "score": 4
+    },
+    {
+      "source": "hn_hiring",
+      "job_id": "50763415",
+      "title": "VPE, Manager - AI Agents,Sr/Staff Software Engineers, Data Scientist, FDE, PM",
+      "company": "Oscilar.com",
+      "location": "REMOTE (US/Canada/Brazil/Poland/UK/India) Full-time AI Risk Decisioning\u2122 platform that helps organizations manage onboarding, fraud, credit, and compliance risks Open roles: - Vice President of Engineering, Manager of AI Agents, Sr./Staff Analytics & Data Architecture Engineer (US/Canada) - Sr./Staff Java Backend Engineer (Brazil/Poland/India) - Data Scientist (US/Canada) - Forward Deployment Engineer (Brazil) - Product Manager AML (US/Canada) - Product Manager Device and Behavior (US/Canada) apply at: https://jobs.ashbyhq.com/oscilar?utm_source=HackerNews",
+      "url": "https://news.ycombinator.com/item?id=50763415",
+      "posted_at": "2026-12-04T16:54:16+00:00",
+      "first_seen_at": "2026-12-04T20:19:26.937792+00:00",
+      "last_seen_at": "2026-12-04T20:26:58.396417+00:00",
+      "score": 3
+    },
     {
       "source": "greenhouse",
       "job_id": "8546367002",
@@ -11,8 +95,8 @@
       "location": "United States",
       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8546367002",
       "posted_at": "2026-12-04T09:21:30+00:00",
-      "first_seen_at": "2026-12-04T10:05:29.142987+00:00",
-      "last_seen_at": "2026-12-04T10:14:02.537466+00:00",
+      "first_seen_at": "2026-12-04T20:18:19.094611+00:00",
+      "last_seen_at": "2026-12-04T20:26:58.396417+00:00",
       "score": 1
     },
     {
@@ -23,8 +107,8 @@
       "location": "United States",
       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8692962002",
       "posted_at": "2026-12-04T09:21:30+00:00",
-      "first_seen_at": "2026-12-04T10:05:29.142987+00:00",
-      "last_seen_at": "2026-12-04T10:14:02.537466+00:00",
+      "first_seen_at": "2026-12-04T20:18:19.094611+00:00",
+      "last_seen_at": "2026-12-04T20:26:58.396417+00:00",
       "score": 1
     },
     {
@@ -35,8 +119,8 @@
       "location": "Remote",
       "url": "https://jobs.lever.co/bhg-inc/73ef0433-7c19-42b2-b518-c4f2eea85d99",
       "posted_at": "2026-12-03T20:30:56.393000+00:00",
-      "first_seen_at": "2026-12-04T10:05:38.199815+00:00",
-      "last_seen_at": "2026-12-04T10:14:02.537466+00:00",
+      "first_seen_at": "2026-12-04T20:18:19.633369+00:00",
+      "last_seen_at": "2026-12-04T20:26:58.396417+00:00",
       "score": 7
     },
     {
@@ -47,21 +131,9 @@
       "location": "New York, NY",
       "url": "https://jobs.lever.co/ro/7797777e-8788-494e-b89f-a00404d44517",
       "posted_at": "2026-12-03T15:57:05.971000+00:00",
-      "first_seen_at": "2026-12-04T10:05:45.330406+00:00",
-      "last_seen_at": "2026-12-04T10:14:02.537466+00:00",
+      "first_seen_at": "2026-12-04T20:18:48.597387+00:00",
+      "last_seen_at": "2026-12-04T20:26:58.396417+00:00",
       "score": 4
-    },
-    {
-      "source": "greenhouse",
-      "job_id": "4713775005",
-      "title": "Senior Data Scientist",
-      "company": "wrike",
-      "location": "Czech Republic - Remote",
-      "url": "https://job-boards.greenhouse.io/wrike/jobs/4713775005",
-      "posted_at": "2026-12-03T09:48:31+00:00",
-      "first_seen_at": "2026-12-04T10:05:24.319088+00:00",
-      "last_seen_at": "2026-12-04T10:14:02.537466+00:00",
-      "score": 2
     },
     {
       "source": "greenhouse",
@@ -71,8 +143,20 @@
       "location": "Cyprus - Remote",
       "url": "https://job-boards.greenhouse.io/wrike/jobs/4713777005",
       "posted_at": "2026-12-03T09:48:31+00:00",
-      "first_seen_at": "2026-12-04T10:05:24.319088+00:00",
-      "last_seen_at": "2026-12-04T10:14:02.537466+00:00",
+      "first_seen_at": "2026-12-04T20:18:21.458532+00:00",
+      "last_seen_at": "2026-12-04T20:26:58.396417+00:00",
+      "score": 2
+    },
+    {
+      "source": "greenhouse",
+      "job_id": "4713775005",
+      "title": "Senior Data Scientist",
+      "company": "wrike",
+      "location": "Czech Republic - Remote",
+      "url": "https://job-boards.greenhouse.io/wrike/jobs/4713775005",
+      "posted_at": "2026-12-03T09:48:31+00:00",
+      "first_seen_at": "2026-12-04T20:18:21.458532+00:00",
+      "last_seen_at": "2026-12-04T20:26:58.396417+00:00",
       "score": 2
     },
     {
@@ -83,8 +167,8 @@
       "location": "Remote, Israel; Remote, Poland; Remote, United Kingdom",
       "url": "https://job-boards.greenhouse.io/gitlab/jobs/8937275002",
       "posted_at": "2026-12-03T09:21:16+00:00",
-      "first_seen_at": "2026-12-04T10:05:19.545196+00:00",
-      "last_seen_at": "2026-12-04T10:14:02.537466+00:00",
+      "first_seen_at": "2026-12-04T20:18:25.054387+00:00",
+      "last_seen_at": "2026-12-04T20:26:58.396417+00:00",
       "score": 2
     },
     {
@@ -95,8 +179,8 @@
       "location": "REMOTE (2h CET overlap), Full-time/Contract We build AgentBus: a distributed runtime for agents. We're early and small, so you'll work across the whole product. Source on GitHub: https://github.com/staysup/agentbus We're looking for: - Strong fundamentals in at least one general-purpose language. Our core is Go and the cockpit is TypeScript and React. - Good systems design: queues, leases, fencing, distributed algorithms. - Real fluency with AI coding agents, and a healthy suspicion of their output. - A habit of checking how others solved a problem before designing your own. We don't read resumes. We look at work you've done. No public work? A pull request counts too. Apply here: https://staysup.io/apply",
       "url": "https://news.ycombinator.com/item?id=50742258",
       "posted_at": "2026-12-03T07:54:32+00:00",
-      "first_seen_at": "2026-12-04T10:06:31.061503+00:00",
-      "last_seen_at": "2026-12-04T10:14:02.537466+00:00",
+      "first_seen_at": "2026-12-04T20:19:26.937792+00:00",
+      "last_seen_at": "2026-12-04T20:26:58.396417+00:00",
       "score": 3
     },
     {
@@ -107,8 +191,8 @@
       "location": "Los Angeles, CA, Hybrid, client sites, Full-time or contract, https://via-agentic.io We're a small AI consultancy building agents and automations, currently focused on the real estate segment. You'd be one of our first engineers, working directly with the founder: run discovery with clients, then ship production systems in weeks with n8n, Claude/OpenAI/Gemini and custom Python or TypeScript. You have 4+ years of Python or TypeScript, have shipped LLM integrations to production, live in or around LA and have US work authorization. To apply, email meyuhas@via-agentic.com with your CV or LinkedIn and one AI workflow you're proud of.",
       "url": "https://news.ycombinator.com/item?id=50740373",
       "posted_at": "2026-12-03T03:31:04+00:00",
-      "first_seen_at": "2026-12-04T10:06:31.061503+00:00",
-      "last_seen_at": "2026-12-04T10:14:02.537466+00:00",
+      "first_seen_at": "2026-12-04T20:19:26.937792+00:00",
+      "last_seen_at": "2026-12-04T20:26:58.396417+00:00",
       "score": 1
     },
     {
@@ -119,8 +203,8 @@
       "location": "Foster City, CA",
       "url": "https://jobs.lever.co/zoox/1394e247-f0fe-47eb-bafd-f2e26ac50138",
       "posted_at": "2026-12-03T00:35:14.860000+00:00",
-      "first_seen_at": "2026-12-04T10:05:32.882885+00:00",
-      "last_seen_at": "2026-12-04T10:14:02.537466+00:00",
+      "first_seen_at": "2026-12-04T20:18:17.848689+00:00",
+      "last_seen_at": "2026-12-04T20:26:58.396417+00:00",
       "score": 0
     },
     {
@@ -131,8 +215,8 @@
       "location": "Foster City, CA",
       "url": "https://jobs.lever.co/zoox/d6b1e528-9f98-4058-933c-5db49ccccb08",
       "posted_at": "2026-12-03T00:29:16.546000+00:00",
-      "first_seen_at": "2026-12-04T10:05:32.882885+00:00",
-      "last_seen_at": "2026-12-04T10:14:02.537466+00:00",
+      "first_seen_at": "2026-12-04T20:18:17.848689+00:00",
+      "last_seen_at": "2026-12-04T20:26:58.396417+00:00",
       "score": 1
     },
     {
@@ -143,8 +227,8 @@
       "location": "Remote US",
       "url": "https://jobs.lever.co/pditechnologies/4da3f8f3-c26a-410d-97b0-d90030b3ef59",
       "posted_at": "2026-12-02T23:21:42.767000+00:00",
-      "first_seen_at": "2026-12-04T10:06:26.870549+00:00",
-      "last_seen_at": "2026-12-04T10:14:02.537466+00:00",
+      "first_seen_at": "2026-12-04T20:19:21.470988+00:00",
+      "last_seen_at": "2026-12-04T20:26:58.396417+00:00",
       "score": 4
     },
     {
@@ -155,8 +239,8 @@
       "location": "",
       "url": "https://news.ycombinator.com/item?id=50737644",
       "posted_at": "2026-12-02T22:48:05+00:00",
-      "first_seen_at": "2026-12-04T10:06:31.061503+00:00",
-      "last_seen_at": "2026-12-04T10:14:02.537466+00:00",
+      "first_seen_at": "2026-12-04T20:19:26.937792+00:00",
+      "last_seen_at": "2026-12-04T20:26:58.396417+00:00",
       "score": 1
     },
     {
@@ -167,8 +251,8 @@
       "location": "REMOTE (London, SF), Full-time, https://futuresearch.ai Note: I advertised other (non-technical) roles in last month's \"Who is hiring?\" thread. I'm posting this month for Research Scientists, other roles are also at the link below. FutureSearch builds AI that predicts the future. You can see our public track record on our site. We launched the FutureSearch product this August. We also publish papers, benchmarks, and datasets, and do work for frontier AI labs. I'm the CEO, previously CTO of Metaculus and creator of Google's current internal prediction market. FutureSearch is 11 people, remote-first and concentrated in London. See the jobs and apply at https://futuresearch.ai/careers/",
       "url": "https://news.ycombinator.com/item?id=50734886",
       "posted_at": "2026-12-02T19:51:11+00:00",
-      "first_seen_at": "2026-12-04T10:06:31.061503+00:00",
-      "last_seen_at": "2026-12-04T10:14:02.537466+00:00",
+      "first_seen_at": "2026-12-04T20:19:26.937792+00:00",
+      "last_seen_at": "2026-12-04T20:26:58.396417+00:00",
       "score": 3
     },
     {
@@ -179,8 +263,8 @@
       "location": "Bethesda, Maryland, United States; Remote-US-CA; Vancouver, Washington, United States; Waltham, Massachusetts, United States",
       "url": "https://www.zoominfo.com/careers?gh_jid=8909125002",
       "posted_at": "2026-12-02T16:32:48+00:00",
-      "first_seen_at": "2026-12-04T10:05:23.739908+00:00",
-      "last_seen_at": "2026-12-04T10:14:02.537466+00:00",
+      "first_seen_at": "2026-12-04T20:18:19.658798+00:00",
+      "last_seen_at": "2026-12-04T20:26:58.396417+00:00",
       "score": 2
     },
     {
@@ -191,8 +275,8 @@
       "location": "United States",
       "url": "https://jobs.elastic.co/jobs?gh_jid=8079640&gh_jid=8079640",
       "posted_at": "2026-12-02T15:32:23+00:00",
-      "first_seen_at": "2026-12-04T10:05:20.136182+00:00",
-      "last_seen_at": "2026-12-04T10:14:02.537466+00:00",
+      "first_seen_at": "2026-12-04T20:18:17.872457+00:00",
+      "last_seen_at": "2026-12-04T20:26:58.396417+00:00",
       "score": 0
     },
     {
@@ -203,8 +287,8 @@
       "location": "Remote, Israel; Remote, Poland; Remote, United Kingdom",
       "url": "https://job-boards.greenhouse.io/gitlab/jobs/8891698002",
       "posted_at": "2026-12-02T14:31:35+00:00",
-      "first_seen_at": "2026-12-04T10:05:19.545196+00:00",
-      "last_seen_at": "2026-12-04T10:14:02.537466+00:00",
+      "first_seen_at": "2026-12-04T20:18:25.054387+00:00",
+      "last_seen_at": "2026-12-04T20:26:58.396417+00:00",
       "score": 3
     },
     {
@@ -215,8 +299,8 @@
       "location": "REMOTE (EU), Full-time Virtusan is a device-agnostic health coaching platform for sleep, stress and recovery. Users connect any wearable, and our coach app builds personal programs from a library of science-based protocols. You will be our first and only AI specialist, reporting to the COO. You will own: - Models that turn biometrics from many wearables into states like recovery and stress load (personal baselines, device switches, missing metrics) - A recommendation engine with classical ML (not an LLM wrapper) that sequences protocols and learns from what users do and how their biometrics respond - Evaluation for every model we ship: offline metrics, online experiments, monitoring Stack: Python, FastAPI, LangGraph, Azure. We want 6+ years in ML, strong statistics, and real experience with time series, recommenders or causal/uplift methods. If interested, please send a resume to basak@virtusan.com.",
       "url": "https://news.ycombinator.com/item?id=50727185",
       "posted_at": "2026-12-02T09:58:48+00:00",
-      "first_seen_at": "2026-12-04T10:06:31.061503+00:00",
-      "last_seen_at": "2026-12-04T10:14:02.537466+00:00",
+      "first_seen_at": "2026-12-04T20:19:26.937792+00:00",
+      "last_seen_at": "2026-12-04T20:26:58.396417+00:00",
       "score": 2
     },
     {
@@ -227,8 +311,8 @@
       "location": "REMOTE (India), Full-time, \u20b912\u201322 LPA MICROCOM Group (Montreal, founded 1992; IT infrastructure, cybersecurity, business applications) is building an AI-driven management system for SMEs. A beta is in production: AI agents write, test and ship much of the code under our team's supervision. You'll own a section of the system as its product owner: find out why an AI agent gets stuck and fix it for good (prompts, tools, guardrails, retrieval), grow our knowledge base (embeddings, hybrid search, PostgreSQL + pgvector), build test benches, track AI cost. 3+ years, strong Python and SQL, LLM integration through APIs, RAG built end to end, fluent English. Full-time, 40 h/week, daytime in India (9 AM\u20136 PM IST), team rotation including weekends, plus a weekly Tuesday evening shift for our live team meeting with Montreal (30% night premium). Reliable internet with a backup (4G/5G) and a UPS required. Apply: send your CV (and GitHub/portfolio) to careers@microcom.ca, quoting A01-IN. Immediate joiners welcome.",
       "url": "https://news.ycombinator.com/item?id=50723810",
       "posted_at": "2026-12-02T01:25:53+00:00",
-      "first_seen_at": "2026-12-04T10:06:31.061503+00:00",
-      "last_seen_at": "2026-12-04T10:14:02.537466+00:00",
+      "first_seen_at": "2026-12-04T20:19:26.937792+00:00",
+      "last_seen_at": "2026-12-04T20:26:58.396417+00:00",
       "score": 3
     },
     {
@@ -239,8 +323,8 @@
       "location": "Foster City, CA",
       "url": "https://jobs.lever.co/zoox/efea385b-ccc1-4f07-b0be-0e9c82bd7b07",
       "posted_at": "2026-12-01T23:51:49.790000+00:00",
-      "first_seen_at": "2026-12-04T10:05:32.882885+00:00",
-      "last_seen_at": "2026-12-04T10:14:02.537466+00:00",
+      "first_seen_at": "2026-12-04T20:18:17.848689+00:00",
+      "last_seen_at": "2026-12-04T20:26:58.396417+00:00",
       "score": 1
     },
     {
@@ -251,8 +335,8 @@
       "location": "Python, TensorFlow, PyTorch, GCP, AWS, Azure, Full-time, Amsterdam, Berlin, Munich, Eindhoven, Ghent (EU) On-site/hybrid We are an AI engineering company that builds end-to-end AI solutions. By applying the latest AI research, we keep our clients at the forefront of innovation. If you are interested check out: https://www.ml6.eu/en/customers/cases/ Work on innovative projects for the biggest clients across Europe such as Randstad, ASML, FUNKE, and many more! Whether it\u2019s about leveraging LLMs to improve customer support, building data lakes on cloud platforms to improve storage or implementing models using sensor data for quality control. You can find it all at ML6. You will mostly work with Python and a range of ML frameworks such as TensorFlow, PyTorch, or HuggingFace Transformers and help bring application into production by building data pipelines and cloud infrastructure on all of the major cloud providers (GCP, AWS, Azure). Open roles include: \u2022 Senior AI Engineer \u2022 Senior Software Engineer \u2022 Medior AI Engineer \u2022 Squad Lead GenAI and many more! Apply now at https://jobs.ml6.eu/",
       "url": "https://news.ycombinator.com/item?id=50722054",
       "posted_at": "2026-12-01T22:36:38+00:00",
-      "first_seen_at": "2026-12-04T10:06:31.061503+00:00",
-      "last_seen_at": "2026-12-04T10:14:02.537466+00:00",
+      "first_seen_at": "2026-12-04T20:19:26.937792+00:00",
+      "last_seen_at": "2026-12-04T20:26:58.396417+00:00",
       "score": 0
     },
     {
@@ -263,105 +347,9 @@
       "location": "Austin, TX; New York",
       "url": "https://job-boards.greenhouse.io/virtu/jobs/4205353002",
       "posted_at": "2026-12-01T22:34:42+00:00",
-      "first_seen_at": "2026-12-04T10:05:21.922190+00:00",
-      "last_seen_at": "2026-12-04T10:14:02.537466+00:00",
+      "first_seen_at": "2026-12-04T20:18:22.047850+00:00",
+      "last_seen_at": "2026-12-04T20:26:58.396417+00:00",
       "score": 0
-    },
-    {
-      "source": "lever",
-      "job_id": "4ca731eb-2c15-4cdc-b2d5-a7e8f97c7610",
-      "title": "Principal AI Engineer",
-      "company": "trevipay",
-      "location": "Overland Park, KS",
-      "url": "https://jobs.lever.co/trevipay/4ca731eb-2c15-4cdc-b2d5-a7e8f97c7610",
-      "posted_at": "2026-12-01T19:14:20.022000+00:00",
-      "first_seen_at": "2026-12-04T10:06:24.307213+00:00",
-      "last_seen_at": "2026-12-04T10:14:02.537466+00:00",
-      "score": 3
-    },
-    {
-      "source": "hn_hiring",
-      "job_id": "50717876",
-      "title": "Senior Applied Scientist",
-      "company": "TrueBiz (YC S22)",
-      "location": "Remote (US/Canada), Full-time We're a lean team building AI-powered merchant risk intelligence used by some of the largest companies in payments. We analyze millions of businesses to determine if they're legitimate, what they do, and who they're connected to. We're hiring our first dedicated Applied Scientist to own our production ML models end-to-end: training, evaluation, deployment, and monitoring. Interesting problems include entity resolution across messy web data, classifying businesses from multilingual websites, detecting fraudulent content, and optimizing LLM pipelines for accuracy, latency, and cost. You'll work with millions of real-world business records and customer outcome data, with the autonomy to ship models directly into production. We're looking for someone who has personally shipped ML models, cares deeply about rigorous evaluation, and enjoys getting their hands dirty with data and production code. Apply: https://www.ycombinator.com/companies/truebiz/jobs/5bRPy5C-s...",
-      "url": "https://news.ycombinator.com/item?id=50717876",
-      "posted_at": "2026-12-01T17:23:38+00:00",
-      "first_seen_at": "2026-12-04T10:06:31.061503+00:00",
-      "last_seen_at": "2026-12-04T10:14:02.537466+00:00",
-      "score": 2
-    },
-    {
-      "source": "greenhouse",
-      "job_id": "8963786002",
-      "title": "Data Scientist, Enterprise Analytics",
-      "company": "gitlab",
-      "location": "Remote, United Kingdom",
-      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8963786002",
-      "posted_at": "2026-12-01T17:18:57+00:00",
-      "first_seen_at": "2026-12-04T10:05:19.545196+00:00",
-      "last_seen_at": "2026-12-04T10:14:02.537466+00:00",
-      "score": 3
-    },
-    {
-      "source": "hn_hiring",
-      "job_id": "50717119",
-      "title": "AI Engineer",
-      "company": "Mastra YC'25",
-      "location": "REMOTE (AMER or EMEA time zones), Full-time Mastra is the open-source TypeScript framework for building AI agents (agents, workflows, memory, evals, tracing). From the team behind Gatsby, YC-backed, https://github.com/mastra-ai/mastra Why: We\u2019re starting to build more and more agentic features into Mastra: Trace intelligence, and we\u2019re working on various Agent Learning features to automatically self-improve agents (Autoevals + Suggestions, Rollouts). In addition, we\u2019ve been increasingly running Mastra primitives like memory on industry-standard benchmarks and using the results to fine-tune configuration. Ideal fit: a product engineer with devtools background who spent the last few years working on an AI product. Apply: { https://jobs.ashbyhq.com/mastra/531a3fe8-556f-4b83-bee7-2037... } We review all applications and get back to everyone.",
-      "url": "https://news.ycombinator.com/item?id=50717119",
-      "posted_at": "2026-12-01T16:35:07+00:00",
-      "first_seen_at": "2026-12-04T10:06:31.061503+00:00",
-      "last_seen_at": "2026-12-04T10:14:02.537466+00:00",
-      "score": 3
-    },
-    {
-      "source": "greenhouse",
-      "job_id": "7982023003",
-      "title": "Partner 16, Data Engineer - Global Partnerships ",
-      "company": "a16z",
-      "location": "Menlo Park, California, United States; San Francisco, California, United States",
-      "url": "https://a16z.com/about/jobs/?gh_jid=7982023003",
-      "posted_at": "2026-12-01T16:08:17+00:00",
-      "first_seen_at": "2026-12-04T10:05:25.537879+00:00",
-      "last_seen_at": "2026-12-04T10:14:02.537466+00:00",
-      "score": 1
-    },
-    {
-      "source": "lever",
-      "job_id": "b5de260e-a136-4b17-9d92-028f08960597",
-      "title": "Research Scientist, Robot Dynamics & Simulation",
-      "company": "tri",
-      "location": "Cambridge, MA",
-      "url": "https://jobs.lever.co/tri/b5de260e-a136-4b17-9d92-028f08960597",
-      "posted_at": "2026-12-01T15:13:55.962000+00:00",
-      "first_seen_at": "2026-12-04T10:05:47.720943+00:00",
-      "last_seen_at": "2026-12-04T10:14:02.537466+00:00",
-      "score": 3
-    },
-    {
-      "source": "lever",
-      "job_id": "cb2ca356-a7f6-4091-81b0-1c7963273af8",
-      "title": "Data Scientist",
-      "company": "redhorsecorp",
-      "location": "Remote",
-      "url": "https://jobs.lever.co/redhorsecorp/cb2ca356-a7f6-4091-81b0-1c7963273af8",
-      "posted_at": "2026-12-01T15:05:52.306000+00:00",
-      "first_seen_at": "2026-12-04T10:06:36.556148+00:00",
-      "last_seen_at": "2026-12-04T10:14:02.537466+00:00",
-      "score": 3
-    },
-    {
-      "source": "lever",
-      "job_id": "caa17b2d-5089-4c3f-9bd7-1c450c828dbb",
-      "title": "AI Engineer",
-      "company": "redhorsecorp",
-      "location": "Herndon, VA",
-      "url": "https://jobs.lever.co/redhorsecorp/caa17b2d-5089-4c3f-9bd7-1c450c828dbb",
-      "posted_at": "2026-12-01T14:34:03.409000+00:00",
-      "first_seen_at": "2026-12-04T10:06:36.556148+00:00",
-      "last_seen_at": "2026-12-04T10:14:02.537466+00:00",
-      "score": 2
     }
   ]
 }
