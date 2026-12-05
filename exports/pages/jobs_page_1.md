@@ -1,6 +1,6 @@
 # Jobs Feed (Page 1/1)
 
-_Last updated: 2026-12-05 00:08 CST_
+_Last updated: 2026-12-05 10:57 CST_
 
 | Posted | Company | Title | Location | Source |
 |---|---|---|---|---|
@@ -28,8 +28,5 @@ _Last updated: 2026-12-05 00:08 CST_
 | 2026-12-02 | pditechnologies | [Data Analyst (Mid-Level)](https://jobs.lever.co/pditechnologies/4da3f8f3-c26a-410d-97b0-d90030b3ef59) | Remote US | lever |
 | 2026-12-02 | NX1 Capital | [AI Engineer](https://news.ycombinator.com/item?id=50737644) | — | hn_hiring |
 | 2026-12-02 | FutureSearch | [Research Scientist](https://news.ycombinator.com/item?id=50734886) | REMOTE (London, SF), Full-time, https://futuresearch.ai Note: I advertised other (non-technical) roles in last month's "Who is hiring?" thread. I'm posting this month for Research Scientists, other roles are also at the link below. FutureSearch builds AI that predicts the future. You can see our public track record on our site. We launched the FutureSearch product this August. We also publish papers, benchmarks, and datasets, and do work for frontier AI labs. I'm the CEO, previously CTO of Metaculus and creator of Google's current internal prediction market. FutureSearch is 11 people, remote-first and concentrated in London. See the jobs and apply at https://futuresearch.ai/careers/ | hn_hiring |
-| 2026-12-02 | zoominfo | [Senior Software Engineer - AI Platform](https://www.zoominfo.com/careers?gh_jid=8909125002) | Bethesda, Maryland, United States; Remote-US-CA; Vancouver, Washington, United States; Waltham, Massachusetts, United States | greenhouse |
-| 2026-12-02 | gitlab | [Threat Research Engineer, Security Factory: Threat Research](https://job-boards.greenhouse.io/gitlab/jobs/8891698002) | Remote, Israel; Remote, Poland; Remote, United Kingdom | greenhouse |
-| 2026-12-02 | Virtusan | [Senior AI Engineer](https://news.ycombinator.com/item?id=50727185) | REMOTE (EU), Full-time Virtusan is a device-agnostic health coaching platform for sleep, stress and recovery. Users connect any wearable, and our coach app builds personal programs from a library of science-based protocols. You will be our first and only AI specialist, reporting to the COO. You will own: - Models that turn biometrics from many wearables into states like recovery and stress load (personal baselines, device switches, missing metrics) - A recommendation engine with classical ML (not an LLM wrapper) that sequences protocols and learns from what users do and how their biometrics respond - Evaluation for every model we ship: offline metrics, online experiments, monitoring Stack: Python, FastAPI, LangGraph, Azure. We want 6+ years in ML, strong statistics, and real experience with time series, recommenders or causal/uplift methods. If interested, please send a resume to basak@virtusan.com. | hn_hiring |
 
 [Back to README](../../README.md)

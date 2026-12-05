@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-05T06:08:45.730314+00:00",
+  "generated_at": "2026-12-05T16:57:11.106579+00:00",
   "timezone": "America/Chicago",
-  "count": 27,
+  "count": 24,
   "jobs": [
     {
       "source": "greenhouse",
@@ -11,8 +11,8 @@
       "location": "United States",
       "url": "https://jobs.elastic.co/jobs?gh_jid=8347901&gh_jid=8347901",
       "posted_at": "2026-12-05T05:07:55+00:00",
-      "first_seen_at": "2026-12-05T06:00:11.765257+00:00",
-      "last_seen_at": "2026-12-05T06:08:45.724518+00:00",
+      "first_seen_at": "2026-12-05T16:48:38.687303+00:00",
+      "last_seen_at": "2026-12-05T16:57:11.100585+00:00",
       "score": 0
     },
     {
@@ -23,8 +23,8 @@
       "location": "United States",
       "url": "https://jobs.elastic.co/jobs?gh_jid=8247144&gh_jid=8247144",
       "posted_at": "2026-12-05T05:07:41+00:00",
-      "first_seen_at": "2026-12-05T06:00:11.765257+00:00",
-      "last_seen_at": "2026-12-05T06:08:45.724518+00:00",
+      "first_seen_at": "2026-12-05T16:48:38.687303+00:00",
+      "last_seen_at": "2026-12-05T16:57:11.100585+00:00",
       "score": 0
     },
     {
@@ -35,8 +35,8 @@
       "location": "United States",
       "url": "https://jobs.elastic.co/jobs?gh_jid=8244449&gh_jid=8244449",
       "posted_at": "2026-12-05T05:07:40+00:00",
-      "first_seen_at": "2026-12-05T06:00:11.765257+00:00",
-      "last_seen_at": "2026-12-05T06:08:45.724518+00:00",
+      "first_seen_at": "2026-12-05T16:48:38.687303+00:00",
+      "last_seen_at": "2026-12-05T16:57:11.100585+00:00",
       "score": 1
     },
     {
@@ -47,8 +47,8 @@
       "location": "United States",
       "url": "https://jobs.elastic.co/jobs?gh_jid=8079640&gh_jid=8079640",
       "posted_at": "2026-12-05T05:07:16+00:00",
-      "first_seen_at": "2026-12-05T06:00:11.765257+00:00",
-      "last_seen_at": "2026-12-05T06:08:45.724518+00:00",
+      "first_seen_at": "2026-12-05T16:48:38.687303+00:00",
+      "last_seen_at": "2026-12-05T16:57:11.100585+00:00",
       "score": 0
     },
     {
@@ -59,8 +59,8 @@
       "location": "Remote",
       "url": "https://jobs.lever.co/redhorsecorp/b75795d9-0757-479e-a4f4-ec8ad4da4e28",
       "posted_at": "2026-12-04T20:17:04.211000+00:00",
-      "first_seen_at": "2026-12-05T06:00:59.344450+00:00",
-      "last_seen_at": "2026-12-05T06:08:45.724518+00:00",
+      "first_seen_at": "2026-12-05T16:49:25.557692+00:00",
+      "last_seen_at": "2026-12-05T16:57:11.100585+00:00",
       "score": 3
     },
     {
@@ -71,8 +71,8 @@
       "location": "New York, NY",
       "url": "https://jobs.lever.co/ro/fffb8ccd-bdca-4013-ac65-de9042a2af2a",
       "posted_at": "2026-12-04T20:02:08.867000+00:00",
-      "first_seen_at": "2026-12-05T06:00:26.670818+00:00",
-      "last_seen_at": "2026-12-05T06:08:45.724518+00:00",
+      "first_seen_at": "2026-12-05T16:48:55.060250+00:00",
+      "last_seen_at": "2026-12-05T16:57:11.100585+00:00",
       "score": 2
     },
     {
@@ -83,8 +83,8 @@
       "location": "Sunnyvale, CA",
       "url": "https://jobs.lever.co/ifm-us/e0e848cc-ec0b-40e4-83ed-4523dfa6e932",
       "posted_at": "2026-12-04T19:47:49.209000+00:00",
-      "first_seen_at": "2026-12-05T06:00:48.867424+00:00",
-      "last_seen_at": "2026-12-05T06:08:45.724518+00:00",
+      "first_seen_at": "2026-12-05T16:49:21.354163+00:00",
+      "last_seen_at": "2026-12-05T16:57:11.100585+00:00",
       "score": 4
     },
     {
@@ -95,8 +95,8 @@
       "location": "Sunnyvale, CA",
       "url": "https://jobs.lever.co/ifm-us/aeccf81c-6995-40b4-8e8d-8a8589590dd7",
       "posted_at": "2026-12-04T18:54:42.984000+00:00",
-      "first_seen_at": "2026-12-05T06:00:48.867424+00:00",
-      "last_seen_at": "2026-12-05T06:08:45.724518+00:00",
+      "first_seen_at": "2026-12-05T16:49:21.354163+00:00",
+      "last_seen_at": "2026-12-05T16:57:11.100585+00:00",
       "score": 4
     },
     {
@@ -107,8 +107,8 @@
       "location": "North Little Rock, AR",
       "url": "https://jobs.lever.co/acds/5fa35a2a-3e9c-462a-9639-f440e96e90af",
       "posted_at": "2026-12-04T18:47:33.191000+00:00",
-      "first_seen_at": "2026-12-05T06:01:15.453251+00:00",
-      "last_seen_at": "2026-12-05T06:08:45.724518+00:00",
+      "first_seen_at": "2026-12-05T16:49:34.800702+00:00",
+      "last_seen_at": "2026-12-05T16:57:11.100585+00:00",
       "score": 4
     },
     {
@@ -119,8 +119,8 @@
       "location": "REMOTE (US/Canada/Brazil/Poland/UK/India) Full-time AI Risk Decisioning\u2122 platform that helps organizations manage onboarding, fraud, credit, and compliance risks Open roles: - Vice President of Engineering, Manager of AI Agents, Sr./Staff Analytics & Data Architecture Engineer (US/Canada) - Sr./Staff Java Backend Engineer (Brazil/Poland/India) - Data Scientist (US/Canada) - Forward Deployment Engineer (Brazil) - Product Manager AML (US/Canada) - Product Manager Device and Behavior (US/Canada) apply at: https://jobs.ashbyhq.com/oscilar?utm_source=HackerNews",
       "url": "https://news.ycombinator.com/item?id=50763415",
       "posted_at": "2026-12-04T16:54:16+00:00",
-      "first_seen_at": "2026-12-05T06:01:32.130272+00:00",
-      "last_seen_at": "2026-12-05T06:08:45.724518+00:00",
+      "first_seen_at": "2026-12-05T16:49:39.960447+00:00",
+      "last_seen_at": "2026-12-05T16:57:11.100585+00:00",
       "score": 3
     },
     {
@@ -131,8 +131,8 @@
       "location": "United States",
       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8546367002",
       "posted_at": "2026-12-04T09:21:30+00:00",
-      "first_seen_at": "2026-12-05T06:00:06.417771+00:00",
-      "last_seen_at": "2026-12-05T06:08:45.724518+00:00",
+      "first_seen_at": "2026-12-05T16:48:29.128312+00:00",
+      "last_seen_at": "2026-12-05T16:57:11.100585+00:00",
       "score": 1
     },
     {
@@ -143,8 +143,8 @@
       "location": "United States",
       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8692962002",
       "posted_at": "2026-12-04T09:21:30+00:00",
-      "first_seen_at": "2026-12-05T06:00:06.417771+00:00",
-      "last_seen_at": "2026-12-05T06:08:45.724518+00:00",
+      "first_seen_at": "2026-12-05T16:48:29.128312+00:00",
+      "last_seen_at": "2026-12-05T16:57:11.100585+00:00",
       "score": 1
     },
     {
@@ -155,8 +155,8 @@
       "location": "Remote",
       "url": "https://jobs.lever.co/bhg-inc/73ef0433-7c19-42b2-b518-c4f2eea85d99",
       "posted_at": "2026-12-03T20:30:56.393000+00:00",
-      "first_seen_at": "2026-12-05T06:00:53.655259+00:00",
-      "last_seen_at": "2026-12-05T06:08:45.724518+00:00",
+      "first_seen_at": "2026-12-05T16:48:56.673849+00:00",
+      "last_seen_at": "2026-12-05T16:57:11.100585+00:00",
       "score": 7
     },
     {
@@ -167,8 +167,8 @@
       "location": "New York, NY",
       "url": "https://jobs.lever.co/ro/7797777e-8788-494e-b89f-a00404d44517",
       "posted_at": "2026-12-03T15:57:05.971000+00:00",
-      "first_seen_at": "2026-12-05T06:00:26.670818+00:00",
-      "last_seen_at": "2026-12-05T06:08:45.724518+00:00",
+      "first_seen_at": "2026-12-05T16:48:55.060250+00:00",
+      "last_seen_at": "2026-12-05T16:57:11.100585+00:00",
       "score": 4
     },
     {
@@ -179,8 +179,8 @@
       "location": "Cyprus - Remote",
       "url": "https://job-boards.greenhouse.io/wrike/jobs/4713777005",
       "posted_at": "2026-12-03T09:48:31+00:00",
-      "first_seen_at": "2026-12-05T06:00:13.043665+00:00",
-      "last_seen_at": "2026-12-05T06:08:45.724518+00:00",
+      "first_seen_at": "2026-12-05T16:48:36.279931+00:00",
+      "last_seen_at": "2026-12-05T16:57:11.100585+00:00",
       "score": 2
     },
     {
@@ -191,8 +191,8 @@
       "location": "Czech Republic - Remote",
       "url": "https://job-boards.greenhouse.io/wrike/jobs/4713775005",
       "posted_at": "2026-12-03T09:48:31+00:00",
-      "first_seen_at": "2026-12-05T06:00:13.043665+00:00",
-      "last_seen_at": "2026-12-05T06:08:45.724518+00:00",
+      "first_seen_at": "2026-12-05T16:48:36.279931+00:00",
+      "last_seen_at": "2026-12-05T16:57:11.100585+00:00",
       "score": 2
     },
     {
@@ -203,8 +203,8 @@
       "location": "Remote, Israel; Remote, Poland; Remote, United Kingdom",
       "url": "https://job-boards.greenhouse.io/gitlab/jobs/8937275002",
       "posted_at": "2026-12-03T09:21:16+00:00",
-      "first_seen_at": "2026-12-05T06:00:07.065368+00:00",
-      "last_seen_at": "2026-12-05T06:08:45.724518+00:00",
+      "first_seen_at": "2026-12-05T16:48:34.477479+00:00",
+      "last_seen_at": "2026-12-05T16:57:11.100585+00:00",
       "score": 2
     },
     {
@@ -215,8 +215,8 @@
       "location": "REMOTE (2h CET overlap), Full-time/Contract We build AgentBus: a distributed runtime for agents. We're early and small, so you'll work across the whole product. Source on GitHub: https://github.com/staysup/agentbus We're looking for: - Strong fundamentals in at least one general-purpose language. Our core is Go and the cockpit is TypeScript and React. - Good systems design: queues, leases, fencing, distributed algorithms. - Real fluency with AI coding agents, and a healthy suspicion of their output. - A habit of checking how others solved a problem before designing your own. We don't read resumes. We look at work you've done. No public work? A pull request counts too. Apply here: https://staysup.io/apply",
       "url": "https://news.ycombinator.com/item?id=50742258",
       "posted_at": "2026-12-03T07:54:32+00:00",
-      "first_seen_at": "2026-12-05T06:01:32.130272+00:00",
-      "last_seen_at": "2026-12-05T06:08:45.724518+00:00",
+      "first_seen_at": "2026-12-05T16:49:39.960447+00:00",
+      "last_seen_at": "2026-12-05T16:57:11.100585+00:00",
       "score": 3
     },
     {
@@ -227,8 +227,8 @@
       "location": "Los Angeles, CA, Hybrid, client sites, Full-time or contract, https://via-agentic.io We're a small AI consultancy building agents and automations, currently focused on the real estate segment. You'd be one of our first engineers, working directly with the founder: run discovery with clients, then ship production systems in weeks with n8n, Claude/OpenAI/Gemini and custom Python or TypeScript. You have 4+ years of Python or TypeScript, have shipped LLM integrations to production, live in or around LA and have US work authorization. To apply, email meyuhas@via-agentic.com with your CV or LinkedIn and one AI workflow you're proud of.",
       "url": "https://news.ycombinator.com/item?id=50740373",
       "posted_at": "2026-12-03T03:31:04+00:00",
-      "first_seen_at": "2026-12-05T06:01:32.130272+00:00",
-      "last_seen_at": "2026-12-05T06:08:45.724518+00:00",
+      "first_seen_at": "2026-12-05T16:49:39.960447+00:00",
+      "last_seen_at": "2026-12-05T16:57:11.100585+00:00",
       "score": 1
     },
     {
@@ -239,8 +239,8 @@
       "location": "Foster City, CA",
       "url": "https://jobs.lever.co/zoox/1394e247-f0fe-47eb-bafd-f2e26ac50138",
       "posted_at": "2026-12-03T00:35:14.860000+00:00",
-      "first_seen_at": "2026-12-05T06:00:38.468151+00:00",
-      "last_seen_at": "2026-12-05T06:08:45.724518+00:00",
+      "first_seen_at": "2026-12-05T16:48:32.225294+00:00",
+      "last_seen_at": "2026-12-05T16:57:11.100585+00:00",
       "score": 0
     },
     {
@@ -251,8 +251,8 @@
       "location": "Foster City, CA",
       "url": "https://jobs.lever.co/zoox/d6b1e528-9f98-4058-933c-5db49ccccb08",
       "posted_at": "2026-12-03T00:29:16.546000+00:00",
-      "first_seen_at": "2026-12-05T06:00:38.468151+00:00",
-      "last_seen_at": "2026-12-05T06:08:45.724518+00:00",
+      "first_seen_at": "2026-12-05T16:48:32.225294+00:00",
+      "last_seen_at": "2026-12-05T16:57:11.100585+00:00",
       "score": 1
     },
     {
@@ -263,8 +263,8 @@
       "location": "Remote US",
       "url": "https://jobs.lever.co/pditechnologies/4da3f8f3-c26a-410d-97b0-d90030b3ef59",
       "posted_at": "2026-12-02T23:21:42.767000+00:00",
-      "first_seen_at": "2026-12-05T06:01:08.668390+00:00",
-      "last_seen_at": "2026-12-05T06:08:45.724518+00:00",
+      "first_seen_at": "2026-12-05T16:49:33.889574+00:00",
+      "last_seen_at": "2026-12-05T16:57:11.100585+00:00",
       "score": 4
     },
     {
@@ -275,8 +275,8 @@
       "location": "",
       "url": "https://news.ycombinator.com/item?id=50737644",
       "posted_at": "2026-12-02T22:48:05+00:00",
-      "first_seen_at": "2026-12-05T06:01:32.130272+00:00",
-      "last_seen_at": "2026-12-05T06:08:45.724518+00:00",
+      "first_seen_at": "2026-12-05T16:49:39.960447+00:00",
+      "last_seen_at": "2026-12-05T16:57:11.100585+00:00",
       "score": 1
     },
     {
@@ -287,45 +287,9 @@
       "location": "REMOTE (London, SF), Full-time, https://futuresearch.ai Note: I advertised other (non-technical) roles in last month's \"Who is hiring?\" thread. I'm posting this month for Research Scientists, other roles are also at the link below. FutureSearch builds AI that predicts the future. You can see our public track record on our site. We launched the FutureSearch product this August. We also publish papers, benchmarks, and datasets, and do work for frontier AI labs. I'm the CEO, previously CTO of Metaculus and creator of Google's current internal prediction market. FutureSearch is 11 people, remote-first and concentrated in London. See the jobs and apply at https://futuresearch.ai/careers/",
       "url": "https://news.ycombinator.com/item?id=50734886",
       "posted_at": "2026-12-02T19:51:11+00:00",
-      "first_seen_at": "2026-12-05T06:01:32.130272+00:00",
-      "last_seen_at": "2026-12-05T06:08:45.724518+00:00",
+      "first_seen_at": "2026-12-05T16:49:39.960447+00:00",
+      "last_seen_at": "2026-12-05T16:57:11.100585+00:00",
       "score": 3
-    },
-    {
-      "source": "greenhouse",
-      "job_id": "8909125002",
-      "title": "Senior Software Engineer - AI Platform",
-      "company": "zoominfo",
-      "location": "Bethesda, Maryland, United States; Remote-US-CA; Vancouver, Washington, United States; Waltham, Massachusetts, United States",
-      "url": "https://www.zoominfo.com/careers?gh_jid=8909125002",
-      "posted_at": "2026-12-02T16:32:48+00:00",
-      "first_seen_at": "2026-12-05T06:00:12.361423+00:00",
-      "last_seen_at": "2026-12-05T06:08:45.724518+00:00",
-      "score": 2
-    },
-    {
-      "source": "greenhouse",
-      "job_id": "8891698002",
-      "title": "Threat Research Engineer, Security Factory: Threat Research",
-      "company": "gitlab",
-      "location": "Remote, Israel; Remote, Poland; Remote, United Kingdom",
-      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8891698002",
-      "posted_at": "2026-12-02T14:31:35+00:00",
-      "first_seen_at": "2026-12-05T06:00:07.065368+00:00",
-      "last_seen_at": "2026-12-05T06:08:45.724518+00:00",
-      "score": 3
-    },
-    {
-      "source": "hn_hiring",
-      "job_id": "50727185",
-      "title": "Senior AI Engineer",
-      "company": "Virtusan",
-      "location": "REMOTE (EU), Full-time Virtusan is a device-agnostic health coaching platform for sleep, stress and recovery. Users connect any wearable, and our coach app builds personal programs from a library of science-based protocols. You will be our first and only AI specialist, reporting to the COO. You will own: - Models that turn biometrics from many wearables into states like recovery and stress load (personal baselines, device switches, missing metrics) - A recommendation engine with classical ML (not an LLM wrapper) that sequences protocols and learns from what users do and how their biometrics respond - Evaluation for every model we ship: offline metrics, online experiments, monitoring Stack: Python, FastAPI, LangGraph, Azure. We want 6+ years in ML, strong statistics, and real experience with time series, recommenders or causal/uplift methods. If interested, please send a resume to basak@virtusan.com.",
-      "url": "https://news.ycombinator.com/item?id=50727185",
-      "posted_at": "2026-12-02T09:58:48+00:00",
-      "first_seen_at": "2026-12-05T06:01:32.130272+00:00",
-      "last_seen_at": "2026-12-05T06:08:45.724518+00:00",
-      "score": 2
     }
   ]
 }
