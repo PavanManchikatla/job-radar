@@ -1,10 +1,12 @@
 ## Jobs Feed (auto-updated)
 
 <!-- JOBS:START -->
-_Last updated: 2026-12-05 19:37 CST_
+_Last updated: 2026-12-06 07:01 CST_
 
 | Posted | Company | Title | Location | Source |
 |---|---|---|---|---|
+| 2026-12-06 | Melotech | [AI/ML Engineer](https://jobicy.com/jobs/167718-ai-ml-engineer) | Germany,  UK,  USA | jobicy |
+| 2026-12-06 | Melotech | [Data Scientist](https://jobicy.com/jobs/167693-data-scientist-8) | Germany,  UK,  USA | jobicy |
 | 2026-12-05 | elastic | [Senior Security Research Engineer](https://jobs.elastic.co/jobs?gh_jid=8347901&gh_jid=8347901) | United States | greenhouse |
 | 2026-12-05 | elastic | [Lead Data Engineer](https://jobs.elastic.co/jobs?gh_jid=8247144&gh_jid=8247144) | United States | greenhouse |
 | 2026-12-05 | elastic | [Analytics Engineer, HR Analytics](https://jobs.elastic.co/jobs?gh_jid=8244449&gh_jid=8244449) | United States | greenhouse |
@@ -19,9 +21,4 @@ _Last updated: 2026-12-05 19:37 CST_
 | 2026-12-04 | databricks | [Specialist Solutions Architect - Data Engineering & Warehousing (Financial Services)](https://databricks.com/company/careers/open-positions/job?gh_jid=8692962002) | United States | greenhouse |
 | 2026-12-03 | bhg-inc | [Business Intelligence Engineer](https://jobs.lever.co/bhg-inc/73ef0433-7c19-42b2-b518-c4f2eea85d99) | Remote | lever |
 | 2026-12-03 | ro | [Staff Data Analyst, Care Quality Analytics](https://jobs.lever.co/ro/7797777e-8788-494e-b89f-a00404d44517) | New York, NY | lever |
-| 2026-12-03 | wrike | [Senior Data Scientist](https://job-boards.greenhouse.io/wrike/jobs/4713777005) | Cyprus - Remote | greenhouse |
-| 2026-12-03 | wrike | [Senior Data Scientist](https://job-boards.greenhouse.io/wrike/jobs/4713775005) | Czech Republic - Remote | greenhouse |
-| 2026-12-03 | gitlab | [Senior Threat Research Engineer, Security Factory: Threat Research](https://job-boards.greenhouse.io/gitlab/jobs/8937275002) | Remote, Israel; Remote, Poland; Remote, United Kingdom | greenhouse |
-| 2026-12-03 | StaysUp | [AI Engineer / Founding Engineer](https://news.ycombinator.com/item?id=50742258) | REMOTE (2h CET overlap), Full-time/Contract We build AgentBus: a distributed runtime for agents. We're early and small, so you'll work across the whole product. Source on GitHub: https://github.com/staysup/agentbus We're looking for: - Strong fundamentals in at least one general-purpose language. Our core is Go and the cockpit is TypeScript and React. - Good systems design: queues, leases, fencing, distributed algorithms. - Real fluency with AI coding agents, and a healthy suspicion of their output. - A habit of checking how others solved a problem before designing your own. We don't read resumes. We look at work you've done. No public work? A pull request counts too. Apply here: https://staysup.io/apply | hn_hiring |
-| 2026-12-03 | Via Agentic | [AI Engineer (Forward Deployed)](https://news.ycombinator.com/item?id=50740373) | Los Angeles, CA, Hybrid, client sites, Full-time or contract, https://via-agentic.io We're a small AI consultancy building agents and automations, currently focused on the real estate segment. You'd be one of our first engineers, working directly with the founder: run discovery with clients, then ship production systems in weeks with n8n, Claude/OpenAI/Gemini and custom Python or TypeScript. You have 4+ years of Python or TypeScript, have shipped LLM integrations to production, live in or around LA and have US work authorization. To apply, email meyuhas@via-agentic.com with your CV or LinkedIn and one AI workflow you're proud of. | hn_hiring |
 <!-- JOBS:END -->
