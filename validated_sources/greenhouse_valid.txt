@@ -1,7 +1,6 @@
 hp
 databricks
 descript
-zoominfo
 6sense
 elastic
 netlify
