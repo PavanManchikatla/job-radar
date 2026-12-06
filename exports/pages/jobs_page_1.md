@@ -1,6 +1,6 @@
 # Jobs Feed (Page 1/1)
 
-_Last updated: 2026-12-05 10:57 CST_
+_Last updated: 2026-12-05 19:37 CST_
 
 | Posted | Company | Title | Location | Source |
 |---|---|---|---|---|
@@ -23,10 +23,5 @@ _Last updated: 2026-12-05 10:57 CST_
 | 2026-12-03 | gitlab | [Senior Threat Research Engineer, Security Factory: Threat Research](https://job-boards.greenhouse.io/gitlab/jobs/8937275002) | Remote, Israel; Remote, Poland; Remote, United Kingdom | greenhouse |
 | 2026-12-03 | StaysUp | [AI Engineer / Founding Engineer](https://news.ycombinator.com/item?id=50742258) | REMOTE (2h CET overlap), Full-time/Contract We build AgentBus: a distributed runtime for agents. We're early and small, so you'll work across the whole product. Source on GitHub: https://github.com/staysup/agentbus We're looking for: - Strong fundamentals in at least one general-purpose language. Our core is Go and the cockpit is TypeScript and React. - Good systems design: queues, leases, fencing, distributed algorithms. - Real fluency with AI coding agents, and a healthy suspicion of their output. - A habit of checking how others solved a problem before designing your own. We don't read resumes. We look at work you've done. No public work? A pull request counts too. Apply here: https://staysup.io/apply | hn_hiring |
 | 2026-12-03 | Via Agentic | [AI Engineer (Forward Deployed)](https://news.ycombinator.com/item?id=50740373) | Los Angeles, CA, Hybrid, client sites, Full-time or contract, https://via-agentic.io We're a small AI consultancy building agents and automations, currently focused on the real estate segment. You'd be one of our first engineers, working directly with the founder: run discovery with clients, then ship production systems in weeks with n8n, Claude/OpenAI/Gemini and custom Python or TypeScript. You have 4+ years of Python or TypeScript, have shipped LLM integrations to production, live in or around LA and have US work authorization. To apply, email meyuhas@via-agentic.com with your CV or LinkedIn and one AI workflow you're proud of. | hn_hiring |
-| 2026-12-03 | zoox | [Senior / Staff Machine Learning Engineer - Planning](https://jobs.lever.co/zoox/1394e247-f0fe-47eb-bafd-f2e26ac50138) | Foster City, CA | lever |
-| 2026-12-03 | zoox | [Machine Learning Engineer - Planning](https://jobs.lever.co/zoox/d6b1e528-9f98-4058-933c-5db49ccccb08) | Foster City, CA | lever |
-| 2026-12-02 | pditechnologies | [Data Analyst (Mid-Level)](https://jobs.lever.co/pditechnologies/4da3f8f3-c26a-410d-97b0-d90030b3ef59) | Remote US | lever |
-| 2026-12-02 | NX1 Capital | [AI Engineer](https://news.ycombinator.com/item?id=50737644) | — | hn_hiring |
-| 2026-12-02 | FutureSearch | [Research Scientist](https://news.ycombinator.com/item?id=50734886) | REMOTE (London, SF), Full-time, https://futuresearch.ai Note: I advertised other (non-technical) roles in last month's "Who is hiring?" thread. I'm posting this month for Research Scientists, other roles are also at the link below. FutureSearch builds AI that predicts the future. You can see our public track record on our site. We launched the FutureSearch product this August. We also publish papers, benchmarks, and datasets, and do work for frontier AI labs. I'm the CEO, previously CTO of Metaculus and creator of Google's current internal prediction market. FutureSearch is 11 people, remote-first and concentrated in London. See the jobs and apply at https://futuresearch.ai/careers/ | hn_hiring |
 
 [Back to README](../../README.md)
