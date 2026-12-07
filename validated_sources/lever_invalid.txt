@@ -9785,7 +9785,6 @@ morningbrew	no_matching_jobs
 moorecolson	no_matching_jobs
 mujininc	no_matching_jobs
 multiplylabs	no_matching_jobs
-musixmatch	no_matching_jobs
 missionwired	http_404
 jobgether	no_matching_jobs
 metr	no_matching_jobs
@@ -10086,7 +10085,6 @@ thrivecausemetics	no_matching_jobs
 tradeify	http_404
 tracktik	no_jobs
 trilogyfederal	http_404
-thinkahead	no_matching_jobs
 trunkio	no_jobs
 theodo	no_matching_jobs
 truv	no_matching_jobs
@@ -15645,7 +15643,6 @@ battlecreekchurch	http_404
 batterymetals	http_404
 bayzat	http_404
 bcg	http_404
-basis	no_matching_jobs
 beacondigitalmarketing	http_404
 beamy	http_404
 beam-impact	http_404

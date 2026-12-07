@@ -121,3 +121,6 @@ trevipay
 truezerotech
 viseven
 zaimler
+musixmatch
+thinkahead
+basis
