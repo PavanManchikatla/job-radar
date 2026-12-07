@@ -1,8 +1,44 @@
 {
-  "generated_at": "2026-12-06T22:46:46.620564+00:00",
+  "generated_at": "2026-12-07T06:22:18.137004+00:00",
   "timezone": "America/Chicago",
-  "count": 13,
+  "count": 16,
   "jobs": [
+    {
+      "source": "greenhouse",
+      "job_id": "8366661",
+      "title": "Marketing Analytics Manager, Revenue Operations",
+      "company": "dropbox",
+      "location": "Remote - Canada: Select locations",
+      "url": "https://jobs.dropbox.com/listing/8366661?gh_jid=8366661",
+      "posted_at": "2026-12-07T02:54:36+00:00",
+      "first_seen_at": "2026-12-07T06:14:45.809088+00:00",
+      "last_seen_at": "2026-12-07T06:22:18.122496+00:00",
+      "score": 2
+    },
+    {
+      "source": "greenhouse",
+      "job_id": "8366660",
+      "title": "Marketing Analytics Manager, Revenue Operations",
+      "company": "dropbox",
+      "location": "Remote - US: Select locations",
+      "url": "https://jobs.dropbox.com/listing/8366660?gh_jid=8366660",
+      "posted_at": "2026-12-07T02:54:28+00:00",
+      "first_seen_at": "2026-12-07T06:14:45.809088+00:00",
+      "last_seen_at": "2026-12-07T06:22:18.122496+00:00",
+      "score": 2
+    },
+    {
+      "source": "greenhouse",
+      "job_id": "8967979002",
+      "title": "Specialist Solutions Architect - Data Engineering (Digital Native Business)",
+      "company": "databricks",
+      "location": "United States",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8967979002",
+      "posted_at": "2026-12-07T02:00:11+00:00",
+      "first_seen_at": "2026-12-07T06:13:29.386705+00:00",
+      "last_seen_at": "2026-12-07T06:22:18.122496+00:00",
+      "score": 1
+    },
     {
       "source": "jobicy",
       "job_id": "167718",
@@ -11,8 +47,8 @@
       "location": "Germany,  UK,  USA",
       "url": "https://jobicy.com/jobs/167718-ai-ml-engineer",
       "posted_at": "2026-12-06T08:33:58+00:00",
-      "first_seen_at": "2026-12-06T22:38:49.467059+00:00",
-      "last_seen_at": "2026-12-06T22:46:46.613014+00:00",
+      "first_seen_at": "2026-12-07T06:14:34.204579+00:00",
+      "last_seen_at": "2026-12-07T06:22:18.122496+00:00",
       "score": 1
     },
     {
@@ -23,8 +59,8 @@
       "location": "United States",
       "url": "https://jobs.elastic.co/jobs?gh_jid=8347901&gh_jid=8347901",
       "posted_at": "2026-12-05T05:07:55+00:00",
-      "first_seen_at": "2026-12-06T22:37:43.405590+00:00",
-      "last_seen_at": "2026-12-06T22:46:46.613014+00:00",
+      "first_seen_at": "2026-12-07T06:13:29.927613+00:00",
+      "last_seen_at": "2026-12-07T06:22:18.122496+00:00",
       "score": 0
     },
     {
@@ -35,8 +71,8 @@
       "location": "United States",
       "url": "https://jobs.elastic.co/jobs?gh_jid=8247144&gh_jid=8247144",
       "posted_at": "2026-12-05T05:07:41+00:00",
-      "first_seen_at": "2026-12-06T22:37:43.405590+00:00",
-      "last_seen_at": "2026-12-06T22:46:46.613014+00:00",
+      "first_seen_at": "2026-12-07T06:13:29.927613+00:00",
+      "last_seen_at": "2026-12-07T06:22:18.122496+00:00",
       "score": 0
     },
     {
@@ -47,8 +83,8 @@
       "location": "United States",
       "url": "https://jobs.elastic.co/jobs?gh_jid=8244449&gh_jid=8244449",
       "posted_at": "2026-12-05T05:07:40+00:00",
-      "first_seen_at": "2026-12-06T22:37:43.405590+00:00",
-      "last_seen_at": "2026-12-06T22:46:46.613014+00:00",
+      "first_seen_at": "2026-12-07T06:13:29.927613+00:00",
+      "last_seen_at": "2026-12-07T06:22:18.122496+00:00",
       "score": 1
     },
     {
@@ -59,8 +95,8 @@
       "location": "United States",
       "url": "https://jobs.elastic.co/jobs?gh_jid=8079640&gh_jid=8079640",
       "posted_at": "2026-12-05T05:07:16+00:00",
-      "first_seen_at": "2026-12-06T22:37:43.405590+00:00",
-      "last_seen_at": "2026-12-06T22:46:46.613014+00:00",
+      "first_seen_at": "2026-12-07T06:13:29.927613+00:00",
+      "last_seen_at": "2026-12-07T06:22:18.122496+00:00",
       "score": 0
     },
     {
@@ -71,8 +107,8 @@
       "location": "Remote",
       "url": "https://jobs.lever.co/redhorsecorp/b75795d9-0757-479e-a4f4-ec8ad4da4e28",
       "posted_at": "2026-12-04T20:17:04.211000+00:00",
-      "first_seen_at": "2026-12-06T22:38:41.555139+00:00",
-      "last_seen_at": "2026-12-06T22:46:46.613014+00:00",
+      "first_seen_at": "2026-12-07T06:14:25.690583+00:00",
+      "last_seen_at": "2026-12-07T06:22:18.122496+00:00",
       "score": 3
     },
     {
@@ -83,8 +119,8 @@
       "location": "New York, NY",
       "url": "https://jobs.lever.co/ro/fffb8ccd-bdca-4013-ac65-de9042a2af2a",
       "posted_at": "2026-12-04T20:02:08.867000+00:00",
-      "first_seen_at": "2026-12-06T22:38:21.183957+00:00",
-      "last_seen_at": "2026-12-06T22:46:46.613014+00:00",
+      "first_seen_at": "2026-12-07T06:13:55.074689+00:00",
+      "last_seen_at": "2026-12-07T06:22:18.122496+00:00",
       "score": 2
     },
     {
@@ -95,8 +131,8 @@
       "location": "Sunnyvale, CA",
       "url": "https://jobs.lever.co/ifm-us/e0e848cc-ec0b-40e4-83ed-4523dfa6e932",
       "posted_at": "2026-12-04T19:47:49.209000+00:00",
-      "first_seen_at": "2026-12-06T22:38:45.780901+00:00",
-      "last_seen_at": "2026-12-06T22:46:46.613014+00:00",
+      "first_seen_at": "2026-12-07T06:14:34.371061+00:00",
+      "last_seen_at": "2026-12-07T06:22:18.122496+00:00",
       "score": 4
     },
     {
@@ -107,8 +143,8 @@
       "location": "Sunnyvale, CA",
       "url": "https://jobs.lever.co/ifm-us/aeccf81c-6995-40b4-8e8d-8a8589590dd7",
       "posted_at": "2026-12-04T18:54:42.984000+00:00",
-      "first_seen_at": "2026-12-06T22:38:45.780901+00:00",
-      "last_seen_at": "2026-12-06T22:46:46.613014+00:00",
+      "first_seen_at": "2026-12-07T06:14:34.371061+00:00",
+      "last_seen_at": "2026-12-07T06:22:18.122496+00:00",
       "score": 4
     },
     {
@@ -119,8 +155,8 @@
       "location": "North Little Rock, AR",
       "url": "https://jobs.lever.co/acds/5fa35a2a-3e9c-462a-9639-f440e96e90af",
       "posted_at": "2026-12-04T18:47:33.191000+00:00",
-      "first_seen_at": "2026-12-06T22:38:27.495894+00:00",
-      "last_seen_at": "2026-12-06T22:46:46.613014+00:00",
+      "first_seen_at": "2026-12-07T06:13:57.492049+00:00",
+      "last_seen_at": "2026-12-07T06:22:18.122496+00:00",
       "score": 4
     },
     {
@@ -131,8 +167,8 @@
       "location": "REMOTE (US/Canada/Brazil/Poland/UK/India) Full-time AI Risk Decisioning\u2122 platform that helps organizations manage onboarding, fraud, credit, and compliance risks Open roles: - Vice President of Engineering, Manager of AI Agents, Sr./Staff Analytics & Data Architecture Engineer (US/Canada) - Sr./Staff Java Backend Engineer (Brazil/Poland/India) - Data Scientist (US/Canada) - Forward Deployment Engineer (Brazil) - Product Manager AML (US/Canada) - Product Manager Device and Behavior (US/Canada) apply at: https://jobs.ashbyhq.com/oscilar?utm_source=HackerNews",
       "url": "https://news.ycombinator.com/item?id=50763415",
       "posted_at": "2026-12-04T16:54:16+00:00",
-      "first_seen_at": "2026-12-06T22:38:50.918185+00:00",
-      "last_seen_at": "2026-12-06T22:46:46.613014+00:00",
+      "first_seen_at": "2026-12-07T06:14:35.948642+00:00",
+      "last_seen_at": "2026-12-07T06:22:18.122496+00:00",
       "score": 3
     },
     {
@@ -143,8 +179,8 @@
       "location": "United States",
       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8546367002",
       "posted_at": "2026-12-04T09:21:30+00:00",
-      "first_seen_at": "2026-12-06T22:37:49.455764+00:00",
-      "last_seen_at": "2026-12-06T22:46:46.613014+00:00",
+      "first_seen_at": "2026-12-07T06:13:29.386705+00:00",
+      "last_seen_at": "2026-12-07T06:22:18.122496+00:00",
       "score": 1
     },
     {
@@ -155,8 +191,8 @@
       "location": "United States",
       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8692962002",
       "posted_at": "2026-12-04T09:21:30+00:00",
-      "first_seen_at": "2026-12-06T22:37:49.455764+00:00",
-      "last_seen_at": "2026-12-06T22:46:46.613014+00:00",
+      "first_seen_at": "2026-12-07T06:13:29.386705+00:00",
+      "last_seen_at": "2026-12-07T06:22:18.122496+00:00",
       "score": 1
     }
   ]

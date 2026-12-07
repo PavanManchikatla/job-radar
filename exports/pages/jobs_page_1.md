@@ -1,9 +1,12 @@
 # Jobs Feed (Page 1/1)
 
-_Last updated: 2026-12-06 16:46 CST_
+_Last updated: 2026-12-07 00:22 CST_
 
 | Posted | Company | Title | Location | Source |
 |---|---|---|---|---|
+| 2026-12-07 | dropbox | [Marketing Analytics Manager, Revenue Operations](https://jobs.dropbox.com/listing/8366661?gh_jid=8366661) | Remote - Canada: Select locations | greenhouse |
+| 2026-12-07 | dropbox | [Marketing Analytics Manager, Revenue Operations](https://jobs.dropbox.com/listing/8366660?gh_jid=8366660) | Remote - US: Select locations | greenhouse |
+| 2026-12-07 | databricks | [Specialist Solutions Architect - Data Engineering (Digital Native Business)](https://databricks.com/company/careers/open-positions/job?gh_jid=8967979002) | United States | greenhouse |
 | 2026-12-06 | Melotech | [AI/ML Engineer](https://jobicy.com/jobs/167718-ai-ml-engineer) | Germany,  UK,  USA | jobicy |
 | 2026-12-05 | elastic | [Senior Security Research Engineer](https://jobs.elastic.co/jobs?gh_jid=8347901&gh_jid=8347901) | United States | greenhouse |
 | 2026-12-05 | elastic | [Lead Data Engineer](https://jobs.elastic.co/jobs?gh_jid=8247144&gh_jid=8247144) | United States | greenhouse |

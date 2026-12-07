@@ -938,7 +938,6 @@ google drive	http_404
 zoho docs	http_404
 fboom	http_404
 uptobox	http_404
-dropbox	no_matching_jobs
 onedrive	http_404
 buildium	http_404
 resman	http_404
