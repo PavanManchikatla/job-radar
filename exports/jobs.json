@@ -1,8 +1,176 @@
 {
-  "generated_at": "2026-12-08T09:58:06.433420+00:00",
+  "generated_at": "2026-12-08T23:14:16.473299+00:00",
   "timezone": "America/Chicago",
-  "count": 9,
+  "count": 23,
   "jobs": [
+    {
+      "source": "greenhouse",
+      "job_id": "8864214002",
+      "title": "Tech Lead Manager, Machine Learning, Growth and Marketing   ",
+      "company": "chime",
+      "location": "San Francisco, CA, USA",
+      "url": "https://boards.greenhouse.io/chime/jobs/8864214002?gh_jid=8864214002",
+      "posted_at": "2026-12-08T21:47:28+00:00",
+      "first_seen_at": "2026-12-08T23:05:31.013640+00:00",
+      "last_seen_at": "2026-12-08T23:14:16.462292+00:00",
+      "score": -1
+    },
+    {
+      "source": "greenhouse",
+      "job_id": "8840205002",
+      "title": "Staff AI/ML Engineer",
+      "company": "chime",
+      "location": "San Francisco, CA, USA",
+      "url": "https://boards.greenhouse.io/chime/jobs/8840205002?gh_jid=8840205002",
+      "posted_at": "2026-12-08T21:47:08+00:00",
+      "first_seen_at": "2026-12-08T23:05:31.013640+00:00",
+      "last_seen_at": "2026-12-08T23:14:16.462292+00:00",
+      "score": 0
+    },
+    {
+      "source": "greenhouse",
+      "job_id": "8765684002",
+      "title": "Senior Software Engineer, Machine Learning Platform",
+      "company": "chime",
+      "location": "San Francisco, CA, USA",
+      "url": "https://boards.greenhouse.io/chime/jobs/8765684002?gh_jid=8765684002",
+      "posted_at": "2026-12-08T21:45:20+00:00",
+      "first_seen_at": "2026-12-08T23:05:31.013640+00:00",
+      "last_seen_at": "2026-12-08T23:14:16.462292+00:00",
+      "score": 0
+    },
+    {
+      "source": "greenhouse",
+      "job_id": "8765680002",
+      "title": "Director, Machine Learning Engineering",
+      "company": "chime",
+      "location": "San Francisco, CA, USA",
+      "url": "https://boards.greenhouse.io/chime/jobs/8765680002?gh_jid=8765680002",
+      "posted_at": "2026-12-08T21:44:29+00:00",
+      "first_seen_at": "2026-12-08T23:05:31.013640+00:00",
+      "last_seen_at": "2026-12-08T23:14:16.462292+00:00",
+      "score": 1
+    },
+    {
+      "source": "greenhouse",
+      "job_id": "8765690002",
+      "title": "Director, Data Engineering",
+      "company": "chime",
+      "location": "San Francisco, CA, USA",
+      "url": "https://boards.greenhouse.io/chime/jobs/8765690002?gh_jid=8765690002",
+      "posted_at": "2026-12-08T21:44:14+00:00",
+      "first_seen_at": "2026-12-08T23:05:31.013640+00:00",
+      "last_seen_at": "2026-12-08T23:14:16.462292+00:00",
+      "score": 1
+    },
+    {
+      "source": "lever",
+      "job_id": "d94592cf-cbc6-4966-9761-e7e07b40da3b",
+      "title": "Senior/Staff Software Engineer, ML Performance Optimization",
+      "company": "zoox",
+      "location": "Foster City, CA",
+      "url": "https://jobs.lever.co/zoox/d94592cf-cbc6-4966-9761-e7e07b40da3b",
+      "posted_at": "2026-12-08T21:13:00.218000+00:00",
+      "first_seen_at": "2026-12-08T23:05:29.283343+00:00",
+      "last_seen_at": "2026-12-08T23:14:16.462292+00:00",
+      "score": 0
+    },
+    {
+      "source": "lever",
+      "job_id": "bcbca84c-35b2-4d7d-aa9b-e3a0405e8cf3",
+      "title": "Programmer Analyst - Marketing Analytics (entry-level data scientist)",
+      "company": "datalabusa",
+      "location": "Germantown, MD",
+      "url": "https://jobs.lever.co/datalabusa/bcbca84c-35b2-4d7d-aa9b-e3a0405e8cf3",
+      "posted_at": "2026-12-08T21:07:41.728000+00:00",
+      "first_seen_at": "2026-12-08T23:06:22.962873+00:00",
+      "last_seen_at": "2026-12-08T23:14:16.462292+00:00",
+      "score": 5
+    },
+    {
+      "source": "greenhouse",
+      "job_id": "8244449",
+      "title": "Analytics Engineer, HR Analytics",
+      "company": "elastic",
+      "location": "United States",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8244449&gh_jid=8244449",
+      "posted_at": "2026-12-08T19:44:03+00:00",
+      "first_seen_at": "2026-12-08T23:05:33.942448+00:00",
+      "last_seen_at": "2026-12-08T23:14:16.462292+00:00",
+      "score": 1
+    },
+    {
+      "source": "greenhouse",
+      "job_id": "8079640",
+      "title": "GenAI Security - Principal Security Research Engineer ",
+      "company": "elastic",
+      "location": "United States",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8079640&gh_jid=8079640",
+      "posted_at": "2026-12-08T19:44:03+00:00",
+      "first_seen_at": "2026-12-08T23:05:33.942448+00:00",
+      "last_seen_at": "2026-12-08T23:14:16.462292+00:00",
+      "score": 0
+    },
+    {
+      "source": "greenhouse",
+      "job_id": "8247144",
+      "title": "Lead Data Engineer",
+      "company": "elastic",
+      "location": "United States",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8247144&gh_jid=8247144",
+      "posted_at": "2026-12-08T19:44:03+00:00",
+      "first_seen_at": "2026-12-08T23:05:33.942448+00:00",
+      "last_seen_at": "2026-12-08T23:14:16.462292+00:00",
+      "score": 0
+    },
+    {
+      "source": "greenhouse",
+      "job_id": "8347901",
+      "title": "Senior Security Research Engineer",
+      "company": "elastic",
+      "location": "United States",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8347901&gh_jid=8347901",
+      "posted_at": "2026-12-08T19:44:03+00:00",
+      "first_seen_at": "2026-12-08T23:05:33.942448+00:00",
+      "last_seen_at": "2026-12-08T23:14:16.462292+00:00",
+      "score": 0
+    },
+    {
+      "source": "greenhouse",
+      "job_id": "8064973",
+      "title": "Sr. Machine Learning Engineer",
+      "company": "6sense",
+      "location": "San Francisco, California, United States",
+      "url": "https://boards.greenhouse.io/6sense/jobs/8064973?gh_jid=8064973",
+      "posted_at": "2026-12-08T19:41:57+00:00",
+      "first_seen_at": "2026-12-08T23:05:34.560780+00:00",
+      "last_seen_at": "2026-12-08T23:14:16.462292+00:00",
+      "score": 1
+    },
+    {
+      "source": "greenhouse",
+      "job_id": "6281810004",
+      "title": "Senior Data Scientist",
+      "company": "dataiku",
+      "location": "United States, Remote",
+      "url": "https://job-boards.greenhouse.io/dataiku/jobs/6281810004",
+      "posted_at": "2026-12-08T16:18:23+00:00",
+      "first_seen_at": "2026-12-08T23:06:38.658271+00:00",
+      "last_seen_at": "2026-12-08T23:14:16.462292+00:00",
+      "score": 2
+    },
+    {
+      "source": "lever",
+      "job_id": "9fed1b41-9ae8-401b-9755-e49ce5b0f7bb",
+      "title": "Senior Data Scientist",
+      "company": "steerbridge",
+      "location": "Vienna, VA",
+      "url": "https://jobs.lever.co/steerbridge/9fed1b41-9ae8-401b-9755-e49ce5b0f7bb",
+      "posted_at": "2026-12-08T14:48:41.375000+00:00",
+      "first_seen_at": "2026-12-08T23:05:47.301519+00:00",
+      "last_seen_at": "2026-12-08T23:14:16.462292+00:00",
+      "score": 0
+    },
     {
       "source": "greenhouse",
       "job_id": "8967979002",
@@ -11,8 +179,8 @@
       "location": "United States",
       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8967979002",
       "posted_at": "2026-12-08T04:11:53+00:00",
-      "first_seen_at": "2026-12-08T09:49:19.611634+00:00",
-      "last_seen_at": "2026-12-08T09:58:06.414220+00:00",
+      "first_seen_at": "2026-12-08T23:05:29.833533+00:00",
+      "last_seen_at": "2026-12-08T23:14:16.462292+00:00",
       "score": 1
     },
     {
@@ -23,8 +191,8 @@
       "location": "Remote, Canada",
       "url": "https://job-boards.greenhouse.io/gitlab/jobs/8698330002",
       "posted_at": "2026-12-07T23:48:55+00:00",
-      "first_seen_at": "2026-12-08T09:49:21.398558+00:00",
-      "last_seen_at": "2026-12-08T09:58:06.414220+00:00",
+      "first_seen_at": "2026-12-08T23:05:27.412672+00:00",
+      "last_seen_at": "2026-12-08T23:14:16.462292+00:00",
       "score": 3
     },
     {
@@ -35,8 +203,8 @@
       "location": "Chicago, United States",
       "url": "https://job-boards.eu.greenhouse.io/imc/jobs/5058661101",
       "posted_at": "2026-12-07T21:05:50+00:00",
-      "first_seen_at": "2026-12-08T09:49:22.625601+00:00",
-      "last_seen_at": "2026-12-08T09:58:06.414220+00:00",
+      "first_seen_at": "2026-12-08T23:05:32.752624+00:00",
+      "last_seen_at": "2026-12-08T23:14:16.462292+00:00",
       "score": 1
     },
     {
@@ -47,8 +215,8 @@
       "location": "United States",
       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8546367002",
       "posted_at": "2026-12-07T18:25:48+00:00",
-      "first_seen_at": "2026-12-08T09:49:19.611634+00:00",
-      "last_seen_at": "2026-12-08T09:58:06.414220+00:00",
+      "first_seen_at": "2026-12-08T23:05:29.833533+00:00",
+      "last_seen_at": "2026-12-08T23:14:16.462292+00:00",
       "score": 1
     },
     {
@@ -59,8 +227,8 @@
       "location": "Remote",
       "url": "https://job-boards.greenhouse.io/netlify/jobs/8859322002",
       "posted_at": "2026-12-07T18:15:23+00:00",
-      "first_seen_at": "2026-12-08T09:49:20.192354+00:00",
-      "last_seen_at": "2026-12-08T09:58:06.414220+00:00",
+      "first_seen_at": "2026-12-08T23:05:26.226868+00:00",
+      "last_seen_at": "2026-12-08T23:14:16.462292+00:00",
       "score": 2
     },
     {
@@ -71,8 +239,8 @@
       "location": "United States",
       "url": "https://jobs.lever.co/basis/37da5307-8ac1-4394-8590-eacbe6408c2e",
       "posted_at": "2026-12-07T16:56:03.974000+00:00",
-      "first_seen_at": "2026-12-08T09:50:20.829577+00:00",
-      "last_seen_at": "2026-12-08T09:58:06.414220+00:00",
+      "first_seen_at": "2026-12-08T23:06:31.087505+00:00",
+      "last_seen_at": "2026-12-08T23:14:16.462292+00:00",
       "score": 1
     },
     {
@@ -83,8 +251,8 @@
       "location": "Bologna or Remote",
       "url": "https://jobs.lever.co/musixmatch/36fa6d33-47c8-4a2f-9d4f-129c0f02bef8",
       "posted_at": "2026-12-07T15:40:58.204000+00:00",
-      "first_seen_at": "2026-12-08T09:50:22.579294+00:00",
-      "last_seen_at": "2026-12-08T09:58:06.414220+00:00",
+      "first_seen_at": "2026-12-08T23:06:33.241659+00:00",
+      "last_seen_at": "2026-12-08T23:14:16.462292+00:00",
       "score": 5
     },
     {
@@ -95,8 +263,8 @@
       "location": "Remote - Canada: Select locations",
       "url": "https://jobs.dropbox.com/listing/8366661?gh_jid=8366661",
       "posted_at": "2026-12-07T02:54:36+00:00",
-      "first_seen_at": "2026-12-08T09:49:20.824811+00:00",
-      "last_seen_at": "2026-12-08T09:58:06.414220+00:00",
+      "first_seen_at": "2026-12-08T23:05:31.545624+00:00",
+      "last_seen_at": "2026-12-08T23:14:16.462292+00:00",
       "score": 2
     },
     {
@@ -107,8 +275,8 @@
       "location": "Remote - US: Select locations",
       "url": "https://jobs.dropbox.com/listing/8366660?gh_jid=8366660",
       "posted_at": "2026-12-07T02:54:28+00:00",
-      "first_seen_at": "2026-12-08T09:49:20.824811+00:00",
-      "last_seen_at": "2026-12-08T09:58:06.414220+00:00",
+      "first_seen_at": "2026-12-08T23:05:31.545624+00:00",
+      "last_seen_at": "2026-12-08T23:14:16.462292+00:00",
       "score": 2
     }
   ]

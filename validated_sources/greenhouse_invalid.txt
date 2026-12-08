@@ -284,7 +284,6 @@ anaconda	http_404
 microstrategy	http_404
 businessobjects	http_404
 pentaho	http_404
-dataiku	no_matching_jobs
 cognos	http_404
 yellowfin	http_404
 grow	http_404

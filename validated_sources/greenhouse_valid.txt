@@ -16,3 +16,4 @@ gemini
 bitgo
 chime
 dropbox
+dataiku
