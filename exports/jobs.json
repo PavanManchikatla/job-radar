@@ -1,8 +1,20 @@
 {
-  "generated_at": "2026-12-08T23:14:16.473299+00:00",
+  "generated_at": "2026-12-09T09:47:34.640431+00:00",
   "timezone": "America/Chicago",
-  "count": 23,
+  "count": 24,
   "jobs": [
+    {
+      "source": "jobicy",
+      "job_id": "159746",
+      "title": "Staff Data Analyst, Marketing",
+      "company": "1Password",
+      "location": "Canada,  USA",
+      "url": "https://jobicy.com/jobs/159746-staff-data-analyst-marketing",
+      "posted_at": "2026-12-09T03:25:39+00:00",
+      "first_seen_at": "2026-12-09T09:39:53.331932+00:00",
+      "last_seen_at": "2026-12-09T09:47:34.474969+00:00",
+      "score": 0
+    },
     {
       "source": "greenhouse",
       "job_id": "8864214002",
@@ -11,8 +23,8 @@
       "location": "San Francisco, CA, USA",
       "url": "https://boards.greenhouse.io/chime/jobs/8864214002?gh_jid=8864214002",
       "posted_at": "2026-12-08T21:47:28+00:00",
-      "first_seen_at": "2026-12-08T23:05:31.013640+00:00",
-      "last_seen_at": "2026-12-08T23:14:16.462292+00:00",
+      "first_seen_at": "2026-12-09T09:38:53.752190+00:00",
+      "last_seen_at": "2026-12-09T09:47:34.474969+00:00",
       "score": -1
     },
     {
@@ -23,8 +35,8 @@
       "location": "San Francisco, CA, USA",
       "url": "https://boards.greenhouse.io/chime/jobs/8840205002?gh_jid=8840205002",
       "posted_at": "2026-12-08T21:47:08+00:00",
-      "first_seen_at": "2026-12-08T23:05:31.013640+00:00",
-      "last_seen_at": "2026-12-08T23:14:16.462292+00:00",
+      "first_seen_at": "2026-12-09T09:38:53.752190+00:00",
+      "last_seen_at": "2026-12-09T09:47:34.474969+00:00",
       "score": 0
     },
     {
@@ -35,8 +47,8 @@
       "location": "San Francisco, CA, USA",
       "url": "https://boards.greenhouse.io/chime/jobs/8765684002?gh_jid=8765684002",
       "posted_at": "2026-12-08T21:45:20+00:00",
-      "first_seen_at": "2026-12-08T23:05:31.013640+00:00",
-      "last_seen_at": "2026-12-08T23:14:16.462292+00:00",
+      "first_seen_at": "2026-12-09T09:38:53.752190+00:00",
+      "last_seen_at": "2026-12-09T09:47:34.474969+00:00",
       "score": 0
     },
     {
@@ -47,8 +59,8 @@
       "location": "San Francisco, CA, USA",
       "url": "https://boards.greenhouse.io/chime/jobs/8765680002?gh_jid=8765680002",
       "posted_at": "2026-12-08T21:44:29+00:00",
-      "first_seen_at": "2026-12-08T23:05:31.013640+00:00",
-      "last_seen_at": "2026-12-08T23:14:16.462292+00:00",
+      "first_seen_at": "2026-12-09T09:38:53.752190+00:00",
+      "last_seen_at": "2026-12-09T09:47:34.474969+00:00",
       "score": 1
     },
     {
@@ -59,8 +71,8 @@
       "location": "San Francisco, CA, USA",
       "url": "https://boards.greenhouse.io/chime/jobs/8765690002?gh_jid=8765690002",
       "posted_at": "2026-12-08T21:44:14+00:00",
-      "first_seen_at": "2026-12-08T23:05:31.013640+00:00",
-      "last_seen_at": "2026-12-08T23:14:16.462292+00:00",
+      "first_seen_at": "2026-12-09T09:38:53.752190+00:00",
+      "last_seen_at": "2026-12-09T09:47:34.474969+00:00",
       "score": 1
     },
     {
@@ -71,8 +83,8 @@
       "location": "Foster City, CA",
       "url": "https://jobs.lever.co/zoox/d94592cf-cbc6-4966-9761-e7e07b40da3b",
       "posted_at": "2026-12-08T21:13:00.218000+00:00",
-      "first_seen_at": "2026-12-08T23:05:29.283343+00:00",
-      "last_seen_at": "2026-12-08T23:14:16.462292+00:00",
+      "first_seen_at": "2026-12-09T09:38:48.590226+00:00",
+      "last_seen_at": "2026-12-09T09:47:34.474969+00:00",
       "score": 0
     },
     {
@@ -83,8 +95,8 @@
       "location": "Germantown, MD",
       "url": "https://jobs.lever.co/datalabusa/bcbca84c-35b2-4d7d-aa9b-e3a0405e8cf3",
       "posted_at": "2026-12-08T21:07:41.728000+00:00",
-      "first_seen_at": "2026-12-08T23:06:22.962873+00:00",
-      "last_seen_at": "2026-12-08T23:14:16.462292+00:00",
+      "first_seen_at": "2026-12-09T09:39:34.524000+00:00",
+      "last_seen_at": "2026-12-09T09:47:34.474969+00:00",
       "score": 5
     },
     {
@@ -95,8 +107,8 @@
       "location": "United States",
       "url": "https://jobs.elastic.co/jobs?gh_jid=8244449&gh_jid=8244449",
       "posted_at": "2026-12-08T19:44:03+00:00",
-      "first_seen_at": "2026-12-08T23:05:33.942448+00:00",
-      "last_seen_at": "2026-12-08T23:14:16.462292+00:00",
+      "first_seen_at": "2026-12-09T09:38:51.983394+00:00",
+      "last_seen_at": "2026-12-09T09:47:34.474969+00:00",
       "score": 1
     },
     {
@@ -107,8 +119,8 @@
       "location": "United States",
       "url": "https://jobs.elastic.co/jobs?gh_jid=8079640&gh_jid=8079640",
       "posted_at": "2026-12-08T19:44:03+00:00",
-      "first_seen_at": "2026-12-08T23:05:33.942448+00:00",
-      "last_seen_at": "2026-12-08T23:14:16.462292+00:00",
+      "first_seen_at": "2026-12-09T09:38:51.983394+00:00",
+      "last_seen_at": "2026-12-09T09:47:34.474969+00:00",
       "score": 0
     },
     {
@@ -119,8 +131,8 @@
       "location": "United States",
       "url": "https://jobs.elastic.co/jobs?gh_jid=8247144&gh_jid=8247144",
       "posted_at": "2026-12-08T19:44:03+00:00",
-      "first_seen_at": "2026-12-08T23:05:33.942448+00:00",
-      "last_seen_at": "2026-12-08T23:14:16.462292+00:00",
+      "first_seen_at": "2026-12-09T09:38:51.983394+00:00",
+      "last_seen_at": "2026-12-09T09:47:34.474969+00:00",
       "score": 0
     },
     {
@@ -131,8 +143,8 @@
       "location": "United States",
       "url": "https://jobs.elastic.co/jobs?gh_jid=8347901&gh_jid=8347901",
       "posted_at": "2026-12-08T19:44:03+00:00",
-      "first_seen_at": "2026-12-08T23:05:33.942448+00:00",
-      "last_seen_at": "2026-12-08T23:14:16.462292+00:00",
+      "first_seen_at": "2026-12-09T09:38:51.983394+00:00",
+      "last_seen_at": "2026-12-09T09:47:34.474969+00:00",
       "score": 0
     },
     {
@@ -143,8 +155,8 @@
       "location": "San Francisco, California, United States",
       "url": "https://boards.greenhouse.io/6sense/jobs/8064973?gh_jid=8064973",
       "posted_at": "2026-12-08T19:41:57+00:00",
-      "first_seen_at": "2026-12-08T23:05:34.560780+00:00",
-      "last_seen_at": "2026-12-08T23:14:16.462292+00:00",
+      "first_seen_at": "2026-12-09T09:38:45.361679+00:00",
+      "last_seen_at": "2026-12-09T09:47:34.474969+00:00",
       "score": 1
     },
     {
@@ -155,8 +167,8 @@
       "location": "United States, Remote",
       "url": "https://job-boards.greenhouse.io/dataiku/jobs/6281810004",
       "posted_at": "2026-12-08T16:18:23+00:00",
-      "first_seen_at": "2026-12-08T23:06:38.658271+00:00",
-      "last_seen_at": "2026-12-08T23:14:16.462292+00:00",
+      "first_seen_at": "2026-12-09T09:38:46.550193+00:00",
+      "last_seen_at": "2026-12-09T09:47:34.474969+00:00",
       "score": 2
     },
     {
@@ -167,8 +179,8 @@
       "location": "Vienna, VA",
       "url": "https://jobs.lever.co/steerbridge/9fed1b41-9ae8-401b-9755-e49ce5b0f7bb",
       "posted_at": "2026-12-08T14:48:41.375000+00:00",
-      "first_seen_at": "2026-12-08T23:05:47.301519+00:00",
-      "last_seen_at": "2026-12-08T23:14:16.462292+00:00",
+      "first_seen_at": "2026-12-09T09:39:29.003820+00:00",
+      "last_seen_at": "2026-12-09T09:47:34.474969+00:00",
       "score": 0
     },
     {
@@ -179,8 +191,8 @@
       "location": "United States",
       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8967979002",
       "posted_at": "2026-12-08T04:11:53+00:00",
-      "first_seen_at": "2026-12-08T23:05:29.833533+00:00",
-      "last_seen_at": "2026-12-08T23:14:16.462292+00:00",
+      "first_seen_at": "2026-12-09T09:38:55.056938+00:00",
+      "last_seen_at": "2026-12-09T09:47:34.474969+00:00",
       "score": 1
     },
     {
@@ -191,8 +203,8 @@
       "location": "Remote, Canada",
       "url": "https://job-boards.greenhouse.io/gitlab/jobs/8698330002",
       "posted_at": "2026-12-07T23:48:55+00:00",
-      "first_seen_at": "2026-12-08T23:05:27.412672+00:00",
-      "last_seen_at": "2026-12-08T23:14:16.462292+00:00",
+      "first_seen_at": "2026-12-09T09:38:45.965987+00:00",
+      "last_seen_at": "2026-12-09T09:47:34.474969+00:00",
       "score": 3
     },
     {
@@ -203,8 +215,8 @@
       "location": "Chicago, United States",
       "url": "https://job-boards.eu.greenhouse.io/imc/jobs/5058661101",
       "posted_at": "2026-12-07T21:05:50+00:00",
-      "first_seen_at": "2026-12-08T23:05:32.752624+00:00",
-      "last_seen_at": "2026-12-08T23:14:16.462292+00:00",
+      "first_seen_at": "2026-12-09T09:38:54.372668+00:00",
+      "last_seen_at": "2026-12-09T09:47:34.474969+00:00",
       "score": 1
     },
     {
@@ -215,8 +227,8 @@
       "location": "United States",
       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8546367002",
       "posted_at": "2026-12-07T18:25:48+00:00",
-      "first_seen_at": "2026-12-08T23:05:29.833533+00:00",
-      "last_seen_at": "2026-12-08T23:14:16.462292+00:00",
+      "first_seen_at": "2026-12-09T09:38:55.056938+00:00",
+      "last_seen_at": "2026-12-09T09:47:34.474969+00:00",
       "score": 1
     },
     {
@@ -227,8 +239,8 @@
       "location": "Remote",
       "url": "https://job-boards.greenhouse.io/netlify/jobs/8859322002",
       "posted_at": "2026-12-07T18:15:23+00:00",
-      "first_seen_at": "2026-12-08T23:05:26.226868+00:00",
-      "last_seen_at": "2026-12-08T23:14:16.462292+00:00",
+      "first_seen_at": "2026-12-09T09:38:55.610869+00:00",
+      "last_seen_at": "2026-12-09T09:47:34.474969+00:00",
       "score": 2
     },
     {
@@ -239,8 +251,8 @@
       "location": "United States",
       "url": "https://jobs.lever.co/basis/37da5307-8ac1-4394-8590-eacbe6408c2e",
       "posted_at": "2026-12-07T16:56:03.974000+00:00",
-      "first_seen_at": "2026-12-08T23:06:31.087505+00:00",
-      "last_seen_at": "2026-12-08T23:14:16.462292+00:00",
+      "first_seen_at": "2026-12-09T09:39:49.201636+00:00",
+      "last_seen_at": "2026-12-09T09:47:34.474969+00:00",
       "score": 1
     },
     {
@@ -251,8 +263,8 @@
       "location": "Bologna or Remote",
       "url": "https://jobs.lever.co/musixmatch/36fa6d33-47c8-4a2f-9d4f-129c0f02bef8",
       "posted_at": "2026-12-07T15:40:58.204000+00:00",
-      "first_seen_at": "2026-12-08T23:06:33.241659+00:00",
-      "last_seen_at": "2026-12-08T23:14:16.462292+00:00",
+      "first_seen_at": "2026-12-09T09:39:53.737659+00:00",
+      "last_seen_at": "2026-12-09T09:47:34.474969+00:00",
       "score": 5
     },
     {
@@ -263,8 +275,8 @@
       "location": "Remote - Canada: Select locations",
       "url": "https://jobs.dropbox.com/listing/8366661?gh_jid=8366661",
       "posted_at": "2026-12-07T02:54:36+00:00",
-      "first_seen_at": "2026-12-08T23:05:31.545624+00:00",
-      "last_seen_at": "2026-12-08T23:14:16.462292+00:00",
+      "first_seen_at": "2026-12-09T09:38:49.578925+00:00",
+      "last_seen_at": "2026-12-09T09:47:34.474969+00:00",
       "score": 2
     },
     {
@@ -275,8 +287,8 @@
       "location": "Remote - US: Select locations",
       "url": "https://jobs.dropbox.com/listing/8366660?gh_jid=8366660",
       "posted_at": "2026-12-07T02:54:28+00:00",
-      "first_seen_at": "2026-12-08T23:05:31.545624+00:00",
-      "last_seen_at": "2026-12-08T23:14:16.462292+00:00",
+      "first_seen_at": "2026-12-09T09:38:49.578925+00:00",
+      "last_seen_at": "2026-12-09T09:47:34.474969+00:00",
       "score": 2
     }
   ]
