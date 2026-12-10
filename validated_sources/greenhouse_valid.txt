@@ -17,3 +17,4 @@ bitgo
 chime
 dropbox
 dataiku
+coinbase

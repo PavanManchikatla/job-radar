@@ -645,7 +645,6 @@ wolverine	http_404
 headlands tech	http_404
 five rings	http_404
 wintermute	http_404
-coinbase	no_matching_jobs
 circle	http_404
 kraken	http_404
 bitstamp	http_404
