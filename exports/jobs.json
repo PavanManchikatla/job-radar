@@ -1,8 +1,116 @@
 {
-  "generated_at": "2026-12-10T02:32:16.953759+00:00",
+  "generated_at": "2026-12-10T19:21:43.498822+00:00",
   "timezone": "America/Chicago",
-  "count": 26,
+  "count": 29,
   "jobs": [
+    {
+      "source": "greenhouse",
+      "job_id": "8373646",
+      "title": "Quantitative Researcher",
+      "company": "aqr",
+      "location": "Greenwich, CT",
+      "url": "https://careers.aqr.com/jobs?gh_jid=8373646&gh_jid=8373646",
+      "posted_at": "2026-12-10T17:21:38+00:00",
+      "first_seen_at": "2026-12-10T19:12:50.817929+00:00",
+      "last_seen_at": "2026-12-10T19:21:43.493102+00:00",
+      "score": 0
+    },
+    {
+      "source": "greenhouse",
+      "job_id": "7967440003",
+      "title": "Applied Research Scientist, AI Research",
+      "company": "descript",
+      "location": "San Francisco, CA or Remote, US",
+      "url": "https://boards.greenhouse.io/descript/jobs/7967440003?gh_jid=7967440003",
+      "posted_at": "2026-12-10T17:13:31+00:00",
+      "first_seen_at": "2026-12-10T19:12:55.608846+00:00",
+      "last_seen_at": "2026-12-10T19:21:43.493102+00:00",
+      "score": 3
+    },
+    {
+      "source": "lever",
+      "job_id": "978063ac-f71a-4bfa-973a-4de0c65ec344",
+      "title": "Quant Developer (Early Career)",
+      "company": "gauntlet",
+      "location": "New York City / San Francisco / Los Angeles / Remote",
+      "url": "https://jobs.lever.co/gauntlet/978063ac-f71a-4bfa-973a-4de0c65ec344",
+      "posted_at": "2026-12-10T16:44:12.002000+00:00",
+      "first_seen_at": "2026-12-10T19:13:03.314600+00:00",
+      "last_seen_at": "2026-12-10T19:21:43.493102+00:00",
+      "score": 3
+    },
+    {
+      "source": "lever",
+      "job_id": "b1f88f28-3ea4-4891-85b2-07d55883a92e",
+      "title": "Manager, Business Intelligence Architecture",
+      "company": "patchmypc",
+      "location": "United States",
+      "url": "https://jobs.lever.co/patchmypc/b1f88f28-3ea4-4891-85b2-07d55883a92e",
+      "posted_at": "2026-12-10T15:55:45.427000+00:00",
+      "first_seen_at": "2026-12-10T19:13:40.867993+00:00",
+      "last_seen_at": "2026-12-10T19:21:43.493102+00:00",
+      "score": 0
+    },
+    {
+      "source": "lever",
+      "job_id": "eac9024d-ed1a-462c-a8c6-65fbc55cda2f",
+      "title": "Principal Software AI Engineer - Identity Access Management",
+      "company": "hhaexchange",
+      "location": "United States",
+      "url": "https://jobs.lever.co/hhaexchange/eac9024d-ed1a-462c-a8c6-65fbc55cda2f",
+      "posted_at": "2026-12-10T15:30:37.221000+00:00",
+      "first_seen_at": "2026-12-10T19:18:42.350499+00:00",
+      "last_seen_at": "2026-12-10T19:21:43.493102+00:00",
+      "score": 2
+    },
+    {
+      "source": "lever",
+      "job_id": "c6440202-ead4-4d3b-bd98-295a6225d74c",
+      "title": "Data Engineer (AWS & Amazon Redshift)",
+      "company": "oowlish",
+      "location": "Dallas, Texas, United States",
+      "url": "https://jobs.lever.co/oowlish/c6440202-ead4-4d3b-bd98-295a6225d74c",
+      "posted_at": "2026-12-10T15:27:34.348000+00:00",
+      "first_seen_at": "2026-12-10T19:19:35.665212+00:00",
+      "last_seen_at": "2026-12-10T19:21:43.493102+00:00",
+      "score": 6
+    },
+    {
+      "source": "lever",
+      "job_id": "a03a17ce-6771-4d20-b2d2-2d81ece9ffe9",
+      "title": "Principal Software AI Engineer - Integrations",
+      "company": "hhaexchange",
+      "location": "United States",
+      "url": "https://jobs.lever.co/hhaexchange/a03a17ce-6771-4d20-b2d2-2d81ece9ffe9",
+      "posted_at": "2026-12-10T15:25:47.053000+00:00",
+      "first_seen_at": "2026-12-10T19:18:42.350499+00:00",
+      "last_seen_at": "2026-12-10T19:21:43.493102+00:00",
+      "score": 2
+    },
+    {
+      "source": "hn_hiring",
+      "job_id": "50838670",
+      "title": "Applied AI Engineer",
+      "company": "Alternative Funding Group (AFG)",
+      "location": "Fort Lauderdale, FL (hybrid or onsite preferred), REMOTE considered for exceptional candidates with 4+ hours of US Eastern overlap, Full-time, AFG is a merchant cash advance lender, and we want one person to build the AI that runs our underwriting, internal agents, and CRM integrations. You build by directing AI tools (Claude Code, Cursor, Codex, MCP, agent frameworks) and you own the result in production: underwriting automation that reads applications and bank statements, agents with guardrails the team trusts, and integrations across our CRM, email, and Google Workspace. Stack: Python and JS/TS (AI writes most of it, you direct and review it), Supabase, Vercel, AWS, OpenAI and Claude. You report to the co-founders, so no layers. We need 2+ years building with LLMs, working tools that real people use, and a strong habit of verifying AI output and managing context. You do not need to hand-write code. To apply, email roman@altfunding.com with your resume, 2 or 3 links to things you built, 3 to 5 sentences on one AI tool or automation you built and who used it, and a link or short screen recording of something you built with AI tools (name the tools). Fintech experience is a bonus, not required. Pay outside the US is adjusted for location and may be a contractor arrangement.",
+      "url": "https://news.ycombinator.com/item?id=50838670",
+      "posted_at": "2026-12-10T14:28:05+00:00",
+      "first_seen_at": "2026-12-10T19:14:00.397556+00:00",
+      "last_seen_at": "2026-12-10T19:21:43.493102+00:00",
+      "score": 3
+    },
+    {
+      "source": "lever",
+      "job_id": "c487c1d8-96ba-4c6a-8cf6-b0d852144545",
+      "title": "Data Analyst - Active Secret Clearance",
+      "company": "significanceinc",
+      "location": "Pentagon, Arlington, VA",
+      "url": "https://jobs.lever.co/significanceinc/c487c1d8-96ba-4c6a-8cf6-b0d852144545",
+      "posted_at": "2026-12-10T14:13:12.934000+00:00",
+      "first_seen_at": "2026-12-10T19:20:05.686563+00:00",
+      "last_seen_at": "2026-12-10T19:21:43.493102+00:00",
+      "score": 1
+    },
     {
       "source": "greenhouse",
       "job_id": "8257108",
@@ -11,8 +119,8 @@
       "location": "United States, Remote",
       "url": "https://boards.greenhouse.io/6sense/jobs/8257108?gh_jid=8257108",
       "posted_at": "2026-12-09T21:20:20+00:00",
-      "first_seen_at": "2026-12-10T02:23:30.470756+00:00",
-      "last_seen_at": "2026-12-10T02:32:16.938479+00:00",
+      "first_seen_at": "2026-12-10T19:12:54.417715+00:00",
+      "last_seen_at": "2026-12-10T19:21:43.493102+00:00",
       "score": 3
     },
     {
@@ -23,8 +131,8 @@
       "location": "Remote, Canada",
       "url": "https://job-boards.greenhouse.io/gitlab/jobs/8698330002",
       "posted_at": "2026-12-09T13:33:57+00:00",
-      "first_seen_at": "2026-12-10T02:23:28.060789+00:00",
-      "last_seen_at": "2026-12-10T02:32:16.938479+00:00",
+      "first_seen_at": "2026-12-10T19:12:51.415749+00:00",
+      "last_seen_at": "2026-12-10T19:21:43.493102+00:00",
       "score": 3
     },
     {
@@ -35,8 +143,8 @@
       "location": "Cyprus - Remote",
       "url": "https://job-boards.greenhouse.io/wrike/jobs/4713777005",
       "posted_at": "2026-12-09T12:22:14+00:00",
-      "first_seen_at": "2026-12-10T02:23:28.711133+00:00",
-      "last_seen_at": "2026-12-10T02:32:16.938479+00:00",
+      "first_seen_at": "2026-12-10T19:12:56.814644+00:00",
+      "last_seen_at": "2026-12-10T19:21:43.493102+00:00",
       "score": 2
     },
     {
@@ -47,8 +155,8 @@
       "location": "Czech Republic - Remote",
       "url": "https://job-boards.greenhouse.io/wrike/jobs/4713775005",
       "posted_at": "2026-12-09T12:22:14+00:00",
-      "first_seen_at": "2026-12-10T02:23:28.711133+00:00",
-      "last_seen_at": "2026-12-10T02:32:16.938479+00:00",
+      "first_seen_at": "2026-12-10T19:12:56.814644+00:00",
+      "last_seen_at": "2026-12-10T19:21:43.493102+00:00",
       "score": 2
     },
     {
@@ -59,8 +167,8 @@
       "location": "San Francisco, CA, USA",
       "url": "https://boards.greenhouse.io/chime/jobs/8864214002?gh_jid=8864214002",
       "posted_at": "2026-12-08T21:47:28+00:00",
-      "first_seen_at": "2026-12-10T02:23:31.096099+00:00",
-      "last_seen_at": "2026-12-10T02:32:16.938479+00:00",
+      "first_seen_at": "2026-12-10T19:12:58.737598+00:00",
+      "last_seen_at": "2026-12-10T19:21:43.493102+00:00",
       "score": -1
     },
     {
@@ -71,8 +179,8 @@
       "location": "San Francisco, CA, USA",
       "url": "https://boards.greenhouse.io/chime/jobs/8840205002?gh_jid=8840205002",
       "posted_at": "2026-12-08T21:47:08+00:00",
-      "first_seen_at": "2026-12-10T02:23:31.096099+00:00",
-      "last_seen_at": "2026-12-10T02:32:16.938479+00:00",
+      "first_seen_at": "2026-12-10T19:12:58.737598+00:00",
+      "last_seen_at": "2026-12-10T19:21:43.493102+00:00",
       "score": 0
     },
     {
@@ -83,8 +191,8 @@
       "location": "San Francisco, CA, USA",
       "url": "https://boards.greenhouse.io/chime/jobs/8765684002?gh_jid=8765684002",
       "posted_at": "2026-12-08T21:45:20+00:00",
-      "first_seen_at": "2026-12-10T02:23:31.096099+00:00",
-      "last_seen_at": "2026-12-10T02:32:16.938479+00:00",
+      "first_seen_at": "2026-12-10T19:12:58.737598+00:00",
+      "last_seen_at": "2026-12-10T19:21:43.493102+00:00",
       "score": 0
     },
     {
@@ -95,8 +203,8 @@
       "location": "San Francisco, CA, USA",
       "url": "https://boards.greenhouse.io/chime/jobs/8765680002?gh_jid=8765680002",
       "posted_at": "2026-12-08T21:44:29+00:00",
-      "first_seen_at": "2026-12-10T02:23:31.096099+00:00",
-      "last_seen_at": "2026-12-10T02:32:16.938479+00:00",
+      "first_seen_at": "2026-12-10T19:12:58.737598+00:00",
+      "last_seen_at": "2026-12-10T19:21:43.493102+00:00",
       "score": 1
     },
     {
@@ -107,8 +215,8 @@
       "location": "San Francisco, CA, USA",
       "url": "https://boards.greenhouse.io/chime/jobs/8765690002?gh_jid=8765690002",
       "posted_at": "2026-12-08T21:44:14+00:00",
-      "first_seen_at": "2026-12-10T02:23:31.096099+00:00",
-      "last_seen_at": "2026-12-10T02:32:16.938479+00:00",
+      "first_seen_at": "2026-12-10T19:12:58.737598+00:00",
+      "last_seen_at": "2026-12-10T19:21:43.493102+00:00",
       "score": 1
     },
     {
@@ -119,8 +227,8 @@
       "location": "Foster City, CA",
       "url": "https://jobs.lever.co/zoox/d94592cf-cbc6-4966-9761-e7e07b40da3b",
       "posted_at": "2026-12-08T21:13:00.218000+00:00",
-      "first_seen_at": "2026-12-10T02:23:28.213869+00:00",
-      "last_seen_at": "2026-12-10T02:32:16.938479+00:00",
+      "first_seen_at": "2026-12-10T19:13:05.477260+00:00",
+      "last_seen_at": "2026-12-10T19:21:43.493102+00:00",
       "score": 0
     },
     {
@@ -131,8 +239,8 @@
       "location": "Germantown, MD",
       "url": "https://jobs.lever.co/datalabusa/bcbca84c-35b2-4d7d-aa9b-e3a0405e8cf3",
       "posted_at": "2026-12-08T21:07:41.728000+00:00",
-      "first_seen_at": "2026-12-10T02:24:10.078486+00:00",
-      "last_seen_at": "2026-12-10T02:32:16.938479+00:00",
+      "first_seen_at": "2026-12-10T19:13:28.264172+00:00",
+      "last_seen_at": "2026-12-10T19:21:43.493102+00:00",
       "score": 5
     },
     {
@@ -143,8 +251,8 @@
       "location": "Remote - USA",
       "url": "https://www.coinbase.com/careers/positions/8447396?gh_jid=8447396",
       "posted_at": "2026-12-08T20:58:56+00:00",
-      "first_seen_at": "2026-12-10T02:24:46.411664+00:00",
-      "last_seen_at": "2026-12-10T02:32:16.938479+00:00",
+      "first_seen_at": "2026-12-10T19:12:59.241204+00:00",
+      "last_seen_at": "2026-12-10T19:21:43.493102+00:00",
       "score": 3
     },
     {
@@ -155,8 +263,8 @@
       "location": "United States",
       "url": "https://jobs.elastic.co/jobs?gh_jid=8244449&gh_jid=8244449",
       "posted_at": "2026-12-08T19:44:03+00:00",
-      "first_seen_at": "2026-12-10T02:23:34.083860+00:00",
-      "last_seen_at": "2026-12-10T02:32:16.938479+00:00",
+      "first_seen_at": "2026-12-10T19:13:01.025053+00:00",
+      "last_seen_at": "2026-12-10T19:21:43.493102+00:00",
       "score": 1
     },
     {
@@ -167,8 +275,8 @@
       "location": "United States",
       "url": "https://jobs.elastic.co/jobs?gh_jid=8247144&gh_jid=8247144",
       "posted_at": "2026-12-08T19:44:03+00:00",
-      "first_seen_at": "2026-12-10T02:23:34.083860+00:00",
-      "last_seen_at": "2026-12-10T02:32:16.938479+00:00",
+      "first_seen_at": "2026-12-10T19:13:01.025053+00:00",
+      "last_seen_at": "2026-12-10T19:21:43.493102+00:00",
       "score": 0
     },
     {
@@ -179,8 +287,8 @@
       "location": "United States",
       "url": "https://jobs.elastic.co/jobs?gh_jid=8347901&gh_jid=8347901",
       "posted_at": "2026-12-08T19:44:03+00:00",
-      "first_seen_at": "2026-12-10T02:23:34.083860+00:00",
-      "last_seen_at": "2026-12-10T02:32:16.938479+00:00",
+      "first_seen_at": "2026-12-10T19:13:01.025053+00:00",
+      "last_seen_at": "2026-12-10T19:21:43.493102+00:00",
       "score": 0
     },
     {
@@ -191,8 +299,8 @@
       "location": "San Francisco, California, United States",
       "url": "https://boards.greenhouse.io/6sense/jobs/8064973?gh_jid=8064973",
       "posted_at": "2026-12-08T19:41:57+00:00",
-      "first_seen_at": "2026-12-10T02:23:30.470756+00:00",
-      "last_seen_at": "2026-12-10T02:32:16.938479+00:00",
+      "first_seen_at": "2026-12-10T19:12:54.417715+00:00",
+      "last_seen_at": "2026-12-10T19:21:43.493102+00:00",
       "score": 1
     },
     {
@@ -203,8 +311,8 @@
       "location": "Vienna, VA",
       "url": "https://jobs.lever.co/steerbridge/9fed1b41-9ae8-401b-9755-e49ce5b0f7bb",
       "posted_at": "2026-12-08T14:48:41.375000+00:00",
-      "first_seen_at": "2026-12-10T02:23:53.243357+00:00",
-      "last_seen_at": "2026-12-10T02:32:16.938479+00:00",
+      "first_seen_at": "2026-12-10T19:13:34.858089+00:00",
+      "last_seen_at": "2026-12-10T19:21:43.493102+00:00",
       "score": 0
     },
     {
@@ -215,8 +323,8 @@
       "location": "United States",
       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8967979002",
       "posted_at": "2026-12-08T04:11:53+00:00",
-      "first_seen_at": "2026-12-10T02:23:35.888222+00:00",
-      "last_seen_at": "2026-12-10T02:32:16.938479+00:00",
+      "first_seen_at": "2026-12-10T19:12:56.225208+00:00",
+      "last_seen_at": "2026-12-10T19:21:43.493102+00:00",
       "score": 1
     },
     {
@@ -227,8 +335,8 @@
       "location": "Chicago, United States",
       "url": "https://job-boards.eu.greenhouse.io/imc/jobs/5058661101",
       "posted_at": "2026-12-07T21:05:50+00:00",
-      "first_seen_at": "2026-12-10T02:23:26.908643+00:00",
-      "last_seen_at": "2026-12-10T02:32:16.938479+00:00",
+      "first_seen_at": "2026-12-10T19:12:53.279252+00:00",
+      "last_seen_at": "2026-12-10T19:21:43.493102+00:00",
       "score": 1
     },
     {
@@ -239,80 +347,8 @@
       "location": "Remote - UK",
       "url": "https://www.coinbase.com/careers/positions/8206668?gh_jid=8206668",
       "posted_at": "2026-12-07T20:25:16+00:00",
-      "first_seen_at": "2026-12-10T02:24:46.411664+00:00",
-      "last_seen_at": "2026-12-10T02:32:16.938479+00:00",
-      "score": 2
-    },
-    {
-      "source": "greenhouse",
-      "job_id": "8546367002",
-      "title": "AI Engineer \u2013 Forward Deployed Engineering (AI FDE)",
-      "company": "databricks",
-      "location": "United States",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8546367002",
-      "posted_at": "2026-12-07T18:25:48+00:00",
-      "first_seen_at": "2026-12-10T02:23:35.888222+00:00",
-      "last_seen_at": "2026-12-10T02:32:16.938479+00:00",
-      "score": 1
-    },
-    {
-      "source": "greenhouse",
-      "job_id": "8859322002",
-      "title": "Senior Staff Product Data Scientist (Growth)",
-      "company": "netlify",
-      "location": "Remote",
-      "url": "https://job-boards.greenhouse.io/netlify/jobs/8859322002",
-      "posted_at": "2026-12-07T18:15:23+00:00",
-      "first_seen_at": "2026-12-10T02:23:29.288378+00:00",
-      "last_seen_at": "2026-12-10T02:32:16.938479+00:00",
-      "score": 2
-    },
-    {
-      "source": "lever",
-      "job_id": "37da5307-8ac1-4394-8590-eacbe6408c2e",
-      "title": "Sr Data Scientist",
-      "company": "basis",
-      "location": "United States",
-      "url": "https://jobs.lever.co/basis/37da5307-8ac1-4394-8590-eacbe6408c2e",
-      "posted_at": "2026-12-07T16:56:03.974000+00:00",
-      "first_seen_at": "2026-12-10T02:24:30.433097+00:00",
-      "last_seen_at": "2026-12-10T02:32:16.938479+00:00",
-      "score": 1
-    },
-    {
-      "source": "lever",
-      "job_id": "36fa6d33-47c8-4a2f-9d4f-129c0f02bef8",
-      "title": "AI Engineer",
-      "company": "musixmatch",
-      "location": "Bologna or Remote",
-      "url": "https://jobs.lever.co/musixmatch/36fa6d33-47c8-4a2f-9d4f-129c0f02bef8",
-      "posted_at": "2026-12-07T15:40:58.204000+00:00",
-      "first_seen_at": "2026-12-10T02:24:28.027850+00:00",
-      "last_seen_at": "2026-12-10T02:32:16.938479+00:00",
-      "score": 5
-    },
-    {
-      "source": "greenhouse",
-      "job_id": "8366661",
-      "title": "Marketing Analytics Manager, Revenue Operations",
-      "company": "dropbox",
-      "location": "Remote - Canada: Select locations",
-      "url": "https://jobs.dropbox.com/listing/8366661?gh_jid=8366661",
-      "posted_at": "2026-12-07T02:54:36+00:00",
-      "first_seen_at": "2026-12-10T02:23:33.464037+00:00",
-      "last_seen_at": "2026-12-10T02:32:16.938479+00:00",
-      "score": 2
-    },
-    {
-      "source": "greenhouse",
-      "job_id": "8366660",
-      "title": "Marketing Analytics Manager, Revenue Operations",
-      "company": "dropbox",
-      "location": "Remote - US: Select locations",
-      "url": "https://jobs.dropbox.com/listing/8366660?gh_jid=8366660",
-      "posted_at": "2026-12-07T02:54:28+00:00",
-      "first_seen_at": "2026-12-10T02:23:33.464037+00:00",
-      "last_seen_at": "2026-12-10T02:32:16.938479+00:00",
+      "first_seen_at": "2026-12-10T19:12:59.241204+00:00",
+      "last_seen_at": "2026-12-10T19:21:43.493102+00:00",
       "score": 2
     }
   ]

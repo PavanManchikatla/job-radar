@@ -9754,7 +9754,6 @@ magnopus	no_matching_jobs
 mahmee	no_matching_jobs
 magnetforensics	no_matching_jobs
 mamamoney	no_matching_jobs
-makpar	no_matching_jobs
 advocate	no_matching_jobs
 malt	no_matching_jobs
 mammothbiosci	no_matching_jobs
@@ -9900,7 +9899,6 @@ last-energy	no_matching_jobs
 purvis	no_matching_jobs
 primeexecutiveoffice	no_matching_jobs
 proper	no_matching_jobs
-q-ctrl	no_matching_jobs
 qover	http_404
 qbio	no_jobs
 happyco	no_matching_jobs
@@ -16548,7 +16546,6 @@ hgen	no_matching_jobs
 hicleo	http_404
 hevodata	no_matching_jobs
 heyjane	no_jobs
-hhaexchange	no_matching_jobs
 highfidelity	http_404
 highlandfleets-2	no_matching_jobs
 highwirepr	http_404
@@ -17265,7 +17262,6 @@ octoenergy	no_matching_jobs
 onfido	http_404
 onupkeep	http_404
 omnidesigntech	no_matching_jobs
-oowlish	no_matching_jobs
 opencare	http_404
 opala	http_404
 opaque-systems	http_404
@@ -17758,7 +17754,6 @@ sightviewsoftware	http_404
 sietefoods-2	no_matching_jobs
 signalfx	http_404
 signinsolutions	no_jobs
-significanceinc	no_matching_jobs
 silasg	no_jobs
 shippit	http_404
 silo	http_404
