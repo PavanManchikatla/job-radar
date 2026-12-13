@@ -1,20 +1,8 @@
 {
-  "generated_at": "2026-12-12T23:50:03.380465+00:00",
+  "generated_at": "2026-12-13T11:50:02.871513+00:00",
   "timezone": "America/Chicago",
-  "count": 16,
+  "count": 15,
   "jobs": [
-    {
-      "source": "jobicy",
-      "job_id": "168642",
-      "title": "Applied Scientist",
-      "company": "Upstart",
-      "location": "Canada,  USA",
-      "url": "https://jobicy.com/jobs/168642-applied-scientist-4",
-      "posted_at": "2026-12-12T09:31:07+00:00",
-      "first_seen_at": "2026-12-12T23:42:24.309515+00:00",
-      "last_seen_at": "2026-12-12T23:50:03.369156+00:00",
-      "score": 1
-    },
     {
       "source": "lever",
       "job_id": "ba70fc05-1fcc-4b95-9901-749c376eecbc",
@@ -23,8 +11,8 @@
       "location": "San Francisco, CA",
       "url": "https://jobs.lever.co/gridware/ba70fc05-1fcc-4b95-9901-749c376eecbc",
       "posted_at": "2026-12-11T18:49:14.199000+00:00",
-      "first_seen_at": "2026-12-12T23:42:08.705431+00:00",
-      "last_seen_at": "2026-12-12T23:50:03.369156+00:00",
+      "first_seen_at": "2026-12-13T11:41:29.878524+00:00",
+      "last_seen_at": "2026-12-13T11:50:02.864649+00:00",
       "score": 1
     },
     {
@@ -35,8 +23,8 @@
       "location": "Remote - USA",
       "url": "https://www.coinbase.com/careers/positions/8267151?gh_jid=8267151",
       "posted_at": "2026-12-11T18:32:23+00:00",
-      "first_seen_at": "2026-12-12T23:41:13.035420+00:00",
-      "last_seen_at": "2026-12-12T23:50:03.369156+00:00",
+      "first_seen_at": "2026-12-13T11:41:18.198449+00:00",
+      "last_seen_at": "2026-12-13T11:50:02.864649+00:00",
       "score": 2
     },
     {
@@ -47,8 +35,8 @@
       "location": "College Park, MD | Columbus, OH | Boston, MA",
       "url": "https://jobs.lever.co/immuta/cd05103d-2408-4dcb-894a-04e19e5acd49",
       "posted_at": "2026-12-11T18:29:31.022000+00:00",
-      "first_seen_at": "2026-12-12T23:42:27.033390+00:00",
-      "last_seen_at": "2026-12-12T23:50:03.369156+00:00",
+      "first_seen_at": "2026-12-13T11:42:22.148151+00:00",
+      "last_seen_at": "2026-12-13T11:50:02.864649+00:00",
       "score": 3
     },
     {
@@ -59,8 +47,8 @@
       "location": "Remote - Canada: Select locations",
       "url": "https://jobs.dropbox.com/listing/8366661?gh_jid=8366661",
       "posted_at": "2026-12-11T18:03:00+00:00",
-      "first_seen_at": "2026-12-12T23:41:19.645895+00:00",
-      "last_seen_at": "2026-12-12T23:50:03.369156+00:00",
+      "first_seen_at": "2026-12-13T11:41:16.984546+00:00",
+      "last_seen_at": "2026-12-13T11:50:02.864649+00:00",
       "score": 2
     },
     {
@@ -71,8 +59,8 @@
       "location": "Remote - US: Select locations",
       "url": "https://jobs.dropbox.com/listing/8366660?gh_jid=8366660",
       "posted_at": "2026-12-11T18:03:00+00:00",
-      "first_seen_at": "2026-12-12T23:41:19.645895+00:00",
-      "last_seen_at": "2026-12-12T23:50:03.369156+00:00",
+      "first_seen_at": "2026-12-13T11:41:16.984546+00:00",
+      "last_seen_at": "2026-12-13T11:50:02.864649+00:00",
       "score": 2
     },
     {
@@ -83,8 +71,8 @@
       "location": "United States, Remote",
       "url": "https://job-boards.greenhouse.io/dataiku/jobs/6281812004",
       "posted_at": "2026-12-10T22:25:59+00:00",
-      "first_seen_at": "2026-12-12T23:41:16.627458+00:00",
-      "last_seen_at": "2026-12-12T23:50:03.369156+00:00",
+      "first_seen_at": "2026-12-13T11:41:13.384460+00:00",
+      "last_seen_at": "2026-12-13T11:50:02.864649+00:00",
       "score": 3
     },
     {
@@ -95,8 +83,8 @@
       "location": "Greenwich, CT",
       "url": "https://careers.aqr.com/jobs?gh_jid=8373646&gh_jid=8373646",
       "posted_at": "2026-12-10T17:21:38+00:00",
-      "first_seen_at": "2026-12-12T23:41:19.029107+00:00",
-      "last_seen_at": "2026-12-12T23:50:03.369156+00:00",
+      "first_seen_at": "2026-12-13T11:41:19.990310+00:00",
+      "last_seen_at": "2026-12-13T11:50:02.864649+00:00",
       "score": 0
     },
     {
@@ -107,8 +95,8 @@
       "location": "San Francisco, CA or Remote, US",
       "url": "https://boards.greenhouse.io/descript/jobs/7967440003?gh_jid=7967440003",
       "posted_at": "2026-12-10T17:13:31+00:00",
-      "first_seen_at": "2026-12-12T23:41:23.832806+00:00",
-      "last_seen_at": "2026-12-12T23:50:03.369156+00:00",
+      "first_seen_at": "2026-12-13T11:41:21.185675+00:00",
+      "last_seen_at": "2026-12-13T11:50:02.864649+00:00",
       "score": 3
     },
     {
@@ -119,8 +107,8 @@
       "location": "New York City / San Francisco / Los Angeles / Remote",
       "url": "https://jobs.lever.co/gauntlet/978063ac-f71a-4bfa-973a-4de0c65ec344",
       "posted_at": "2026-12-10T16:44:12.002000+00:00",
-      "first_seen_at": "2026-12-12T23:41:37.139913+00:00",
-      "last_seen_at": "2026-12-12T23:50:03.369156+00:00",
+      "first_seen_at": "2026-12-13T11:41:22.549697+00:00",
+      "last_seen_at": "2026-12-13T11:50:02.864649+00:00",
       "score": 3
     },
     {
@@ -131,8 +119,8 @@
       "location": "United States",
       "url": "https://jobs.lever.co/patchmypc/b1f88f28-3ea4-4891-85b2-07d55883a92e",
       "posted_at": "2026-12-10T15:55:45.427000+00:00",
-      "first_seen_at": "2026-12-12T23:42:30.016374+00:00",
-      "last_seen_at": "2026-12-12T23:50:03.369156+00:00",
+      "first_seen_at": "2026-12-13T11:42:08.825165+00:00",
+      "last_seen_at": "2026-12-13T11:50:02.864649+00:00",
       "score": 0
     },
     {
@@ -143,8 +131,8 @@
       "location": "United States",
       "url": "https://jobs.lever.co/hhaexchange/eac9024d-ed1a-462c-a8c6-65fbc55cda2f",
       "posted_at": "2026-12-10T15:30:37.221000+00:00",
-      "first_seen_at": "2026-12-12T23:42:24.930250+00:00",
-      "last_seen_at": "2026-12-12T23:50:03.369156+00:00",
+      "first_seen_at": "2026-12-13T11:42:28.103444+00:00",
+      "last_seen_at": "2026-12-13T11:50:02.864649+00:00",
       "score": 2
     },
     {
@@ -155,8 +143,8 @@
       "location": "Dallas, Texas, United States",
       "url": "https://jobs.lever.co/oowlish/c6440202-ead4-4d3b-bd98-295a6225d74c",
       "posted_at": "2026-12-10T15:27:34.348000+00:00",
-      "first_seen_at": "2026-12-12T23:42:29.416738+00:00",
-      "last_seen_at": "2026-12-12T23:50:03.369156+00:00",
+      "first_seen_at": "2026-12-13T11:42:19.841216+00:00",
+      "last_seen_at": "2026-12-13T11:50:02.864649+00:00",
       "score": 6
     },
     {
@@ -167,8 +155,8 @@
       "location": "United States",
       "url": "https://jobs.lever.co/hhaexchange/a03a17ce-6771-4d20-b2d2-2d81ece9ffe9",
       "posted_at": "2026-12-10T15:25:47.053000+00:00",
-      "first_seen_at": "2026-12-12T23:42:24.930250+00:00",
-      "last_seen_at": "2026-12-12T23:50:03.369156+00:00",
+      "first_seen_at": "2026-12-13T11:42:28.103444+00:00",
+      "last_seen_at": "2026-12-13T11:50:02.864649+00:00",
       "score": 2
     },
     {
@@ -179,8 +167,8 @@
       "location": "Fort Lauderdale, FL (hybrid or onsite preferred), REMOTE considered for exceptional candidates with 4+ hours of US Eastern overlap, Full-time, AFG is a merchant cash advance lender, and we want one person to build the AI that runs our underwriting, internal agents, and CRM integrations. You build by directing AI tools (Claude Code, Cursor, Codex, MCP, agent frameworks) and you own the result in production: underwriting automation that reads applications and bank statements, agents with guardrails the team trusts, and integrations across our CRM, email, and Google Workspace. Stack: Python and JS/TS (AI writes most of it, you direct and review it), Supabase, Vercel, AWS, OpenAI and Claude. You report to the co-founders, so no layers. We need 2+ years building with LLMs, working tools that real people use, and a strong habit of verifying AI output and managing context. You do not need to hand-write code. To apply, email roman@altfunding.com with your resume, 2 or 3 links to things you built, 3 to 5 sentences on one AI tool or automation you built and who used it, and a link or short screen recording of something you built with AI tools (name the tools). Fintech experience is a bonus, not required. Pay outside the US is adjusted for location and may be a contractor arrangement.",
       "url": "https://news.ycombinator.com/item?id=50838670",
       "posted_at": "2026-12-10T14:28:05+00:00",
-      "first_seen_at": "2026-12-12T23:42:25.841351+00:00",
-      "last_seen_at": "2026-12-12T23:50:03.369156+00:00",
+      "first_seen_at": "2026-12-13T11:42:24.906052+00:00",
+      "last_seen_at": "2026-12-13T11:50:02.864649+00:00",
       "score": 3
     },
     {
@@ -191,8 +179,8 @@
       "location": "Pentagon, Arlington, VA",
       "url": "https://jobs.lever.co/significanceinc/c487c1d8-96ba-4c6a-8cf6-b0d852144545",
       "posted_at": "2026-12-10T14:13:12.934000+00:00",
-      "first_seen_at": "2026-12-12T23:42:21.407449+00:00",
-      "last_seen_at": "2026-12-12T23:50:03.369156+00:00",
+      "first_seen_at": "2026-12-13T11:42:29.315938+00:00",
+      "last_seen_at": "2026-12-13T11:50:02.864649+00:00",
       "score": 1
     }
   ]

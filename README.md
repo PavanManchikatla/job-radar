@@ -1,11 +1,10 @@
 ## Jobs Feed (auto-updated)
 
 <!-- JOBS:START -->
-_Last updated: 2026-12-12 17:50 CST_
+_Last updated: 2026-12-13 05:50 CST_
 
 | Posted | Company | Title | Location | Source |
 |---|---|---|---|---|
-| 2026-12-12 | Upstart | [Applied Scientist](https://jobicy.com/jobs/168642-applied-scientist-4) | Canada,  USA | jobicy |
 | 2026-12-11 | gridware | [Machine Learning Platform Engineer](https://jobs.lever.co/gridware/ba70fc05-1fcc-4b95-9901-749c376eecbc) | San Francisco, CA | lever |
 | 2026-12-11 | coinbase | [Staff Machine Learning Engineer](https://www.coinbase.com/careers/positions/8267151?gh_jid=8267151) | Remote - USA | greenhouse |
 | 2026-12-11 | immuta | [Sr. Data Analytics Engineer](https://jobs.lever.co/immuta/cd05103d-2408-4dcb-894a-04e19e5acd49) | College Park, MD \| Columbus, OH \| Boston, MA | lever |
