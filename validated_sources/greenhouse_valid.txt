@@ -108,3 +108,5 @@ ayahealthcare
 sixfold
 gofundme
 censys
+samsara
+mozilla

@@ -118,3 +118,7 @@ tpgsi
 trevipay
 truezerotech
 zaimler
+allegiantair
+pattern
+bioagilytix
+digital-matter

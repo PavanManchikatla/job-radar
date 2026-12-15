@@ -7563,7 +7563,6 @@ pebblepost	http_404
 horacemannservicecorporation	no_matching_jobs
 discmedicine	no_matching_jobs
 simplifed	no_matching_jobs
-samsara	no_matching_jobs
 veocorporatecareers	no_matching_jobs
 aclunc	no_matching_jobs
 optimalcare	no_matching_jobs
@@ -7606,7 +7605,6 @@ olema	no_matching_jobs
 takealotcom	no_matching_jobs
 optimustechnologies	http_404
 radicalnumerics	http_404
-mozilla	no_matching_jobs
 dhigroupinc	no_matching_jobs
 oneacrefundrwanda	no_matching_jobs
 unbounce	no_matching_jobs

@@ -9376,7 +9376,6 @@ aizon	no_matching_jobs
 apolloresearch	no_matching_jobs
 applike	no_jobs
 agerpoint	http_404
-allegiantair	no_matching_jobs
 arbitalhealth	no_matching_jobs
 aragon	no_jobs
 aquabyte	no_matching_jobs
@@ -9929,7 +9928,6 @@ regalvoice	http_404
 relayrobotics	http_404
 primeexecutiveoffice	no_matching_jobs
 redsox	no_matching_jobs
-pattern	no_matching_jobs
 qbio	no_jobs
 renegade	no_jobs
 repurposeglobal	no_matching_jobs
@@ -15676,7 +15674,6 @@ betterlifepartners	http_404
 bill	http_404
 biconomy	http_404
 binti	http_404
-bioagilytix	no_matching_jobs
 biodigital	no_matching_jobs
 bimone	http_404
 biobot	http_404
@@ -16111,7 +16108,6 @@ dixa	http_404
 deuna	no_matching_jobs
 docebo	no_jobs
 directi	http_404
-digital-matter	no_matching_jobs
 digitalremedy	http_404
 dockwa	http_404
 done	http_404
