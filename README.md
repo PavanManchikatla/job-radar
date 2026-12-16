@@ -1,11 +1,30 @@
 ## Jobs Feed (auto-updated)
 
 <!-- JOBS:START -->
-_Last updated: 2026-12-15 12:31 CST_
+_Last updated: 2026-12-16 03:18 CST_
 
 | Posted | Company | Title | Location | Source |
 |---|---|---|---|---|
-| 2026-12-15 | redwoodmaterials | [Senior Analytics Engineer](https://boards.greenhouse.io/redwoodmaterials/jobs/6116721004?gh_jid=6116721004) | San Francisco, California, United States | greenhouse |
+| 2026-12-16 | redwoodmaterials | [Senior Analytics Engineer](https://boards.greenhouse.io/redwoodmaterials/jobs/6116721004?gh_jid=6116721004) | San Francisco, California, United States | greenhouse |
+| 2026-12-16 | altentechnologyusa | [Fleet Operations Data Analyst](https://job-boards.greenhouse.io/altentechnologyusa/jobs/5328211007) | Foster City, California, United States | greenhouse |
+| 2026-12-16 | coinbase | [Senior Market Data Engineer](https://www.coinbase.com/careers/positions/8180833?gh_jid=8180833) | Remote - USA | greenhouse |
+| 2026-12-16 | coinbase | [Staff Data Engineer, Market Data](https://www.coinbase.com/careers/positions/8144836?gh_jid=8144836) | Remote - USA | greenhouse |
+| 2026-12-16 | databricks | [Product Marketing Manager, Machine Learning](https://databricks.com/company/careers/open-positions/job?gh_jid=8984329002) | West Coast - United States | greenhouse |
+| 2026-12-16 | databricks | [Specialist Solutions Architect - Data Engineering (Digital Native Business)](https://databricks.com/company/careers/open-positions/job?gh_jid=8967979002) | United States | greenhouse |
+| 2026-12-16 | databricks | [Specialist Solutions Architect - Data Engineering & Warehousing (Financial Services)](https://databricks.com/company/careers/open-positions/job?gh_jid=8692962002) | United States | greenhouse |
+| 2026-12-16 | karat | [Senior Data Engineer (India)](https://job-boards.greenhouse.io/karat/jobs/8987809002) | Remote (India - Bangalore ONLY) | greenhouse |
+| 2026-12-16 | databricks | [AI Engineer – Forward Deployed Engineering (AI FDE)](https://databricks.com/company/careers/open-positions/job?gh_jid=8410762002) | United States | greenhouse |
+| 2026-12-15 | cortex | [Senior Data Engineer](https://job-boards.greenhouse.io/cortex/jobs/5380208008) | Remote | greenhouse |
+| 2026-12-15 | calicolabs | [Senior / Staff Machine Learning Research Engineer](https://www.calicolabs.com/careers/?gh_jid=8457339002) | South San Francisco, CA | greenhouse |
+| 2026-12-15 | dataiku | [Senior Data Scientist](https://job-boards.greenhouse.io/dataiku/jobs/6281810004) | United States, Remote | greenhouse |
+| 2026-12-15 | systemstechnologyresearch | [Senior Cyber AI Engineer](https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4734942006) | Woburn, MA | greenhouse |
+| 2026-12-15 | systemstechnologyresearch | [Lead Cyber AI Engineer](https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4730962006) | San Diego, CA | greenhouse |
+| 2026-12-15 | systemstechnologyresearch | [Lead Cyber AI Engineer](https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4730959006) | Melbourne, FL | greenhouse |
+| 2026-12-15 | systemstechnologyresearch | [Lead Cyber AI Engineer](https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4730958006) | Arlington, VA | greenhouse |
+| 2026-12-15 | systemstechnologyresearch | [Lead Cyber AI Engineer](https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4730946006) | Woburn, MA | greenhouse |
+| 2026-12-15 | hubspotjobs | [Principal Machine Learning Engineer](https://careers.hubspot.com/en/jobs/8175193?gh_jid=8175193) | Remote - USA | greenhouse |
+| 2026-12-15 | taskrabbit | [Staff Data Engineer](https://job-boards.greenhouse.io/taskrabbit/jobs/8130488) | San Francisco, California, United States | greenhouse |
+| 2026-12-15 | purchasingplatform | [Analytics Engineer](https://jobs.lever.co/purchasingplatform/7b5cfca0-5304-46fb-ab6d-bb1b34ecbccc) | Chicago, IL (hybrid) | lever |
 | 2026-12-15 | pendo | [Sr. Analytics Engineer II](https://job-boards.greenhouse.io/pendo/jobs/8936989002) | Raleigh, NC | greenhouse |
 | 2026-12-15 | snorkelai | [Research Scientist - Frontier Benchmarks](https://job-boards.greenhouse.io/snorkelai/jobs/6009489004) | New York City, NY (Hybrid); San Francisco, CA (Hybrid) | greenhouse |
 | 2026-12-15 | snorkelai | [Research Scientist - Human-AI Systems](https://job-boards.greenhouse.io/snorkelai/jobs/6208895004) | New York City, NY (Hybrid); San Francisco, CA (Hybrid) | greenhouse |
@@ -14,7 +33,6 @@ _Last updated: 2026-12-15 12:31 CST_
 | 2026-12-15 | snorkelai | [Senior/Staff Applied AI Engineer - Enterprise AI Solutions](https://job-boards.greenhouse.io/snorkelai/jobs/6204368004) | New York City, NY (Hybrid); San Francisco, CA (Hybrid); United States (Remote) | greenhouse |
 | 2026-12-15 | snorkelai | [Staff Applied AI Engineer - Pre-Sales](https://job-boards.greenhouse.io/snorkelai/jobs/6255083004) | New York City, NY (Hybrid); San Francisco, CA (Hybrid); United States (Remote) | greenhouse |
 | 2026-12-15 | vesalius | [Principal Data Engineer](https://job-boards.greenhouse.io/vesalius/jobs/8919734002) | Cambridge, MA | greenhouse |
-| 2026-12-15 | databricks | [AI Engineer – Forward Deployed Engineering (AI FDE)](https://databricks.com/company/careers/open-positions/job?gh_jid=8410762002) | United States | greenhouse |
 | 2026-12-15 | rocketlab | [Senior Machine Learning Engineer II](https://job-boards.greenhouse.io/rocketlab/jobs/8034400003) | Tucson, AZ | greenhouse |
 | 2026-12-15 | paveakatroveinformationtechnologies | [Analytics Engineer](https://job-boards.greenhouse.io/paveakatroveinformationtechnologies/jobs/4717124005) | San Francisco, CA | greenhouse |
 | 2026-12-15 | paveakatroveinformationtechnologies | [Data Scientist](https://job-boards.greenhouse.io/paveakatroveinformationtechnologies/jobs/4703200005) | San Francisco, California, United States | greenhouse |
@@ -52,7 +70,6 @@ _Last updated: 2026-12-15 12:31 CST_
 | 2026-12-15 | imc | [Quantitative Researcher - Options](https://job-boards.eu.greenhouse.io/imc/jobs/4286816101) | Chicago, United States | greenhouse |
 | 2026-12-15 | imc | [Software Engineer - AI Tooling](https://job-boards.eu.greenhouse.io/imc/jobs/4960533101) | Chicago, United States | greenhouse |
 | 2026-12-14 | digital-matter | [Associate Director, Analytics Engineering](https://jobs.lever.co/digital-matter/a38bed52-5c79-4af0-8d1f-b67671294bc7) | New York, NY | lever |
-| 2026-12-14 | bioagilytix | [AI Engineer](https://jobs.lever.co/bioagilytix/5a23a080-c660-4dd9-9f09-e94e51f6058e) | Durham, NC | lever |
 | 2026-12-14 | digital-matter | [Business Intelligence & Data Visualization Lead](https://jobs.lever.co/digital-matter/e49d31f5-c96a-439b-a13a-39a7d3731b0d) | New York, NY | lever |
 | 2026-12-14 | rocketlab | [Analytics Engineer II](https://job-boards.greenhouse.io/rocketlab/jobs/8232182003) | Long Beach, CA | greenhouse |
 | 2026-12-14 | rocketlab | [Senior Software Engineer I - Data Engineering](https://job-boards.greenhouse.io/rocketlab/jobs/8201104003) | Long Beach, CA | greenhouse |
@@ -60,7 +77,6 @@ _Last updated: 2026-12-15 12:31 CST_
 | 2026-12-14 | samsara | [Staff Applied Scientist, Safety AI](https://www.samsara.com/company/careers/roles/8430147?gh_jid=8430147) | Remote - DC; Remote - NYC; Remote - SF Bay Area; Remote - US | greenhouse |
 | 2026-12-14 | samsara | [Applied Scientist, Safety AI](https://www.samsara.com/company/careers/roles/8478587?gh_jid=8478587) | Remote - Calgary; Remote - Canada; Remote - Montreal; Remote - Toronto | greenhouse |
 | 2026-12-14 | samsara | [Applied Scientist, Safety AI](https://www.samsara.com/company/careers/roles/8430056?gh_jid=8430056) | Remote - DC; Remote - NYC; Remote - SF Bay Area; Remote - US | greenhouse |
-| 2026-12-14 | databricks | [Product Marketing Manager, Machine Learning](https://databricks.com/company/careers/open-positions/job?gh_jid=8984329002) | West Coast - United States | greenhouse |
 | 2026-12-14 | newsbreak | [AI Engineer, Agentic Ad Creative (Multimodal)](https://job-boards.greenhouse.io/newsbreak/jobs/4691989006) | Mountain View, California, United States | greenhouse |
 | 2026-12-14 | newsbreak | [AI Engineer — AI-Native Product Engineering](https://job-boards.greenhouse.io/newsbreak/jobs/4700550006) | Mountain View, California, United States | greenhouse |
 | 2026-12-14 | newsbreak | [Applied AI Engineer, Advertising Agents](https://job-boards.greenhouse.io/newsbreak/jobs/4690262006) | Mountain View, California, United States | greenhouse |
@@ -73,13 +89,11 @@ _Last updated: 2026-12-15 12:31 CST_
 | 2026-12-14 | precisionaq | [Senior Research Scientist, Evidence Synthesis](https://job-boards.greenhouse.io/precisionaq/jobs/6284283004) | Remote, United States | greenhouse |
 | 2026-12-14 | precisionmedicinegroup | [Senior Research Scientist, Evidence Synthesis](https://job-boards.greenhouse.io/precisionmedicinegroup/jobs/6284281004) | Remote, United States | greenhouse |
 | 2026-12-14 | coinbase | [Senior Machine Learning Engineer](https://www.coinbase.com/careers/positions/8347602?gh_jid=8347602) | Remote - USA | greenhouse |
-| 2026-12-14 | checkr | [Senior Machine Learning Engineer](https://job-boards.greenhouse.io/checkr/jobs/8485421) | San Francisco, California, United States | greenhouse |
 | 2026-12-14 | icapitalnetwork | [Analytics Engineer - Assistant Vice President](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8983734002) | Salt Lake City, Utah, United States | greenhouse |
 | 2026-12-14 | icapitalnetwork | [Analytics Engineer - Associate](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8983728002) | Salt Lake City, Utah, United States | greenhouse |
 | 2026-12-14 | icapitalnetwork | [Data Analytics Engineer - Vice President](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8983509002) | New York, New York, United States | greenhouse |
 | 2026-12-14 | coinbase | [Senior Software Engineer, Data Engineering Platform](https://www.coinbase.com/careers/positions/8082199?gh_jid=8082199) | Remote - USA | greenhouse |
 | 2026-12-14 | wrike | [Senior Data Scientist](https://job-boards.greenhouse.io/wrike/jobs/4713777005) | Cyprus - Remote | greenhouse |
 | 2026-12-14 | wrike | [Senior Data Scientist](https://job-boards.greenhouse.io/wrike/jobs/4713775005) | Czech Republic - Remote | greenhouse |
-| 2026-12-14 | coinbase | [Staff Data Engineer, Market Data](https://www.coinbase.com/careers/positions/8144836?gh_jid=8144836) | Remote - USA | greenhouse |
 | 2026-12-14 | sti | [Principal Research Engineer](https://job-boards.greenhouse.io/sti/jobs/4416793008) | Hawthorne, CA | greenhouse |
 <!-- JOBS:END -->

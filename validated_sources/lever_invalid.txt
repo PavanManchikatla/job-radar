@@ -17487,7 +17487,6 @@ pubstack	http_404
 pryon	no_matching_jobs
 puritanmedproducts	http_404
 purple-technology	no_matching_jobs
-purchasingplatform	no_matching_jobs
 purplelandmgmt	no_matching_jobs
 pyramidci	http_404
 pythian	http_404

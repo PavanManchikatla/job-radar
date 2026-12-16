@@ -7837,7 +7837,6 @@ boku	no_matching_jobs
 adelphiresearch	no_jobs
 lig	no_matching_jobs
 zora	http_404
-karat	no_matching_jobs
 nozominetworks	no_matching_jobs
 eh2	no_matching_jobs
 sustainablewestchester	no_matching_jobs
