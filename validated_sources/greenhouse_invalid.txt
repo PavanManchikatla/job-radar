@@ -7573,7 +7573,6 @@ emnify	no_matching_jobs
 sentinellabs	no_matching_jobs
 smarkets	http_404
 abilitypath	no_matching_jobs
-doordashusa	no_matching_jobs
 riskledger	no_matching_jobs
 gradial	no_matching_jobs
 yousician	no_matching_jobs
