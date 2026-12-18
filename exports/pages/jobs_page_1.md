@@ -1,11 +1,11 @@
 # Jobs Feed (Page 1/1)
 
-_Last updated: 2026-12-17 22:08 CST_
+_Last updated: 2026-12-18 04:33 CST_
 
 | Posted | Company | Title | Location | Source |
 |---|---|---|---|---|
+| 2026-12-18 | hubspotjobs | [Principal Machine Learning Engineer](https://careers.hubspot.com/en/jobs/8175193?gh_jid=8175193) | Remote - USA | greenhouse |
 | 2026-12-18 | databricks | [Specialist Solutions Architect - Data Engineering (Digital Native Business)](https://databricks.com/company/careers/open-positions/job?gh_jid=8967979002) | United States | greenhouse |
-| 2026-12-18 | databricks | [Specialist Solutions Architect - Data Engineering & Warehousing](https://databricks.com/company/careers/open-positions/job?gh_jid=8694082002) | United States | greenhouse |
 | 2026-12-18 | chime | [AI/ML Engineer](https://boards.greenhouse.io/chime/jobs/8569366002?gh_jid=8569366002) | Chicago, IL, USA; New York, NY, USA; San Francisco, CA, USA | greenhouse |
 | 2026-12-18 | chime | [Director, Data Engineering](https://boards.greenhouse.io/chime/jobs/8765690002?gh_jid=8765690002) | San Francisco, CA, USA | greenhouse |
 | 2026-12-18 | chime | [Director, Machine Learning Engineering](https://boards.greenhouse.io/chime/jobs/8765680002?gh_jid=8765680002) | San Francisco, CA, USA | greenhouse |
@@ -18,7 +18,6 @@ _Last updated: 2026-12-17 22:08 CST_
 | 2026-12-17 | samsara | [Head of Machine Learning - Perception and Detections](https://www.samsara.com/company/careers/roles/8429945?gh_jid=8429945) | Remote - SF Bay Area | greenhouse |
 | 2026-12-17 | vannevarlabs | [Staff Data Engineer](https://job-boards.greenhouse.io/vannevarlabs/jobs/5330609007) | Remote | greenhouse |
 | 2026-12-17 | redwoodmaterials | [Senior Analytics Engineer](https://boards.greenhouse.io/redwoodmaterials/jobs/6116721004?gh_jid=6116721004) | San Francisco, California, United States | greenhouse |
-| 2026-12-17 | hubspotjobs | [Principal Machine Learning Engineer](https://careers.hubspot.com/en/jobs/8175193?gh_jid=8175193) | Remote - USA | greenhouse |
 | 2026-12-17 | tendo | [Principal Data Analyst](https://jobs.lever.co/tendo/be91f2a7-090d-4ba3-b71e-c2a5274a8bff) | Remote, United States | lever |
 | 2026-12-17 | samsara | [Staff Applied Scientist, Safety AI](https://www.samsara.com/company/careers/roles/8478589?gh_jid=8478589) | Remote - Calgary; Remote - Canada; Remote - Montreal; Remote - Ontario | greenhouse |
 | 2026-12-17 | samsara | [Applied Scientist, Safety AI](https://www.samsara.com/company/careers/roles/8478587?gh_jid=8478587) | Remote - Calgary; Remote - Canada; Remote - Montreal; Remote - Toronto | greenhouse |
@@ -138,15 +137,5 @@ _Last updated: 2026-12-17 22:08 CST_
 | 2026-12-15 | upstart | [Sr. Manager, Software Engineering - Machine Learning Simulations](https://careers.upstart.com/jobs?gh_jid=8191188) | United States \| Remote | greenhouse |
 | 2026-12-15 | upstart | [Staff Applied Scientist](https://careers.upstart.com/jobs?gh_jid=8367467) | United States \| Remote | greenhouse |
 | 2026-12-15 | Affiliate Group | [Software Engineer & Data Analyst](https://news.ycombinator.com/item?id=50904562) | Full-Time, REMOTE (US & Canada) | hn_hiring |
-| 2026-12-15 | imc | [Data Engineer - Infrastructure](https://job-boards.eu.greenhouse.io/imc/jobs/4945646101) | Chicago, United States | greenhouse |
-| 2026-12-15 | imc | [Data Engineer - Platform Architecture](https://job-boards.eu.greenhouse.io/imc/jobs/5058661101) | Chicago, United States | greenhouse |
-| 2026-12-15 | imc | [Graduate Quantitative Researcher (BS/MS)](https://job-boards.eu.greenhouse.io/imc/jobs/4907368101) | Chicago, United States | greenhouse |
-| 2026-12-15 | imc | [Graduate Quantitative Researcher (PhD)](https://job-boards.eu.greenhouse.io/imc/jobs/4912325101) | Chicago, United States | greenhouse |
-| 2026-12-15 | imc | [Hardware Machine Learning Engineer](https://job-boards.eu.greenhouse.io/imc/jobs/4713602101) | Chicago, United States; New York, United States | greenhouse |
-| 2026-12-15 | imc | [Machine Learning Engineer](https://job-boards.eu.greenhouse.io/imc/jobs/4430785101) | New York, United States | greenhouse |
-| 2026-12-15 | imc | [Quantitative Researcher - Data Curation](https://job-boards.eu.greenhouse.io/imc/jobs/4660792101) | Chicago, United States | greenhouse |
-| 2026-12-15 | imc | [Quantitative Researcher – Futures](https://job-boards.eu.greenhouse.io/imc/jobs/4740859101) | Chicago, United States; New York, United States | greenhouse |
-| 2026-12-15 | imc | [Quantitative Researcher - Options](https://job-boards.eu.greenhouse.io/imc/jobs/4286816101) | Chicago, United States | greenhouse |
-| 2026-12-15 | imc | [Software Engineer - AI Tooling](https://job-boards.eu.greenhouse.io/imc/jobs/4960533101) | Chicago, United States | greenhouse |
 
 [Back to README](../../README.md)
