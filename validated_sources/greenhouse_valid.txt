@@ -112,3 +112,5 @@ samsara
 mozilla
 karat
 doordashusa
+vannevarlabs
+valtech

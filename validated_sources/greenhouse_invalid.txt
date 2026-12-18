@@ -7444,7 +7444,6 @@ razorpaysoftwareprivatelimited	no_matching_jobs
 hellotend	no_matching_jobs
 yepjobs	no_jobs
 waldensecurity	no_matching_jobs
-vannevarlabs	no_matching_jobs
 seekout	no_matching_jobs
 costar	no_matching_jobs
 spideroak	http_404
@@ -7800,7 +7799,6 @@ flamingo	no_matching_jobs
 dialership	no_matching_jobs
 auctane	http_404
 vitahealth	http_404
-valtech	no_matching_jobs
 jobsatphamily	no_matching_jobs
 youngmindsdc	no_matching_jobs
 galaxydigitalservices	no_matching_jobs
