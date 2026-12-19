@@ -1,6 +1,6 @@
 # Jobs Feed (Page 1/1)
 
-_Last updated: 2026-12-18 17:32 CST_
+_Last updated: 2026-12-18 22:04 CST_
 
 | Posted | Company | Title | Location | Source |
 |---|---|---|---|---|
@@ -41,8 +41,8 @@ _Last updated: 2026-12-18 17:32 CST_
 | 2026-12-18 | dropbox | [Marketing Analytics Manager, Revenue Operations](https://jobs.dropbox.com/listing/8366661?gh_jid=8366661) | Remote - Canada: Select locations | greenhouse |
 | 2026-12-18 | dropbox | [Marketing Analytics Manager, Revenue Operations](https://jobs.dropbox.com/listing/8366660?gh_jid=8366660) | Remote - US: Select locations | greenhouse |
 | 2026-12-18 | arcadia | [Senior Director of Data Engineering](https://jobs.lever.co/arcadia/70551dd3-4409-4710-a298-7ec0f91a7b06) | Remote (USA) | lever |
-| 2026-12-18 | samsara | [Senior Data Engineer](https://www.samsara.com/company/careers/roles/7992889?gh_jid=7992889) | Remote - Canada | greenhouse |
 | 2026-12-18 | samsara | [Senior Data Engineer](https://www.samsara.com/company/careers/roles/7922530?gh_jid=7922530) | Remote - US | greenhouse |
+| 2026-12-18 | samsara | [Senior Data Engineer](https://www.samsara.com/company/careers/roles/7992889?gh_jid=7992889) | Remote - Canada | greenhouse |
 | 2026-12-18 | wrike | [Senior Data Scientist](https://job-boards.greenhouse.io/wrike/jobs/4765346005) | Lithuania - Remote | greenhouse |
 | 2026-12-18 | wrike | [Senior Data Scientist](https://job-boards.greenhouse.io/wrike/jobs/4765345005) | Poland - Remote | greenhouse |
 | 2026-12-18 | wrike | [Senior Data Scientist](https://job-boards.greenhouse.io/wrike/jobs/4765347005) | Estonia - Remote | greenhouse |
@@ -72,8 +72,8 @@ _Last updated: 2026-12-18 17:32 CST_
 | 2026-12-17 | seatgeek | [Senior Machine Learning Engineer](https://seatgeek.com/jobs/7246460?gh_jid=7246460) | Remote - United States | greenhouse |
 | 2026-12-17 | thealleninstitute | [Research Scientist, Scientific Discovery](https://job-boards.greenhouse.io/thealleninstitute/jobs/8464865) | Seattle, WA | greenhouse |
 | 2026-12-17 | equipmentsharecom | [Business Intelligence Analyst](https://www.equipmentshare.com/careers/openings/?gh_jid=6907590) | Columbia, MO (Headquarters) | greenhouse |
-| 2026-12-17 | equipmentsharecom | [Financial Data Analyst](https://www.equipmentshare.com/careers/openings/?gh_jid=6900544) | Chicago, IL (Southwest) | greenhouse |
 | 2026-12-17 | equipmentsharecom | [Financial Data Analyst](https://www.equipmentshare.com/careers/openings/?gh_jid=8371956) | Columbia, MO (Headquarters) | greenhouse |
+| 2026-12-17 | equipmentsharecom | [Financial Data Analyst](https://www.equipmentshare.com/careers/openings/?gh_jid=6900544) | Chicago, IL (Southwest) | greenhouse |
 | 2026-12-17 | equipmentsharecom | [Senior Data Analyst](https://www.equipmentshare.com/careers/openings/?gh_jid=8487380) | Columbia, MO (Headquarters) | greenhouse |
 | 2026-12-17 | equipmentsharecom | [Senior Data Analyst](https://www.equipmentshare.com/careers/openings/?gh_jid=8215003) | Columbia, MO (Headquarters) | greenhouse |
 | 2026-12-17 | seatgeek | [Senior Data Analyst, Supply](https://seatgeek.com/jobs/8287458?gh_jid=8287458) | Remote - United States | greenhouse |
@@ -87,7 +87,6 @@ _Last updated: 2026-12-18 17:32 CST_
 | 2026-12-16 | cortex | [Senior Data Engineer](https://job-boards.greenhouse.io/cortex/jobs/5380208008) | Remote | greenhouse |
 | 2026-12-16 | muttdata | [#8 Data Engineer Semi Senior - Databricks - Latam](https://jobs.lever.co/muttdata/6781e914-16b2-4c17-9b2f-6fcaa92938d7) | Remote | lever |
 | 2026-12-16 | muttdata | [#19 Data Engineer Semi Senior - AWS](https://jobs.lever.co/muttdata/03dadccd-6a41-4caa-b98f-1f8d7fed2dc4) | Remote | lever |
-| 2026-12-16 | databricks | [Product Marketing Manager, Machine Learning](https://databricks.com/company/careers/open-positions/job?gh_jid=8984329002) | West Coast - United States | greenhouse |
 | 2026-12-16 | archer56 | [Principal AI Research Engineer](https://job-boards.greenhouse.io/archer56/jobs/7703617003) | San Jose, California, United States | greenhouse |
 | 2026-12-16 | archer56 | [Senior AI Research Engineer](https://job-boards.greenhouse.io/archer56/jobs/8202960003) | San Jose, California, United States | greenhouse |
 | 2026-12-16 | archer56 | [Senior Data Scientist](https://job-boards.greenhouse.io/archer56/jobs/7995012003) | San Jose, California, United States | greenhouse |
@@ -106,8 +105,8 @@ _Last updated: 2026-12-18 17:32 CST_
 | 2026-12-16 | samsara | [AI Engineer, Customer Success](https://www.samsara.com/company/careers/roles/8024110?gh_jid=8024110) | Remote - Austin; Remote - CA; Remote - Chicago; Remote - Dallas; Remote - Houston; Remote - Seattle | greenhouse |
 | 2026-12-16 | samsara | [People Analytics AI Engineer](https://www.samsara.com/company/careers/roles/7858719?gh_jid=7858719) | Remote - DC; Remote - NYC; Remote - Seattle; Remote - SF Bay Area | greenhouse |
 | 2026-12-16 | doordashusa | [Data Scientist / Senior Data Scientist](https://job-boards.greenhouse.io/doordashusa/jobs/6103225) | San Francisco, CA; Seattle, WA; New York, NY; Los Angeles, CA; Chicago, IL; Austin, TX; Washington D.C. | greenhouse |
-| 2026-12-16 | doordashusa | [Operations Research Scientist](https://job-boards.greenhouse.io/doordashusa/jobs/7749114) | San Francisco, CA; Sunnyvale, CA | greenhouse |
 | 2026-12-16 | doordashusa | [Operations Research Scientist](https://job-boards.greenhouse.io/doordashusa/jobs/8430275) | Sunnyvale, CA | greenhouse |
+| 2026-12-16 | doordashusa | [Operations Research Scientist](https://job-boards.greenhouse.io/doordashusa/jobs/7749114) | San Francisco, CA; Sunnyvale, CA | greenhouse |
 | 2026-12-16 | doordashusa | [Principal Machine Learning Engineer, Causal Decisioning](https://job-boards.greenhouse.io/doordashusa/jobs/8205488) | San Francisco, CA; Sunnyvale, CA; Seattle, WA; New York, NY | greenhouse |
 | 2026-12-16 | doordashusa | [Principal Machine Learning Engineer, Consumer](https://job-boards.greenhouse.io/doordashusa/jobs/7967848) | San Francisco, CA; Sunnyvale, CA; Seattle, WA | greenhouse |
 | 2026-12-16 | doordashusa | [Senior Data Scientist, Brand Analytics](https://job-boards.greenhouse.io/doordashusa/jobs/8386082) | San Francisco, CA; Seattle, WA; New York, NY; Los Angeles, CA; Chicago, IL; Austin, TX; Washington D.C. | greenhouse |
@@ -127,9 +126,5 @@ _Last updated: 2026-12-18 17:32 CST_
 | 2026-12-16 | paveakatroveinformationtechnologies | [Data Scientist](https://job-boards.greenhouse.io/paveakatroveinformationtechnologies/jobs/4703200005) | San Francisco, California, United States | greenhouse |
 | 2026-12-16 | paveakatroveinformationtechnologies | [Analytics Engineer](https://job-boards.greenhouse.io/paveakatroveinformationtechnologies/jobs/4717124005) | San Francisco, CA | greenhouse |
 | 2026-12-16 | altentechnologyusa | [Fleet Operations Data Analyst](https://job-boards.greenhouse.io/altentechnologyusa/jobs/5328211007) | Foster City, California, United States | greenhouse |
-| 2026-12-16 | coinbase | [Senior Market Data Engineer](https://www.coinbase.com/careers/positions/8180833?gh_jid=8180833) | Remote - USA | greenhouse |
-| 2026-12-16 | coinbase | [Staff Data Engineer, Market Data](https://www.coinbase.com/careers/positions/8144836?gh_jid=8144836) | Remote - USA | greenhouse |
-| 2026-12-16 | karat | [Senior Data Engineer (India)](https://job-boards.greenhouse.io/karat/jobs/8987809002) | Remote (India - Bangalore ONLY) | greenhouse |
-| 2026-12-16 | databricks | [AI Engineer – Forward Deployed Engineering (AI FDE)](https://databricks.com/company/careers/open-positions/job?gh_jid=8410762002) | United States | greenhouse |
 
 [Back to README](../../README.md)
