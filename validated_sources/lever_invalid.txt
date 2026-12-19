@@ -16411,7 +16411,6 @@ getmaple	no_matching_jobs
 getmulberry	http_404
 getmysa	http_404
 getcollaborative	no_matching_jobs
-getduranta	no_matching_jobs
 getpatch	http_404
 ghjadvisors	http_404
 egensolutions	http_404
