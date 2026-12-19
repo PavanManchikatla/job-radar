@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-19T10:04:32.527393+00:00",
+  "generated_at": "2026-12-19T16:43:26.660730+00:00",
   "timezone": "America/Chicago",
-  "count": 122,
+  "count": 101,
   "jobs": [
     {
       "source": "greenhouse",
@@ -10,9 +10,9 @@
       "company": "redwoodmaterials",
       "location": "San Francisco, California, United States",
       "url": "https://boards.greenhouse.io/redwoodmaterials/jobs/6116721004?gh_jid=6116721004",
-      "posted_at": "2026-12-19T09:02:00+00:00",
-      "first_seen_at": "2026-12-19T09:52:50.379832+00:00",
-      "last_seen_at": "2026-12-19T10:04:32.498206+00:00",
+      "posted_at": "2026-12-19T13:30:59+00:00",
+      "first_seen_at": "2026-12-19T16:30:48.195902+00:00",
+      "last_seen_at": "2026-12-19T16:43:26.635848+00:00",
       "score": 0
     },
     {
@@ -23,8 +23,8 @@
       "location": "Seattle, WA",
       "url": "https://jobs.lever.co/getduranta/6f915682-7dc1-40b7-ac16-6a43ddc60a11",
       "posted_at": "2026-12-19T06:21:59.001000+00:00",
-      "first_seen_at": "2026-12-19T10:01:06.617660+00:00",
-      "last_seen_at": "2026-12-19T10:04:32.498206+00:00",
+      "first_seen_at": "2026-12-19T16:32:53.496236+00:00",
+      "last_seen_at": "2026-12-19T16:43:26.635848+00:00",
       "score": 7
     },
     {
@@ -35,8 +35,8 @@
       "location": "Remote - US",
       "url": "https://jobs.lever.co/clearcapital/a3ceac91-e31a-4211-b980-ca0a119008e7",
       "posted_at": "2026-12-18T22:59:22.695000+00:00",
-      "first_seen_at": "2026-12-19T09:52:48.284415+00:00",
-      "last_seen_at": "2026-12-19T10:04:32.498206+00:00",
+      "first_seen_at": "2026-12-19T16:32:19.501158+00:00",
+      "last_seen_at": "2026-12-19T16:43:26.635848+00:00",
       "score": 2
     },
     {
@@ -47,8 +47,8 @@
       "location": "Santa Clara, CA ",
       "url": "https://job-boards.greenhouse.io/lgelectronics/jobs/5445500008",
       "posted_at": "2026-12-18T22:32:43+00:00",
-      "first_seen_at": "2026-12-19T09:52:28.179197+00:00",
-      "last_seen_at": "2026-12-19T10:04:32.498206+00:00",
+      "first_seen_at": "2026-12-19T16:31:36.771947+00:00",
+      "last_seen_at": "2026-12-19T16:43:26.635848+00:00",
       "score": -1
     },
     {
@@ -59,8 +59,8 @@
       "location": "Remote, United Kingdom",
       "url": "https://job-boards.greenhouse.io/gitlab/jobs/8940898002",
       "posted_at": "2026-12-18T21:06:59+00:00",
-      "first_seen_at": "2026-12-19T09:52:17.992238+00:00",
-      "last_seen_at": "2026-12-19T10:04:32.498206+00:00",
+      "first_seen_at": "2026-12-19T16:30:55.999188+00:00",
+      "last_seen_at": "2026-12-19T16:43:26.635848+00:00",
       "score": 3
     },
     {
@@ -71,8 +71,8 @@
       "location": "Remote, United Kingdom",
       "url": "https://job-boards.greenhouse.io/gitlab/jobs/8963786002",
       "posted_at": "2026-12-18T21:06:59+00:00",
-      "first_seen_at": "2026-12-19T09:52:17.992238+00:00",
-      "last_seen_at": "2026-12-19T10:04:32.498206+00:00",
+      "first_seen_at": "2026-12-19T16:30:55.999188+00:00",
+      "last_seen_at": "2026-12-19T16:43:26.635848+00:00",
       "score": 3
     },
     {
@@ -83,8 +83,8 @@
       "location": "Remote, Canada",
       "url": "https://job-boards.greenhouse.io/gitlab/jobs/8698330002",
       "posted_at": "2026-12-18T21:06:59+00:00",
-      "first_seen_at": "2026-12-19T09:52:17.992238+00:00",
-      "last_seen_at": "2026-12-19T10:04:32.498206+00:00",
+      "first_seen_at": "2026-12-19T16:30:55.999188+00:00",
+      "last_seen_at": "2026-12-19T16:43:26.635848+00:00",
       "score": 3
     },
     {
@@ -95,8 +95,8 @@
       "location": "Remote, United States",
       "url": "https://job-boards.greenhouse.io/gitlab/jobs/8556658002",
       "posted_at": "2026-12-18T21:06:59+00:00",
-      "first_seen_at": "2026-12-19T09:52:17.992238+00:00",
-      "last_seen_at": "2026-12-19T10:04:32.498206+00:00",
+      "first_seen_at": "2026-12-19T16:30:55.999188+00:00",
+      "last_seen_at": "2026-12-19T16:43:26.635848+00:00",
       "score": 2
     },
     {
@@ -107,8 +107,8 @@
       "location": "Remote, Canada; Remote, United States",
       "url": "https://job-boards.greenhouse.io/gitlab/jobs/8922013002",
       "posted_at": "2026-12-18T21:06:59+00:00",
-      "first_seen_at": "2026-12-19T09:52:17.992238+00:00",
-      "last_seen_at": "2026-12-19T10:04:32.498206+00:00",
+      "first_seen_at": "2026-12-19T16:30:55.999188+00:00",
+      "last_seen_at": "2026-12-19T16:43:26.635848+00:00",
       "score": 2
     },
     {
@@ -119,8 +119,8 @@
       "location": "Remote, Israel; Remote, Poland; Remote, United Kingdom",
       "url": "https://job-boards.greenhouse.io/gitlab/jobs/8937275002",
       "posted_at": "2026-12-18T21:06:59+00:00",
-      "first_seen_at": "2026-12-19T09:52:17.992238+00:00",
-      "last_seen_at": "2026-12-19T10:04:32.498206+00:00",
+      "first_seen_at": "2026-12-19T16:30:55.999188+00:00",
+      "last_seen_at": "2026-12-19T16:43:26.635848+00:00",
       "score": 2
     },
     {
@@ -131,8 +131,8 @@
       "location": "Remote, Israel; Remote, Poland; Remote, United Kingdom",
       "url": "https://job-boards.greenhouse.io/gitlab/jobs/8891698002",
       "posted_at": "2026-12-18T21:06:59+00:00",
-      "first_seen_at": "2026-12-19T09:52:17.992238+00:00",
-      "last_seen_at": "2026-12-19T10:04:32.498206+00:00",
+      "first_seen_at": "2026-12-19T16:30:55.999188+00:00",
+      "last_seen_at": "2026-12-19T16:43:26.635848+00:00",
       "score": 3
     },
     {
@@ -143,8 +143,8 @@
       "location": "Long Beach, CA",
       "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8232182003",
       "posted_at": "2026-12-18T20:43:50+00:00",
-      "first_seen_at": "2026-12-19T09:52:41.993181+00:00",
-      "last_seen_at": "2026-12-19T10:04:32.498206+00:00",
+      "first_seen_at": "2026-12-19T16:30:40.364249+00:00",
+      "last_seen_at": "2026-12-19T16:43:26.635848+00:00",
       "score": 2
     },
     {
@@ -155,8 +155,8 @@
       "location": "Tucson, AZ",
       "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8034400003",
       "posted_at": "2026-12-18T20:39:17+00:00",
-      "first_seen_at": "2026-12-19T09:52:41.993181+00:00",
-      "last_seen_at": "2026-12-19T10:04:32.498206+00:00",
+      "first_seen_at": "2026-12-19T16:30:40.364249+00:00",
+      "last_seen_at": "2026-12-19T16:43:26.635848+00:00",
       "score": 1
     },
     {
@@ -167,8 +167,8 @@
       "location": "Long Beach, CA",
       "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8201104003",
       "posted_at": "2026-12-18T20:27:44+00:00",
-      "first_seen_at": "2026-12-19T09:52:41.993181+00:00",
-      "last_seen_at": "2026-12-19T10:04:32.498206+00:00",
+      "first_seen_at": "2026-12-19T16:30:40.364249+00:00",
+      "last_seen_at": "2026-12-19T16:43:26.635848+00:00",
       "score": 0
     },
     {
@@ -179,8 +179,8 @@
       "location": "San Francisco, CA",
       "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8255987",
       "posted_at": "2026-12-18T19:40:05+00:00",
-      "first_seen_at": "2026-12-19T09:52:20.999310+00:00",
-      "last_seen_at": "2026-12-19T10:04:32.498206+00:00",
+      "first_seen_at": "2026-12-19T16:31:16.965970+00:00",
+      "last_seen_at": "2026-12-19T16:43:26.635848+00:00",
       "score": 1
     },
     {
@@ -191,8 +191,8 @@
       "location": "Arlington, VA",
       "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8337790",
       "posted_at": "2026-12-18T19:40:05+00:00",
-      "first_seen_at": "2026-12-19T09:52:20.999310+00:00",
-      "last_seen_at": "2026-12-19T10:04:32.498206+00:00",
+      "first_seen_at": "2026-12-19T16:31:16.965970+00:00",
+      "last_seen_at": "2026-12-19T16:43:26.635848+00:00",
       "score": 1
     },
     {
@@ -203,8 +203,8 @@
       "location": "Arlington, VA",
       "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8231548",
       "posted_at": "2026-12-18T19:40:05+00:00",
-      "first_seen_at": "2026-12-19T09:52:20.999310+00:00",
-      "last_seen_at": "2026-12-19T10:04:32.498206+00:00",
+      "first_seen_at": "2026-12-19T16:31:16.965970+00:00",
+      "last_seen_at": "2026-12-19T16:43:26.635848+00:00",
       "score": 0
     },
     {
@@ -215,21 +215,9 @@
       "location": "New York, NY (Remote)",
       "url": "https://www.talkspace.com/careers/job?gh_jid=6214066004",
       "posted_at": "2026-12-18T19:26:44+00:00",
-      "first_seen_at": "2026-12-19T09:51:53.969089+00:00",
-      "last_seen_at": "2026-12-19T10:04:32.498206+00:00",
+      "first_seen_at": "2026-12-19T16:30:49.959402+00:00",
+      "last_seen_at": "2026-12-19T16:43:26.635848+00:00",
       "score": 3
-    },
-    {
-      "source": "greenhouse",
-      "job_id": "4728567006",
-      "title": "Lead Applied AI Engineer ",
-      "company": "systemstechnologyresearch",
-      "location": "Arlington, VA",
-      "url": "https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4728567006",
-      "posted_at": "2026-12-18T18:14:11+00:00",
-      "first_seen_at": "2026-12-19T09:51:44.368857+00:00",
-      "last_seen_at": "2026-12-19T10:04:32.498206+00:00",
-      "score": 0
     },
     {
       "source": "greenhouse",
@@ -239,32 +227,20 @@
       "location": "Woburn, MA",
       "url": "https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4727752006",
       "posted_at": "2026-12-18T18:14:11+00:00",
-      "first_seen_at": "2026-12-19T09:51:44.368857+00:00",
-      "last_seen_at": "2026-12-19T10:04:32.498206+00:00",
+      "first_seen_at": "2026-12-19T16:31:28.966120+00:00",
+      "last_seen_at": "2026-12-19T16:43:26.635848+00:00",
       "score": 0
     },
     {
       "source": "greenhouse",
-      "job_id": "4730958006",
-      "title": "Lead Cyber AI Engineer",
+      "job_id": "4728567006",
+      "title": "Lead Applied AI Engineer ",
       "company": "systemstechnologyresearch",
       "location": "Arlington, VA",
-      "url": "https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4730958006",
+      "url": "https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4728567006",
       "posted_at": "2026-12-18T18:14:11+00:00",
-      "first_seen_at": "2026-12-19T09:51:44.368857+00:00",
-      "last_seen_at": "2026-12-19T10:04:32.498206+00:00",
-      "score": 0
-    },
-    {
-      "source": "greenhouse",
-      "job_id": "4730959006",
-      "title": "Lead Cyber AI Engineer",
-      "company": "systemstechnologyresearch",
-      "location": "Melbourne, FL",
-      "url": "https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4730959006",
-      "posted_at": "2026-12-18T18:14:11+00:00",
-      "first_seen_at": "2026-12-19T09:51:44.368857+00:00",
-      "last_seen_at": "2026-12-19T10:04:32.498206+00:00",
+      "first_seen_at": "2026-12-19T16:31:28.966120+00:00",
+      "last_seen_at": "2026-12-19T16:43:26.635848+00:00",
       "score": 0
     },
     {
@@ -275,8 +251,8 @@
       "location": "San Diego, CA",
       "url": "https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4730962006",
       "posted_at": "2026-12-18T18:14:11+00:00",
-      "first_seen_at": "2026-12-19T09:51:44.368857+00:00",
-      "last_seen_at": "2026-12-19T10:04:32.498206+00:00",
+      "first_seen_at": "2026-12-19T16:31:28.966120+00:00",
+      "last_seen_at": "2026-12-19T16:43:26.635848+00:00",
       "score": 0
     },
     {
@@ -287,8 +263,32 @@
       "location": "Woburn, MA",
       "url": "https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4730946006",
       "posted_at": "2026-12-18T18:14:11+00:00",
-      "first_seen_at": "2026-12-19T09:51:44.368857+00:00",
-      "last_seen_at": "2026-12-19T10:04:32.498206+00:00",
+      "first_seen_at": "2026-12-19T16:31:28.966120+00:00",
+      "last_seen_at": "2026-12-19T16:43:26.635848+00:00",
+      "score": 0
+    },
+    {
+      "source": "greenhouse",
+      "job_id": "4730958006",
+      "title": "Lead Cyber AI Engineer",
+      "company": "systemstechnologyresearch",
+      "location": "Arlington, VA",
+      "url": "https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4730958006",
+      "posted_at": "2026-12-18T18:14:11+00:00",
+      "first_seen_at": "2026-12-19T16:31:28.966120+00:00",
+      "last_seen_at": "2026-12-19T16:43:26.635848+00:00",
+      "score": 0
+    },
+    {
+      "source": "greenhouse",
+      "job_id": "4730959006",
+      "title": "Lead Cyber AI Engineer",
+      "company": "systemstechnologyresearch",
+      "location": "Melbourne, FL",
+      "url": "https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4730959006",
+      "posted_at": "2026-12-18T18:14:11+00:00",
+      "first_seen_at": "2026-12-19T16:31:28.966120+00:00",
+      "last_seen_at": "2026-12-19T16:43:26.635848+00:00",
       "score": 0
     },
     {
@@ -299,8 +299,8 @@
       "location": "Woburn, MA",
       "url": "https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4734942006",
       "posted_at": "2026-12-18T18:14:11+00:00",
-      "first_seen_at": "2026-12-19T09:51:44.368857+00:00",
-      "last_seen_at": "2026-12-19T10:04:32.498206+00:00",
+      "first_seen_at": "2026-12-19T16:31:28.966120+00:00",
+      "last_seen_at": "2026-12-19T16:43:26.635848+00:00",
       "score": 0
     },
     {
@@ -311,8 +311,8 @@
       "location": "Woburn, MA",
       "url": "https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4735733006",
       "posted_at": "2026-12-18T18:14:11+00:00",
-      "first_seen_at": "2026-12-19T09:51:44.368857+00:00",
-      "last_seen_at": "2026-12-19T10:04:32.498206+00:00",
+      "first_seen_at": "2026-12-19T16:31:28.966120+00:00",
+      "last_seen_at": "2026-12-19T16:43:26.635848+00:00",
       "score": 0
     },
     {
@@ -323,8 +323,8 @@
       "location": "New York, NY",
       "url": "https://boards.greenhouse.io/point72/jobs/8945315002?gh_jid=8945315002",
       "posted_at": "2026-12-18T16:28:58+00:00",
-      "first_seen_at": "2026-12-19T09:51:47.388390+00:00",
-      "last_seen_at": "2026-12-19T10:04:32.498206+00:00",
+      "first_seen_at": "2026-12-19T16:30:59.030316+00:00",
+      "last_seen_at": "2026-12-19T16:43:26.635848+00:00",
       "score": 1
     },
     {
@@ -335,8 +335,8 @@
       "location": "New York, NY",
       "url": "https://boards.greenhouse.io/point72/jobs/8917054002?gh_jid=8917054002",
       "posted_at": "2026-12-18T16:28:57+00:00",
-      "first_seen_at": "2026-12-19T09:51:47.388390+00:00",
-      "last_seen_at": "2026-12-19T10:04:32.498206+00:00",
+      "first_seen_at": "2026-12-19T16:30:59.030316+00:00",
+      "last_seen_at": "2026-12-19T16:43:26.635848+00:00",
       "score": 1
     },
     {
@@ -347,8 +347,8 @@
       "location": "New York, NY",
       "url": "https://boards.greenhouse.io/point72/jobs/8701705002?gh_jid=8701705002",
       "posted_at": "2026-12-18T16:28:53+00:00",
-      "first_seen_at": "2026-12-19T09:51:47.388390+00:00",
-      "last_seen_at": "2026-12-19T10:04:32.498206+00:00",
+      "first_seen_at": "2026-12-19T16:30:59.030316+00:00",
+      "last_seen_at": "2026-12-19T16:43:26.635848+00:00",
       "score": 1
     },
     {
@@ -359,8 +359,8 @@
       "location": "New York, NY",
       "url": "https://boards.greenhouse.io/point72/jobs/8651402002?gh_jid=8651402002",
       "posted_at": "2026-12-18T16:28:53+00:00",
-      "first_seen_at": "2026-12-19T09:51:47.388390+00:00",
-      "last_seen_at": "2026-12-19T10:04:32.498206+00:00",
+      "first_seen_at": "2026-12-19T16:30:59.030316+00:00",
+      "last_seen_at": "2026-12-19T16:43:26.635848+00:00",
       "score": 1
     },
     {
@@ -371,8 +371,8 @@
       "location": "New York, NY",
       "url": "https://boards.greenhouse.io/point72/jobs/8745810002?gh_jid=8745810002",
       "posted_at": "2026-12-18T16:28:53+00:00",
-      "first_seen_at": "2026-12-19T09:51:47.388390+00:00",
-      "last_seen_at": "2026-12-19T10:04:32.498206+00:00",
+      "first_seen_at": "2026-12-19T16:30:59.030316+00:00",
+      "last_seen_at": "2026-12-19T16:43:26.635848+00:00",
       "score": 1
     },
     {
@@ -383,8 +383,8 @@
       "location": "New York, NY",
       "url": "https://boards.greenhouse.io/point72/jobs/8531773002?gh_jid=8531773002",
       "posted_at": "2026-12-18T16:28:50+00:00",
-      "first_seen_at": "2026-12-19T09:51:47.388390+00:00",
-      "last_seen_at": "2026-12-19T10:04:32.498206+00:00",
+      "first_seen_at": "2026-12-19T16:30:59.030316+00:00",
+      "last_seen_at": "2026-12-19T16:43:26.635848+00:00",
       "score": 1
     },
     {
@@ -395,8 +395,8 @@
       "location": "New York, London, or Hong Kong",
       "url": "https://boards.greenhouse.io/point72/jobs/8023550002?gh_jid=8023550002",
       "posted_at": "2026-12-18T16:28:47+00:00",
-      "first_seen_at": "2026-12-19T09:51:47.388390+00:00",
-      "last_seen_at": "2026-12-19T10:04:32.498206+00:00",
+      "first_seen_at": "2026-12-19T16:30:59.030316+00:00",
+      "last_seen_at": "2026-12-19T16:43:26.635848+00:00",
       "score": 0
     },
     {
@@ -407,8 +407,8 @@
       "location": "New York, NY",
       "url": "https://boards.greenhouse.io/point72/jobs/7667745002?gh_jid=7667745002",
       "posted_at": "2026-12-18T16:28:46+00:00",
-      "first_seen_at": "2026-12-19T09:51:47.388390+00:00",
-      "last_seen_at": "2026-12-19T10:04:32.498206+00:00",
+      "first_seen_at": "2026-12-19T16:30:59.030316+00:00",
+      "last_seen_at": "2026-12-19T16:43:26.635848+00:00",
       "score": 1
     },
     {
@@ -419,8 +419,8 @@
       "location": "New York, NY",
       "url": "https://boards.greenhouse.io/point72/jobs/7695570002?gh_jid=7695570002",
       "posted_at": "2026-12-18T16:28:46+00:00",
-      "first_seen_at": "2026-12-19T09:51:47.388390+00:00",
-      "last_seen_at": "2026-12-19T10:04:32.498206+00:00",
+      "first_seen_at": "2026-12-19T16:30:59.030316+00:00",
+      "last_seen_at": "2026-12-19T16:43:26.635848+00:00",
       "score": 1
     },
     {
@@ -431,20 +431,8 @@
       "location": "Remote - USA",
       "url": "https://www.coinbase.com/careers/positions/8082199?gh_jid=8082199",
       "posted_at": "2026-12-18T16:17:48+00:00",
-      "first_seen_at": "2026-12-19T09:51:45.588380+00:00",
-      "last_seen_at": "2026-12-19T10:04:32.498206+00:00",
-      "score": 2
-    },
-    {
-      "source": "greenhouse",
-      "job_id": "8366660",
-      "title": "Marketing Analytics Manager, Revenue Operations",
-      "company": "dropbox",
-      "location": "Remote - US: Select locations",
-      "url": "https://jobs.dropbox.com/listing/8366660?gh_jid=8366660",
-      "posted_at": "2026-12-18T15:24:06+00:00",
-      "first_seen_at": "2026-12-19T09:51:42.581878+00:00",
-      "last_seen_at": "2026-12-19T10:04:32.498206+00:00",
+      "first_seen_at": "2026-12-19T16:30:39.804164+00:00",
+      "last_seen_at": "2026-12-19T16:43:26.635848+00:00",
       "score": 2
     },
     {
@@ -455,8 +443,20 @@
       "location": "Remote - Canada: Select locations",
       "url": "https://jobs.dropbox.com/listing/8366661?gh_jid=8366661",
       "posted_at": "2026-12-18T15:24:06+00:00",
-      "first_seen_at": "2026-12-19T09:51:42.581878+00:00",
-      "last_seen_at": "2026-12-19T10:04:32.498206+00:00",
+      "first_seen_at": "2026-12-19T16:31:05.588445+00:00",
+      "last_seen_at": "2026-12-19T16:43:26.635848+00:00",
+      "score": 2
+    },
+    {
+      "source": "greenhouse",
+      "job_id": "8366660",
+      "title": "Marketing Analytics Manager, Revenue Operations",
+      "company": "dropbox",
+      "location": "Remote - US: Select locations",
+      "url": "https://jobs.dropbox.com/listing/8366660?gh_jid=8366660",
+      "posted_at": "2026-12-18T15:24:06+00:00",
+      "first_seen_at": "2026-12-19T16:31:05.588445+00:00",
+      "last_seen_at": "2026-12-19T16:43:26.635848+00:00",
       "score": 2
     },
     {
@@ -467,21 +467,9 @@
       "location": "Remote (USA)",
       "url": "https://jobs.lever.co/arcadia/70551dd3-4409-4710-a298-7ec0f91a7b06",
       "posted_at": "2026-12-18T14:35:29.399000+00:00",
-      "first_seen_at": "2026-12-19T09:53:03.255999+00:00",
-      "last_seen_at": "2026-12-19T10:04:32.498206+00:00",
+      "first_seen_at": "2026-12-19T16:31:40.932855+00:00",
+      "last_seen_at": "2026-12-19T16:43:26.635848+00:00",
       "score": 7
-    },
-    {
-      "source": "greenhouse",
-      "job_id": "7922530",
-      "title": "Senior Data Engineer",
-      "company": "samsara",
-      "location": "Remote - US",
-      "url": "https://www.samsara.com/company/careers/roles/7922530?gh_jid=7922530",
-      "posted_at": "2026-12-18T14:31:48+00:00",
-      "first_seen_at": "2026-12-19T09:52:36.587053+00:00",
-      "last_seen_at": "2026-12-19T10:04:32.498206+00:00",
-      "score": 2
     },
     {
       "source": "greenhouse",
@@ -491,32 +479,20 @@
       "location": "Remote - Canada",
       "url": "https://www.samsara.com/company/careers/roles/7992889?gh_jid=7992889",
       "posted_at": "2026-12-18T14:31:48+00:00",
-      "first_seen_at": "2026-12-19T09:52:36.587053+00:00",
-      "last_seen_at": "2026-12-19T10:04:32.498206+00:00",
+      "first_seen_at": "2026-12-19T16:31:40.370939+00:00",
+      "last_seen_at": "2026-12-19T16:43:26.635848+00:00",
       "score": 2
     },
     {
       "source": "greenhouse",
-      "job_id": "4765347005",
-      "title": "Senior Data Scientist",
-      "company": "wrike",
-      "location": "Estonia - Remote",
-      "url": "https://job-boards.greenhouse.io/wrike/jobs/4765347005",
-      "posted_at": "2026-12-18T13:17:41+00:00",
-      "first_seen_at": "2026-12-19T09:51:47.986317+00:00",
-      "last_seen_at": "2026-12-19T10:04:32.498206+00:00",
-      "score": 2
-    },
-    {
-      "source": "greenhouse",
-      "job_id": "4765345005",
-      "title": "Senior Data Scientist",
-      "company": "wrike",
-      "location": "Poland - Remote",
-      "url": "https://job-boards.greenhouse.io/wrike/jobs/4765345005",
-      "posted_at": "2026-12-18T13:17:41+00:00",
-      "first_seen_at": "2026-12-19T09:51:47.986317+00:00",
-      "last_seen_at": "2026-12-19T10:04:32.498206+00:00",
+      "job_id": "7922530",
+      "title": "Senior Data Engineer",
+      "company": "samsara",
+      "location": "Remote - US",
+      "url": "https://www.samsara.com/company/careers/roles/7922530?gh_jid=7922530",
+      "posted_at": "2026-12-18T14:31:48+00:00",
+      "first_seen_at": "2026-12-19T16:31:40.370939+00:00",
+      "last_seen_at": "2026-12-19T16:43:26.635848+00:00",
       "score": 2
     },
     {
@@ -527,8 +503,32 @@
       "location": "Lithuania - Remote",
       "url": "https://job-boards.greenhouse.io/wrike/jobs/4765346005",
       "posted_at": "2026-12-18T13:17:41+00:00",
-      "first_seen_at": "2026-12-19T09:51:47.986317+00:00",
-      "last_seen_at": "2026-12-19T10:04:32.498206+00:00",
+      "first_seen_at": "2026-12-19T16:30:38.586919+00:00",
+      "last_seen_at": "2026-12-19T16:43:26.635848+00:00",
+      "score": 2
+    },
+    {
+      "source": "greenhouse",
+      "job_id": "4765345005",
+      "title": "Senior Data Scientist",
+      "company": "wrike",
+      "location": "Poland - Remote",
+      "url": "https://job-boards.greenhouse.io/wrike/jobs/4765345005",
+      "posted_at": "2026-12-18T13:17:41+00:00",
+      "first_seen_at": "2026-12-19T16:30:38.586919+00:00",
+      "last_seen_at": "2026-12-19T16:43:26.635848+00:00",
+      "score": 2
+    },
+    {
+      "source": "greenhouse",
+      "job_id": "4765347005",
+      "title": "Senior Data Scientist",
+      "company": "wrike",
+      "location": "Estonia - Remote",
+      "url": "https://job-boards.greenhouse.io/wrike/jobs/4765347005",
+      "posted_at": "2026-12-18T13:17:41+00:00",
+      "first_seen_at": "2026-12-19T16:30:38.586919+00:00",
+      "last_seen_at": "2026-12-19T16:43:26.635848+00:00",
       "score": 2
     },
     {
@@ -539,8 +539,8 @@
       "location": "Czech Republic - Remote",
       "url": "https://job-boards.greenhouse.io/wrike/jobs/4713775005",
       "posted_at": "2026-12-18T13:17:41+00:00",
-      "first_seen_at": "2026-12-19T09:51:47.986317+00:00",
-      "last_seen_at": "2026-12-19T10:04:32.498206+00:00",
+      "first_seen_at": "2026-12-19T16:30:38.586919+00:00",
+      "last_seen_at": "2026-12-19T16:43:26.635848+00:00",
       "score": 2
     },
     {
@@ -551,8 +551,8 @@
       "location": "Cyprus - Remote",
       "url": "https://job-boards.greenhouse.io/wrike/jobs/4713777005",
       "posted_at": "2026-12-18T13:17:41+00:00",
-      "first_seen_at": "2026-12-19T09:51:47.986317+00:00",
-      "last_seen_at": "2026-12-19T10:04:32.498206+00:00",
+      "first_seen_at": "2026-12-19T16:30:38.586919+00:00",
+      "last_seen_at": "2026-12-19T16:43:26.635848+00:00",
       "score": 2
     },
     {
@@ -563,8 +563,8 @@
       "location": "Remote - USA",
       "url": "https://careers.hubspot.com/en/jobs/8175193?gh_jid=8175193",
       "posted_at": "2026-12-18T04:25:03+00:00",
-      "first_seen_at": "2026-12-19T09:52:47.979727+00:00",
-      "last_seen_at": "2026-12-19T10:04:32.498206+00:00",
+      "first_seen_at": "2026-12-19T16:31:13.965261+00:00",
+      "last_seen_at": "2026-12-19T16:43:26.635848+00:00",
       "score": 2
     },
     {
@@ -575,8 +575,8 @@
       "location": "United States",
       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8967979002",
       "posted_at": "2026-12-18T02:36:41+00:00",
-      "first_seen_at": "2026-12-19T09:51:42.000793+00:00",
-      "last_seen_at": "2026-12-19T10:04:32.498206+00:00",
+      "first_seen_at": "2026-12-19T16:30:43.398332+00:00",
+      "last_seen_at": "2026-12-19T16:43:26.635848+00:00",
       "score": 1
     },
     {
@@ -587,8 +587,8 @@
       "location": "Chicago, IL, USA; New York, NY, USA; San Francisco, CA, USA",
       "url": "https://boards.greenhouse.io/chime/jobs/8569366002?gh_jid=8569366002",
       "posted_at": "2026-12-18T00:24:44+00:00",
-      "first_seen_at": "2026-12-19T09:51:43.186555+00:00",
-      "last_seen_at": "2026-12-19T10:04:32.498206+00:00",
+      "first_seen_at": "2026-12-19T16:30:38.016952+00:00",
+      "last_seen_at": "2026-12-19T16:43:26.635848+00:00",
       "score": 1
     },
     {
@@ -599,8 +599,8 @@
       "location": "San Francisco, CA, USA",
       "url": "https://boards.greenhouse.io/chime/jobs/8765690002?gh_jid=8765690002",
       "posted_at": "2026-12-18T00:24:44+00:00",
-      "first_seen_at": "2026-12-19T09:51:43.186555+00:00",
-      "last_seen_at": "2026-12-19T10:04:32.498206+00:00",
+      "first_seen_at": "2026-12-19T16:30:38.016952+00:00",
+      "last_seen_at": "2026-12-19T16:43:26.635848+00:00",
       "score": 1
     },
     {
@@ -611,8 +611,8 @@
       "location": "San Francisco, CA, USA",
       "url": "https://boards.greenhouse.io/chime/jobs/8765680002?gh_jid=8765680002",
       "posted_at": "2026-12-18T00:24:44+00:00",
-      "first_seen_at": "2026-12-19T09:51:43.186555+00:00",
-      "last_seen_at": "2026-12-19T10:04:32.498206+00:00",
+      "first_seen_at": "2026-12-19T16:30:38.016952+00:00",
+      "last_seen_at": "2026-12-19T16:43:26.635848+00:00",
       "score": 1
     },
     {
@@ -623,8 +623,8 @@
       "location": "San Francisco, CA, USA",
       "url": "https://boards.greenhouse.io/chime/jobs/8612037002?gh_jid=8612037002",
       "posted_at": "2026-12-18T00:24:44+00:00",
-      "first_seen_at": "2026-12-19T09:51:43.186555+00:00",
-      "last_seen_at": "2026-12-19T10:04:32.498206+00:00",
+      "first_seen_at": "2026-12-19T16:30:38.016952+00:00",
+      "last_seen_at": "2026-12-19T16:43:26.635848+00:00",
       "score": 0
     },
     {
@@ -635,8 +635,8 @@
       "location": "San Francisco, CA, USA",
       "url": "https://boards.greenhouse.io/chime/jobs/8612045002?gh_jid=8612045002",
       "posted_at": "2026-12-18T00:24:44+00:00",
-      "first_seen_at": "2026-12-19T09:51:43.186555+00:00",
-      "last_seen_at": "2026-12-19T10:04:32.498206+00:00",
+      "first_seen_at": "2026-12-19T16:30:38.016952+00:00",
+      "last_seen_at": "2026-12-19T16:43:26.635848+00:00",
       "score": 0
     },
     {
@@ -647,8 +647,8 @@
       "location": "San Francisco, CA, USA",
       "url": "https://boards.greenhouse.io/chime/jobs/8505462002?gh_jid=8505462002",
       "posted_at": "2026-12-18T00:24:44+00:00",
-      "first_seen_at": "2026-12-19T09:51:43.186555+00:00",
-      "last_seen_at": "2026-12-19T10:04:32.498206+00:00",
+      "first_seen_at": "2026-12-19T16:30:38.016952+00:00",
+      "last_seen_at": "2026-12-19T16:43:26.635848+00:00",
       "score": 0
     },
     {
@@ -659,8 +659,8 @@
       "location": "San Francisco, CA, USA",
       "url": "https://boards.greenhouse.io/chime/jobs/8765684002?gh_jid=8765684002",
       "posted_at": "2026-12-18T00:24:44+00:00",
-      "first_seen_at": "2026-12-19T09:51:43.186555+00:00",
-      "last_seen_at": "2026-12-19T10:04:32.498206+00:00",
+      "first_seen_at": "2026-12-19T16:30:38.016952+00:00",
+      "last_seen_at": "2026-12-19T16:43:26.635848+00:00",
       "score": 0
     },
     {
@@ -671,8 +671,8 @@
       "location": "San Francisco, CA, USA",
       "url": "https://boards.greenhouse.io/chime/jobs/8882465002?gh_jid=8882465002",
       "posted_at": "2026-12-18T00:24:44+00:00",
-      "first_seen_at": "2026-12-19T09:51:43.186555+00:00",
-      "last_seen_at": "2026-12-19T10:04:32.498206+00:00",
+      "first_seen_at": "2026-12-19T16:30:38.016952+00:00",
+      "last_seen_at": "2026-12-19T16:43:26.635848+00:00",
       "score": 0
     },
     {
@@ -683,8 +683,8 @@
       "location": "San Francisco, CA, USA",
       "url": "https://boards.greenhouse.io/chime/jobs/8864214002?gh_jid=8864214002",
       "posted_at": "2026-12-18T00:24:44+00:00",
-      "first_seen_at": "2026-12-19T09:51:43.186555+00:00",
-      "last_seen_at": "2026-12-19T10:04:32.498206+00:00",
+      "first_seen_at": "2026-12-19T16:30:38.016952+00:00",
+      "last_seen_at": "2026-12-19T16:43:26.635848+00:00",
       "score": -1
     },
     {
@@ -695,8 +695,8 @@
       "location": "Remote - SF Bay Area",
       "url": "https://www.samsara.com/company/careers/roles/8429945?gh_jid=8429945",
       "posted_at": "2026-12-17T23:44:38+00:00",
-      "first_seen_at": "2026-12-19T09:52:36.587053+00:00",
-      "last_seen_at": "2026-12-19T10:04:32.498206+00:00",
+      "first_seen_at": "2026-12-19T16:31:40.370939+00:00",
+      "last_seen_at": "2026-12-19T16:43:26.635848+00:00",
       "score": 2
     },
     {
@@ -707,8 +707,8 @@
       "location": "Remote",
       "url": "https://job-boards.greenhouse.io/vannevarlabs/jobs/5330609007",
       "posted_at": "2026-12-17T22:32:25+00:00",
-      "first_seen_at": "2026-12-19T09:52:44.377328+00:00",
-      "last_seen_at": "2026-12-19T10:04:32.498206+00:00",
+      "first_seen_at": "2026-12-19T16:31:43.975490+00:00",
+      "last_seen_at": "2026-12-19T16:43:26.635848+00:00",
       "score": 2
     },
     {
@@ -719,8 +719,8 @@
       "location": "Remote, United States",
       "url": "https://jobs.lever.co/tendo/be91f2a7-090d-4ba3-b71e-c2a5274a8bff",
       "posted_at": "2026-12-17T20:42:51.302000+00:00",
-      "first_seen_at": "2026-12-19T09:53:01.295565+00:00",
-      "last_seen_at": "2026-12-19T10:04:32.498206+00:00",
+      "first_seen_at": "2026-12-19T16:32:26.830007+00:00",
+      "last_seen_at": "2026-12-19T16:43:26.635848+00:00",
       "score": 4
     },
     {
@@ -731,8 +731,8 @@
       "location": "Remote - Calgary; Remote - Canada; Remote - Montreal; Remote - Ontario",
       "url": "https://www.samsara.com/company/careers/roles/8478589?gh_jid=8478589",
       "posted_at": "2026-12-17T20:34:09+00:00",
-      "first_seen_at": "2026-12-19T09:52:36.587053+00:00",
-      "last_seen_at": "2026-12-19T10:04:32.498206+00:00",
+      "first_seen_at": "2026-12-19T16:31:40.370939+00:00",
+      "last_seen_at": "2026-12-19T16:43:26.635848+00:00",
       "score": 2
     },
     {
@@ -743,8 +743,8 @@
       "location": "Remote - Calgary; Remote - Canada; Remote - Montreal; Remote - Toronto",
       "url": "https://www.samsara.com/company/careers/roles/8478587?gh_jid=8478587",
       "posted_at": "2026-12-17T20:33:30+00:00",
-      "first_seen_at": "2026-12-19T09:52:36.587053+00:00",
-      "last_seen_at": "2026-12-19T10:04:32.498206+00:00",
+      "first_seen_at": "2026-12-19T16:31:40.370939+00:00",
+      "last_seen_at": "2026-12-19T16:43:26.635848+00:00",
       "score": 3
     },
     {
@@ -755,8 +755,8 @@
       "location": "Devens, MA",
       "url": "https://jobs.lever.co/cfsenergy/724fff62-e850-4342-94a5-6d3768bb0993",
       "posted_at": "2026-12-17T19:54:59.563000+00:00",
-      "first_seen_at": "2026-12-19T09:52:51.941620+00:00",
-      "last_seen_at": "2026-12-19T10:04:32.498206+00:00",
+      "first_seen_at": "2026-12-19T16:31:41.819965+00:00",
+      "last_seen_at": "2026-12-19T16:43:26.635848+00:00",
       "score": 0
     },
     {
@@ -767,8 +767,8 @@
       "location": "New York, New York, United States",
       "url": "https://job-boards.greenhouse.io/schonfeld/jobs/7589451",
       "posted_at": "2026-12-17T19:47:25+00:00",
-      "first_seen_at": "2026-12-19T09:52:10.770969+00:00",
-      "last_seen_at": "2026-12-19T10:04:32.498206+00:00",
+      "first_seen_at": "2026-12-19T16:31:28.427678+00:00",
+      "last_seen_at": "2026-12-19T16:43:26.635848+00:00",
       "score": 1
     },
     {
@@ -779,8 +779,8 @@
       "location": "New York, New York, United States",
       "url": "https://job-boards.greenhouse.io/schonfeld/jobs/7843962",
       "posted_at": "2026-12-17T19:47:25+00:00",
-      "first_seen_at": "2026-12-19T09:52:10.770969+00:00",
-      "last_seen_at": "2026-12-19T10:04:32.498206+00:00",
+      "first_seen_at": "2026-12-19T16:31:28.427678+00:00",
+      "last_seen_at": "2026-12-19T16:43:26.635848+00:00",
       "score": 0
     },
     {
@@ -791,8 +791,8 @@
       "location": "New York, New York, United States",
       "url": "https://job-boards.greenhouse.io/schonfeld/jobs/7843959",
       "posted_at": "2026-12-17T19:47:25+00:00",
-      "first_seen_at": "2026-12-19T09:52:10.770969+00:00",
-      "last_seen_at": "2026-12-19T10:04:32.498206+00:00",
+      "first_seen_at": "2026-12-19T16:31:28.427678+00:00",
+      "last_seen_at": "2026-12-19T16:43:26.635848+00:00",
       "score": 1
     },
     {
@@ -803,8 +803,8 @@
       "location": "Remote - United States",
       "url": "https://seatgeek.com/jobs/7246460?gh_jid=7246460",
       "posted_at": "2026-12-17T18:53:08+00:00",
-      "first_seen_at": "2026-12-19T09:52:06.571068+00:00",
-      "last_seen_at": "2026-12-19T10:04:32.498206+00:00",
+      "first_seen_at": "2026-12-19T16:31:03.167317+00:00",
+      "last_seen_at": "2026-12-19T16:43:26.635848+00:00",
       "score": 2
     },
     {
@@ -815,8 +815,8 @@
       "location": "Seattle, WA",
       "url": "https://job-boards.greenhouse.io/thealleninstitute/jobs/8464865",
       "posted_at": "2026-12-17T18:33:23+00:00",
-      "first_seen_at": "2026-12-19T09:52:10.172521+00:00",
-      "last_seen_at": "2026-12-19T10:04:32.498206+00:00",
+      "first_seen_at": "2026-12-19T16:31:42.771305+00:00",
+      "last_seen_at": "2026-12-19T16:43:26.635848+00:00",
       "score": 1
     },
     {
@@ -827,8 +827,8 @@
       "location": "Columbia, MO (Headquarters)",
       "url": "https://www.equipmentshare.com/careers/openings/?gh_jid=6907590",
       "posted_at": "2026-12-17T18:21:19+00:00",
-      "first_seen_at": "2026-12-19T09:52:24.005050+00:00",
-      "last_seen_at": "2026-12-19T10:04:32.498206+00:00",
+      "first_seen_at": "2026-12-19T16:31:19.991891+00:00",
+      "last_seen_at": "2026-12-19T16:43:26.635848+00:00",
       "score": 1
     },
     {
@@ -839,8 +839,8 @@
       "location": "Columbia, MO (Headquarters)",
       "url": "https://www.equipmentshare.com/careers/openings/?gh_jid=8371956",
       "posted_at": "2026-12-17T18:21:19+00:00",
-      "first_seen_at": "2026-12-19T09:52:24.005050+00:00",
-      "last_seen_at": "2026-12-19T10:04:32.498206+00:00",
+      "first_seen_at": "2026-12-19T16:31:19.991891+00:00",
+      "last_seen_at": "2026-12-19T16:43:26.635848+00:00",
       "score": 1
     },
     {
@@ -851,8 +851,8 @@
       "location": "Chicago, IL (Southwest)",
       "url": "https://www.equipmentshare.com/careers/openings/?gh_jid=6900544",
       "posted_at": "2026-12-17T18:21:19+00:00",
-      "first_seen_at": "2026-12-19T09:52:24.005050+00:00",
-      "last_seen_at": "2026-12-19T10:04:32.498206+00:00",
+      "first_seen_at": "2026-12-19T16:31:19.991891+00:00",
+      "last_seen_at": "2026-12-19T16:43:26.635848+00:00",
       "score": 1
     },
     {
@@ -863,8 +863,8 @@
       "location": "Columbia, MO (Headquarters)",
       "url": "https://www.equipmentshare.com/careers/openings/?gh_jid=8487380",
       "posted_at": "2026-12-17T18:21:19+00:00",
-      "first_seen_at": "2026-12-19T09:52:24.005050+00:00",
-      "last_seen_at": "2026-12-19T10:04:32.498206+00:00",
+      "first_seen_at": "2026-12-19T16:31:19.991891+00:00",
+      "last_seen_at": "2026-12-19T16:43:26.635848+00:00",
       "score": 0
     },
     {
@@ -875,8 +875,8 @@
       "location": "Columbia, MO (Headquarters)",
       "url": "https://www.equipmentshare.com/careers/openings/?gh_jid=8215003",
       "posted_at": "2026-12-17T18:21:19+00:00",
-      "first_seen_at": "2026-12-19T09:52:24.005050+00:00",
-      "last_seen_at": "2026-12-19T10:04:32.498206+00:00",
+      "first_seen_at": "2026-12-19T16:31:19.991891+00:00",
+      "last_seen_at": "2026-12-19T16:43:26.635848+00:00",
       "score": 0
     },
     {
@@ -887,8 +887,8 @@
       "location": "Remote - United States",
       "url": "https://seatgeek.com/jobs/8287458?gh_jid=8287458",
       "posted_at": "2026-12-17T18:06:54+00:00",
-      "first_seen_at": "2026-12-19T09:52:06.571068+00:00",
-      "last_seen_at": "2026-12-19T10:04:32.498206+00:00",
+      "first_seen_at": "2026-12-19T16:31:03.167317+00:00",
+      "last_seen_at": "2026-12-19T16:43:26.635848+00:00",
       "score": 2
     },
     {
@@ -899,8 +899,8 @@
       "location": "Remote - Calgary; Remote - Canada; Remote - Montreal; Remote - Toronto",
       "url": "https://www.samsara.com/company/careers/roles/8498750?gh_jid=8498750",
       "posted_at": "2026-12-17T17:22:22+00:00",
-      "first_seen_at": "2026-12-19T09:52:36.587053+00:00",
-      "last_seen_at": "2026-12-19T10:04:32.498206+00:00",
+      "first_seen_at": "2026-12-19T16:31:40.370939+00:00",
+      "last_seen_at": "2026-12-19T16:43:26.635848+00:00",
       "score": 2
     },
     {
@@ -911,8 +911,8 @@
       "location": "Remote - DC; Remote - NYC; Remote - SF Bay Area",
       "url": "https://www.samsara.com/company/careers/roles/8430045?gh_jid=8430045",
       "posted_at": "2026-12-17T17:22:20+00:00",
-      "first_seen_at": "2026-12-19T09:52:36.587053+00:00",
-      "last_seen_at": "2026-12-19T10:04:32.498206+00:00",
+      "first_seen_at": "2026-12-19T16:31:40.370939+00:00",
+      "last_seen_at": "2026-12-19T16:43:26.635848+00:00",
       "score": 2
     },
     {
@@ -923,8 +923,8 @@
       "location": "Remote - USA",
       "url": "https://www.coinbase.com/careers/positions/8292793?gh_jid=8292793",
       "posted_at": "2026-12-17T16:47:04+00:00",
-      "first_seen_at": "2026-12-19T09:51:45.588380+00:00",
-      "last_seen_at": "2026-12-19T10:04:32.498206+00:00",
+      "first_seen_at": "2026-12-19T16:30:39.804164+00:00",
+      "last_seen_at": "2026-12-19T16:43:26.635848+00:00",
       "score": 2
     },
     {
@@ -935,8 +935,8 @@
       "location": "United States, Remote",
       "url": "https://job-boards.greenhouse.io/dataiku/jobs/6281812004",
       "posted_at": "2026-12-17T15:58:13+00:00",
-      "first_seen_at": "2026-12-19T09:51:44.980193+00:00",
-      "last_seen_at": "2026-12-19T10:04:32.498206+00:00",
+      "first_seen_at": "2026-12-19T16:30:52.983623+00:00",
+      "last_seen_at": "2026-12-19T16:43:26.635848+00:00",
       "score": 3
     },
     {
@@ -947,8 +947,8 @@
       "location": "California, CA; San Francisco, CA; Seattle, WA; New York,NY",
       "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8294468",
       "posted_at": "2026-12-17T12:25:45+00:00",
-      "first_seen_at": "2026-12-19T09:52:45.875168+00:00",
-      "last_seen_at": "2026-12-19T10:04:32.498206+00:00",
+      "first_seen_at": "2026-12-19T16:31:37.392759+00:00",
+      "last_seen_at": "2026-12-19T16:43:26.635848+00:00",
       "score": 1
     },
     {
@@ -959,8 +959,8 @@
       "location": "United States | Remote",
       "url": "https://careers.upstart.com/jobs?gh_jid=8120123",
       "posted_at": "2026-12-16T22:25:23+00:00",
-      "first_seen_at": "2026-12-19T09:52:09.570400+00:00",
-      "last_seen_at": "2026-12-19T10:04:32.498206+00:00",
+      "first_seen_at": "2026-12-19T16:31:43.371027+00:00",
+      "last_seen_at": "2026-12-19T16:43:26.635848+00:00",
       "score": 2
     },
     {
@@ -971,8 +971,8 @@
       "location": "United States",
       "url": "https://jobs.elastic.co/jobs?gh_jid=8468914&gh_jid=8468914",
       "posted_at": "2026-12-16T20:03:36+00:00",
-      "first_seen_at": "2026-12-19T09:51:50.388760+00:00",
-      "last_seen_at": "2026-12-19T10:04:32.498206+00:00",
+      "first_seen_at": "2026-12-19T16:30:45.228816+00:00",
+      "last_seen_at": "2026-12-19T16:43:26.635848+00:00",
       "score": 0
     },
     {
@@ -983,8 +983,8 @@
       "location": "Remote",
       "url": "https://job-boards.greenhouse.io/cortex/jobs/5380208008",
       "posted_at": "2026-12-16T19:57:45+00:00",
-      "first_seen_at": "2026-12-19T09:52:43.776349+00:00",
-      "last_seen_at": "2026-12-19T10:04:32.498206+00:00",
+      "first_seen_at": "2026-12-19T16:31:19.362945+00:00",
+      "last_seen_at": "2026-12-19T16:43:26.635848+00:00",
       "score": 2
     },
     {
@@ -995,8 +995,8 @@
       "location": "Remote",
       "url": "https://jobs.lever.co/muttdata/6781e914-16b2-4c17-9b2f-6fcaa92938d7",
       "posted_at": "2026-12-16T19:46:49.325000+00:00",
-      "first_seen_at": "2026-12-19T09:52:52.917238+00:00",
-      "last_seen_at": "2026-12-19T10:04:32.498206+00:00",
+      "first_seen_at": "2026-12-19T16:32:47.112254+00:00",
+      "last_seen_at": "2026-12-19T16:43:26.635848+00:00",
       "score": 2
     },
     {
@@ -1007,8 +1007,8 @@
       "location": "Remote",
       "url": "https://jobs.lever.co/muttdata/03dadccd-6a41-4caa-b98f-1f8d7fed2dc4",
       "posted_at": "2026-12-16T19:36:30.192000+00:00",
-      "first_seen_at": "2026-12-19T09:52:52.917238+00:00",
-      "last_seen_at": "2026-12-19T10:04:32.498206+00:00",
+      "first_seen_at": "2026-12-19T16:32:47.112254+00:00",
+      "last_seen_at": "2026-12-19T16:43:26.635848+00:00",
       "score": 2
     },
     {
@@ -1019,8 +1019,8 @@
       "location": "San Jose, California, United States",
       "url": "https://job-boards.greenhouse.io/archer56/jobs/7703617003",
       "posted_at": "2026-12-16T18:18:12+00:00",
-      "first_seen_at": "2026-12-19T09:52:26.976491+00:00",
-      "last_seen_at": "2026-12-19T10:04:32.498206+00:00",
+      "first_seen_at": "2026-12-19T16:31:29.565992+00:00",
+      "last_seen_at": "2026-12-19T16:43:26.635848+00:00",
       "score": 0
     },
     {
@@ -1031,8 +1031,8 @@
       "location": "San Jose, California, United States",
       "url": "https://job-boards.greenhouse.io/archer56/jobs/8202960003",
       "posted_at": "2026-12-16T18:18:12+00:00",
-      "first_seen_at": "2026-12-19T09:52:26.976491+00:00",
-      "last_seen_at": "2026-12-19T10:04:32.498206+00:00",
+      "first_seen_at": "2026-12-19T16:31:29.565992+00:00",
+      "last_seen_at": "2026-12-19T16:43:26.635848+00:00",
       "score": 0
     },
     {
@@ -1043,8 +1043,8 @@
       "location": "San Jose, California, United States",
       "url": "https://job-boards.greenhouse.io/archer56/jobs/7995012003",
       "posted_at": "2026-12-16T18:18:12+00:00",
-      "first_seen_at": "2026-12-19T09:52:26.976491+00:00",
-      "last_seen_at": "2026-12-19T10:04:32.498206+00:00",
+      "first_seen_at": "2026-12-19T16:31:29.565992+00:00",
+      "last_seen_at": "2026-12-19T16:43:26.635848+00:00",
       "score": 0
     },
     {
@@ -1055,8 +1055,8 @@
       "location": "San Jose, California, United States",
       "url": "https://job-boards.greenhouse.io/archer56/jobs/7741011003",
       "posted_at": "2026-12-16T18:18:12+00:00",
-      "first_seen_at": "2026-12-19T09:52:26.976491+00:00",
-      "last_seen_at": "2026-12-19T10:04:32.498206+00:00",
+      "first_seen_at": "2026-12-19T16:31:29.565992+00:00",
+      "last_seen_at": "2026-12-19T16:43:26.635848+00:00",
       "score": 0
     },
     {
@@ -1067,8 +1067,8 @@
       "location": "San Jose, California, United States",
       "url": "https://job-boards.greenhouse.io/archer56/jobs/7798881003",
       "posted_at": "2026-12-16T18:18:12+00:00",
-      "first_seen_at": "2026-12-19T09:52:26.976491+00:00",
-      "last_seen_at": "2026-12-19T10:04:32.498206+00:00",
+      "first_seen_at": "2026-12-19T16:31:29.565992+00:00",
+      "last_seen_at": "2026-12-19T16:43:26.635848+00:00",
       "score": 0
     },
     {
@@ -1079,8 +1079,8 @@
       "location": "New York City, NY (Hybrid); San Francisco, CA (Hybrid)",
       "url": "https://job-boards.greenhouse.io/snorkelai/jobs/6009489004?gh_jid=6009489004",
       "posted_at": "2026-12-16T17:57:26+00:00",
-      "first_seen_at": "2026-12-19T09:52:25.773047+00:00",
-      "last_seen_at": "2026-12-19T10:04:32.498206+00:00",
+      "first_seen_at": "2026-12-19T16:31:35.567282+00:00",
+      "last_seen_at": "2026-12-19T16:43:26.635848+00:00",
       "score": 1
     },
     {
@@ -1091,8 +1091,8 @@
       "location": "New York City, NY (Hybrid); San Francisco, CA (Hybrid)",
       "url": "https://job-boards.greenhouse.io/snorkelai/jobs/6208895004?gh_jid=6208895004",
       "posted_at": "2026-12-16T17:57:26+00:00",
-      "first_seen_at": "2026-12-19T09:52:25.773047+00:00",
-      "last_seen_at": "2026-12-19T10:04:32.498206+00:00",
+      "first_seen_at": "2026-12-19T16:31:35.567282+00:00",
+      "last_seen_at": "2026-12-19T16:43:26.635848+00:00",
       "score": 1
     },
     {
@@ -1103,8 +1103,8 @@
       "location": "New York City, NY (Hybrid); San Francisco, CA (Hybrid)",
       "url": "https://job-boards.greenhouse.io/snorkelai/jobs/6260926004?gh_jid=6260926004",
       "posted_at": "2026-12-16T17:57:26+00:00",
-      "first_seen_at": "2026-12-19T09:52:25.773047+00:00",
-      "last_seen_at": "2026-12-19T10:04:32.498206+00:00",
+      "first_seen_at": "2026-12-19T16:31:35.567282+00:00",
+      "last_seen_at": "2026-12-19T16:43:26.635848+00:00",
       "score": 1
     },
     {
@@ -1115,8 +1115,8 @@
       "location": "New York City, NY (Hybrid); San Francisco, CA (Hybrid)",
       "url": "https://job-boards.greenhouse.io/snorkelai/jobs/6009496004?gh_jid=6009496004",
       "posted_at": "2026-12-16T17:57:26+00:00",
-      "first_seen_at": "2026-12-19T09:52:25.773047+00:00",
-      "last_seen_at": "2026-12-19T10:04:32.498206+00:00",
+      "first_seen_at": "2026-12-19T16:31:35.567282+00:00",
+      "last_seen_at": "2026-12-19T16:43:26.635848+00:00",
       "score": 1
     },
     {
@@ -1127,8 +1127,8 @@
       "location": "New York City, NY (Hybrid); San Francisco, CA (Hybrid); United States (Remote)",
       "url": "https://job-boards.greenhouse.io/snorkelai/jobs/6204368004?gh_jid=6204368004",
       "posted_at": "2026-12-16T17:57:26+00:00",
-      "first_seen_at": "2026-12-19T09:52:25.773047+00:00",
-      "last_seen_at": "2026-12-19T10:04:32.498206+00:00",
+      "first_seen_at": "2026-12-19T16:31:35.567282+00:00",
+      "last_seen_at": "2026-12-19T16:43:26.635848+00:00",
       "score": 2
     },
     {
@@ -1139,8 +1139,8 @@
       "location": "New York City, NY (Hybrid); San Francisco, CA (Hybrid); United States (Remote)",
       "url": "https://job-boards.greenhouse.io/snorkelai/jobs/6255083004?gh_jid=6255083004",
       "posted_at": "2026-12-16T17:57:26+00:00",
-      "first_seen_at": "2026-12-19T09:52:25.773047+00:00",
-      "last_seen_at": "2026-12-19T10:04:32.498206+00:00",
+      "first_seen_at": "2026-12-19T16:31:35.567282+00:00",
+      "last_seen_at": "2026-12-19T16:43:26.635848+00:00",
       "score": 2
     },
     {
@@ -1151,8 +1151,8 @@
       "location": "Remote - DC; Remote - NYC; Remote - SF Bay Area; Remote - US",
       "url": "https://www.samsara.com/company/careers/roles/8430056?gh_jid=8430056",
       "posted_at": "2026-12-16T17:26:51+00:00",
-      "first_seen_at": "2026-12-19T09:52:36.587053+00:00",
-      "last_seen_at": "2026-12-19T10:04:32.498206+00:00",
+      "first_seen_at": "2026-12-19T16:31:40.370939+00:00",
+      "last_seen_at": "2026-12-19T16:43:26.635848+00:00",
       "score": 3
     },
     {
@@ -1163,8 +1163,8 @@
       "location": "Remote - DC; Remote - NYC; Remote - SF Bay Area; Remote - US",
       "url": "https://www.samsara.com/company/careers/roles/8430147?gh_jid=8430147",
       "posted_at": "2026-12-16T17:26:45+00:00",
-      "first_seen_at": "2026-12-19T09:52:36.587053+00:00",
-      "last_seen_at": "2026-12-19T10:04:32.498206+00:00",
+      "first_seen_at": "2026-12-19T16:31:40.370939+00:00",
+      "last_seen_at": "2026-12-19T16:43:26.635848+00:00",
       "score": 2
     },
     {
@@ -1175,8 +1175,8 @@
       "location": "Remote - US",
       "url": "https://www.samsara.com/company/careers/roles/8261007?gh_jid=8261007",
       "posted_at": "2026-12-16T17:24:09+00:00",
-      "first_seen_at": "2026-12-19T09:52:36.587053+00:00",
-      "last_seen_at": "2026-12-19T10:04:32.498206+00:00",
+      "first_seen_at": "2026-12-19T16:31:40.370939+00:00",
+      "last_seen_at": "2026-12-19T16:43:26.635848+00:00",
       "score": 3
     },
     {
@@ -1187,8 +1187,8 @@
       "location": "Remote - CA; Remote - Chicago; Remote - Houston",
       "url": "https://www.samsara.com/company/careers/roles/8039914?gh_jid=8039914",
       "posted_at": "2026-12-16T17:22:35+00:00",
-      "first_seen_at": "2026-12-19T09:52:36.587053+00:00",
-      "last_seen_at": "2026-12-19T10:04:32.498206+00:00",
+      "first_seen_at": "2026-12-19T16:31:40.370939+00:00",
+      "last_seen_at": "2026-12-19T16:43:26.635848+00:00",
       "score": 3
     },
     {
@@ -1199,8 +1199,8 @@
       "location": "Remote - Austin; Remote - CA; Remote - Chicago; Remote - Dallas; Remote - Houston; Remote - Seattle",
       "url": "https://www.samsara.com/company/careers/roles/8024110?gh_jid=8024110",
       "posted_at": "2026-12-16T17:22:30+00:00",
-      "first_seen_at": "2026-12-19T09:52:36.587053+00:00",
-      "last_seen_at": "2026-12-19T10:04:32.498206+00:00",
+      "first_seen_at": "2026-12-19T16:31:40.370939+00:00",
+      "last_seen_at": "2026-12-19T16:43:26.635848+00:00",
       "score": 3
     },
     {
@@ -1211,261 +1211,9 @@
       "location": "Remote - DC; Remote - NYC; Remote - Seattle; Remote - SF Bay Area",
       "url": "https://www.samsara.com/company/careers/roles/7858719?gh_jid=7858719",
       "posted_at": "2026-12-16T17:21:49+00:00",
-      "first_seen_at": "2026-12-19T09:52:36.587053+00:00",
-      "last_seen_at": "2026-12-19T10:04:32.498206+00:00",
+      "first_seen_at": "2026-12-19T16:31:40.370939+00:00",
+      "last_seen_at": "2026-12-19T16:43:26.635848+00:00",
       "score": 3
-    },
-    {
-      "source": "greenhouse",
-      "job_id": "6103225",
-      "title": "Data Scientist / Senior Data Scientist",
-      "company": "doordashusa",
-      "location": "San Francisco, CA; Seattle, WA; New York, NY; Los Angeles, CA; Chicago, IL; Austin, TX; Washington D.C.",
-      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/6103225",
-      "posted_at": "2026-12-16T13:19:30+00:00",
-      "first_seen_at": "2026-12-19T09:52:45.875168+00:00",
-      "last_seen_at": "2026-12-19T10:04:32.498206+00:00",
-      "score": 0
-    },
-    {
-      "source": "greenhouse",
-      "job_id": "8430275",
-      "title": "Operations Research Scientist",
-      "company": "doordashusa",
-      "location": "Sunnyvale, CA",
-      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8430275",
-      "posted_at": "2026-12-16T13:19:30+00:00",
-      "first_seen_at": "2026-12-19T09:52:45.875168+00:00",
-      "last_seen_at": "2026-12-19T10:04:32.498206+00:00",
-      "score": 1
-    },
-    {
-      "source": "greenhouse",
-      "job_id": "7749114",
-      "title": "Operations Research Scientist",
-      "company": "doordashusa",
-      "location": "San Francisco, CA; Sunnyvale, CA",
-      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/7749114",
-      "posted_at": "2026-12-16T13:19:30+00:00",
-      "first_seen_at": "2026-12-19T09:52:45.875168+00:00",
-      "last_seen_at": "2026-12-19T10:04:32.498206+00:00",
-      "score": 1
-    },
-    {
-      "source": "greenhouse",
-      "job_id": "8205488",
-      "title": "Principal Machine Learning Engineer, Causal Decisioning",
-      "company": "doordashusa",
-      "location": "San Francisco, CA; Sunnyvale, CA; Seattle, WA; New York, NY",
-      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8205488",
-      "posted_at": "2026-12-16T13:19:30+00:00",
-      "first_seen_at": "2026-12-19T09:52:45.875168+00:00",
-      "last_seen_at": "2026-12-19T10:04:32.498206+00:00",
-      "score": 0
-    },
-    {
-      "source": "greenhouse",
-      "job_id": "7967848",
-      "title": "Principal Machine Learning Engineer, Consumer",
-      "company": "doordashusa",
-      "location": "San Francisco, CA; Sunnyvale, CA; Seattle, WA",
-      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/7967848",
-      "posted_at": "2026-12-16T13:19:30+00:00",
-      "first_seen_at": "2026-12-19T09:52:45.875168+00:00",
-      "last_seen_at": "2026-12-19T10:04:32.498206+00:00",
-      "score": 0
-    },
-    {
-      "source": "greenhouse",
-      "job_id": "8386082",
-      "title": "Senior Data Scientist, Brand Analytics",
-      "company": "doordashusa",
-      "location": "San Francisco, CA; Seattle, WA; New York, NY; Los Angeles, CA; Chicago, IL; Austin, TX; Washington D.C.",
-      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8386082",
-      "posted_at": "2026-12-16T13:19:30+00:00",
-      "first_seen_at": "2026-12-19T09:52:45.875168+00:00",
-      "last_seen_at": "2026-12-19T10:04:32.498206+00:00",
-      "score": 0
-    },
-    {
-      "source": "greenhouse",
-      "job_id": "8279145",
-      "title": "Senior Machine Learning Engineer, New Verticals Agentic Foundations",
-      "company": "doordashusa",
-      "location": "San Francisco, CA; Sunnyvale, CA; Seattle, WA; NewYork, NY",
-      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8279145",
-      "posted_at": "2026-12-16T13:19:30+00:00",
-      "first_seen_at": "2026-12-19T09:52:45.875168+00:00",
-      "last_seen_at": "2026-12-19T10:04:32.498206+00:00",
-      "score": 0
-    },
-    {
-      "source": "greenhouse",
-      "job_id": "8399363",
-      "title": "Senior Machine Learning Scientist, Applied Causal Inference",
-      "company": "doordashusa",
-      "location": "San Francisco, CA; Sunnyvale, CA; Seattle, WA",
-      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8399363",
-      "posted_at": "2026-12-16T13:19:30+00:00",
-      "first_seen_at": "2026-12-19T09:52:45.875168+00:00",
-      "last_seen_at": "2026-12-19T10:04:32.498206+00:00",
-      "score": 0
-    },
-    {
-      "source": "greenhouse",
-      "job_id": "8193584",
-      "title": "Senior Software Engineer, Data Engineering",
-      "company": "doordashusa",
-      "location": "San Francisco, CA; Sunnyvale, CA; Seattle, WA",
-      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8193584",
-      "posted_at": "2026-12-16T13:19:30+00:00",
-      "first_seen_at": "2026-12-19T09:52:45.875168+00:00",
-      "last_seen_at": "2026-12-19T10:04:32.498206+00:00",
-      "score": 0
-    },
-    {
-      "source": "greenhouse",
-      "job_id": "8143205",
-      "title": "Senior Software Engineer, Machine Learning",
-      "company": "doordashusa",
-      "location": "San Francisco, CA; New York, NY; Seattle, WA",
-      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8143205",
-      "posted_at": "2026-12-16T13:19:30+00:00",
-      "first_seen_at": "2026-12-19T09:52:45.875168+00:00",
-      "last_seen_at": "2026-12-19T10:04:32.498206+00:00",
-      "score": 0
-    },
-    {
-      "source": "greenhouse",
-      "job_id": "8384127",
-      "title": "Senior Software Engineer, ML Serving Platform",
-      "company": "doordashusa",
-      "location": "San Francisco, CA; Sunnyvale, CA; Seattle, WA",
-      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8384127",
-      "posted_at": "2026-12-16T13:19:30+00:00",
-      "first_seen_at": "2026-12-19T09:52:45.875168+00:00",
-      "last_seen_at": "2026-12-19T10:04:32.498206+00:00",
-      "score": 0
-    },
-    {
-      "source": "greenhouse",
-      "job_id": "7980080",
-      "title": "Senior Staff Machine Learning Engineer, Ads",
-      "company": "doordashusa",
-      "location": "San Francisco, CA; Sunnyvale, CA",
-      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/7980080",
-      "posted_at": "2026-12-16T13:19:30+00:00",
-      "first_seen_at": "2026-12-19T09:52:45.875168+00:00",
-      "last_seen_at": "2026-12-19T10:04:32.498206+00:00",
-      "score": 0
-    },
-    {
-      "source": "greenhouse",
-      "job_id": "8192116",
-      "title": "Software Engineer, Data Engineering",
-      "company": "doordashusa",
-      "location": "San Francisco, CA; Sunnyvale, CA; Seattle, WA",
-      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8192116",
-      "posted_at": "2026-12-16T13:19:30+00:00",
-      "first_seen_at": "2026-12-19T09:52:45.875168+00:00",
-      "last_seen_at": "2026-12-19T10:04:32.498206+00:00",
-      "score": 1
-    },
-    {
-      "source": "greenhouse",
-      "job_id": "8283735",
-      "title": "Software Engineer, ML Infrastructure (MDX)",
-      "company": "doordashusa",
-      "location": "San Francisco, CA; Sunnyvale, CA; Seattle, WA",
-      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8283735",
-      "posted_at": "2026-12-16T13:19:30+00:00",
-      "first_seen_at": "2026-12-19T09:52:45.875168+00:00",
-      "last_seen_at": "2026-12-19T10:04:32.498206+00:00",
-      "score": 1
-    },
-    {
-      "source": "greenhouse",
-      "job_id": "8139942",
-      "title": "Staff Machine Learning Engineer, Causal Inference",
-      "company": "doordashusa",
-      "location": "San Francisco, CA; Sunnyvale, CA; Los Angeles, CA; Seattle, WA; New York City, NY",
-      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8139942",
-      "posted_at": "2026-12-16T13:19:30+00:00",
-      "first_seen_at": "2026-12-19T09:52:45.875168+00:00",
-      "last_seen_at": "2026-12-19T10:04:32.498206+00:00",
-      "score": 0
-    },
-    {
-      "source": "greenhouse",
-      "job_id": "8224336",
-      "title": "Staff Machine Learning Engineer, Fulfillment Planning",
-      "company": "doordashusa",
-      "location": "San Francisco, CA; Sunnyvale, CA",
-      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8224336",
-      "posted_at": "2026-12-16T13:19:30+00:00",
-      "first_seen_at": "2026-12-19T09:52:45.875168+00:00",
-      "last_seen_at": "2026-12-19T10:04:32.498206+00:00",
-      "score": 0
-    },
-    {
-      "source": "greenhouse",
-      "job_id": "8225006",
-      "title": "Staff Machine Learning Engineer, Personalization",
-      "company": "doordashusa",
-      "location": "San Francisco, CA; Sunnyvale, CA",
-      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8225006",
-      "posted_at": "2026-12-16T13:19:30+00:00",
-      "first_seen_at": "2026-12-19T09:52:45.875168+00:00",
-      "last_seen_at": "2026-12-19T10:04:32.498206+00:00",
-      "score": 0
-    },
-    {
-      "source": "greenhouse",
-      "job_id": "8140067",
-      "title": "Staff Machine Learning Scientist, Applied Causal Inference",
-      "company": "doordashusa",
-      "location": "San Francisco, CA; Sunnyvale, CA; Los Angeles, CA; Seattle, WA; New York City, NY",
-      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8140067",
-      "posted_at": "2026-12-16T13:19:30+00:00",
-      "first_seen_at": "2026-12-19T09:52:45.875168+00:00",
-      "last_seen_at": "2026-12-19T10:04:32.498206+00:00",
-      "score": 0
-    },
-    {
-      "source": "greenhouse",
-      "job_id": "8092262",
-      "title": "Staff Software Engineer, Machine Learning",
-      "company": "doordashusa",
-      "location": "San Francisco, CA; New York City, NY;  Sunnyvale, CA; Seattle, WA",
-      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8092262",
-      "posted_at": "2026-12-16T13:19:30+00:00",
-      "first_seen_at": "2026-12-19T09:52:45.875168+00:00",
-      "last_seen_at": "2026-12-19T10:04:32.498206+00:00",
-      "score": 0
-    },
-    {
-      "source": "greenhouse",
-      "job_id": "4703200005",
-      "title": "Data Scientist",
-      "company": "paveakatroveinformationtechnologies",
-      "location": "San Francisco, California, United States",
-      "url": "https://job-boards.greenhouse.io/paveakatroveinformationtechnologies/jobs/4703200005",
-      "posted_at": "2026-12-16T12:39:52+00:00",
-      "first_seen_at": "2026-12-19T09:52:04.168994+00:00",
-      "last_seen_at": "2026-12-19T10:04:32.498206+00:00",
-      "score": 1
-    },
-    {
-      "source": "greenhouse",
-      "job_id": "4717124005",
-      "title": "Analytics Engineer",
-      "company": "paveakatroveinformationtechnologies",
-      "location": "San Francisco, CA",
-      "url": "https://job-boards.greenhouse.io/paveakatroveinformationtechnologies/jobs/4717124005",
-      "posted_at": "2026-12-16T12:38:08+00:00",
-      "first_seen_at": "2026-12-19T09:52:04.168994+00:00",
-      "last_seen_at": "2026-12-19T10:04:32.498206+00:00",
-      "score": 1
     }
   ]
 }
