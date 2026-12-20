@@ -20229,3 +20229,24 @@ avout
 beforehealth
 before-health
 before
+
+# --- YC hiring companies ---
+shapescale
+swifaiuem
+swifai-uem
+flowmingo
+whalesync
+aldro
+novelcare
+docket
+statular
+axal
+prana
+beesafeai
+beesafe-ai
+beesafe
+appliedelectrodynamicsinc
+applied-electrodynamics-inc
+applied
+gradon
+jinko
