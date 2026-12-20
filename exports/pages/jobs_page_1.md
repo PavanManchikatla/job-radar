@@ -1,10 +1,10 @@
 # Jobs Feed (Page 1/1)
 
-_Last updated: 2026-12-19 16:58 CST_
+_Last updated: 2026-12-19 21:52 CST_
 
 | Posted | Company | Title | Location | Source |
 |---|---|---|---|---|
-| 2026-12-19 | redwoodmaterials | [Senior Analytics Engineer](https://boards.greenhouse.io/redwoodmaterials/jobs/6116721004?gh_jid=6116721004) | San Francisco, California, United States | greenhouse |
+| 2026-12-20 | redwoodmaterials | [Senior Analytics Engineer](https://boards.greenhouse.io/redwoodmaterials/jobs/6116721004?gh_jid=6116721004) | San Francisco, California, United States | greenhouse |
 | 2026-12-19 | getduranta | [AI Data Engineer](https://jobs.lever.co/getduranta/6f915682-7dc1-40b7-ac16-6a43ddc60a11) | Seattle, WA | lever |
 | 2026-12-19 | grailbio | [Staff Machine Learning Infrastructure Engineer \| Research Platform Engineering #5062](https://jobs.lever.co/grailbio/df5d3187-c23d-44de-9cb6-8d44de04c560) | Sunnyvale, CA | lever |
 | 2026-12-18 | clearcapital | [Senior Machine Learning Engineer](https://jobs.lever.co/clearcapital/a3ceac91-e31a-4211-b980-ca0a119008e7) | Remote - US | lever |
