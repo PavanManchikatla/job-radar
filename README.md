@@ -1,7 +1,7 @@
 ## Jobs Feed (auto-updated)
 
 <!-- JOBS:START -->
-_Last updated: 2026-12-19 21:52 CST_
+_Last updated: 2026-12-20 04:07 CST_
 
 | Posted | Company | Title | Location | Source |
 |---|---|---|---|---|
