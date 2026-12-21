@@ -1,8 +1,80 @@
 {
-  "generated_at": "2026-12-21T11:45:36.334720+00:00",
+  "generated_at": "2026-12-21T20:56:17.881251+00:00",
   "timezone": "America/Chicago",
-  "count": 20,
+  "count": 12,
   "jobs": [
+    {
+      "source": "greenhouse",
+      "job_id": "8963786002",
+      "title": "Data Scientist, Enterprise Analytics",
+      "company": "gitlab",
+      "location": "Remote, United Kingdom",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8963786002",
+      "posted_at": "2026-12-21T17:32:48+00:00",
+      "first_seen_at": "2026-12-21T20:47:24.109074+00:00",
+      "last_seen_at": "2026-12-21T20:56:17.871918+00:00",
+      "score": 3
+    },
+    {
+      "source": "greenhouse",
+      "job_id": "8698330002",
+      "title": "Fullstack Engineer (Typescript), AI Engineering: Duo Client SDK",
+      "company": "gitlab",
+      "location": "Remote, Canada",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8698330002",
+      "posted_at": "2026-12-21T17:32:48+00:00",
+      "first_seen_at": "2026-12-21T20:47:24.109074+00:00",
+      "last_seen_at": "2026-12-21T20:56:17.871918+00:00",
+      "score": 3
+    },
+    {
+      "source": "greenhouse",
+      "job_id": "8556658002",
+      "title": "Senior Applied AI Engineer, Enterprise AI",
+      "company": "gitlab",
+      "location": "Remote, United States",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8556658002",
+      "posted_at": "2026-12-21T17:32:48+00:00",
+      "first_seen_at": "2026-12-21T20:47:24.109074+00:00",
+      "last_seen_at": "2026-12-21T20:56:17.871918+00:00",
+      "score": 2
+    },
+    {
+      "source": "greenhouse",
+      "job_id": "8922013002",
+      "title": "Senior Data Scientist, Enterprise Analytics",
+      "company": "gitlab",
+      "location": "Remote, Canada; Remote, United States",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8922013002",
+      "posted_at": "2026-12-21T17:32:48+00:00",
+      "first_seen_at": "2026-12-21T20:47:24.109074+00:00",
+      "last_seen_at": "2026-12-21T20:56:17.871918+00:00",
+      "score": 2
+    },
+    {
+      "source": "greenhouse",
+      "job_id": "8937275002",
+      "title": "Senior Threat Research Engineer, Security Factory: Threat Research",
+      "company": "gitlab",
+      "location": "Remote, Israel; Remote, Poland; Remote, United Kingdom",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8937275002",
+      "posted_at": "2026-12-21T17:32:48+00:00",
+      "first_seen_at": "2026-12-21T20:47:24.109074+00:00",
+      "last_seen_at": "2026-12-21T20:56:17.871918+00:00",
+      "score": 2
+    },
+    {
+      "source": "greenhouse",
+      "job_id": "8891698002",
+      "title": "Threat Research Engineer, Security Factory: Threat Research",
+      "company": "gitlab",
+      "location": "Remote, Israel; Remote, Poland; Remote, United Kingdom",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8891698002",
+      "posted_at": "2026-12-21T17:32:48+00:00",
+      "first_seen_at": "2026-12-21T20:47:24.109074+00:00",
+      "last_seen_at": "2026-12-21T20:56:17.871918+00:00",
+      "score": 3
+    },
     {
       "source": "greenhouse",
       "job_id": "8967979002",
@@ -11,8 +83,8 @@
       "location": "United States",
       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8967979002",
       "posted_at": "2026-12-21T09:42:30+00:00",
-      "first_seen_at": "2026-12-21T11:36:44.787573+00:00",
-      "last_seen_at": "2026-12-21T11:45:36.324799+00:00",
+      "first_seen_at": "2026-12-21T20:47:27.134111+00:00",
+      "last_seen_at": "2026-12-21T20:56:17.871918+00:00",
       "score": 1
     },
     {
@@ -23,20 +95,8 @@
       "location": "United States",
       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8410762002",
       "posted_at": "2026-12-21T08:48:20+00:00",
-      "first_seen_at": "2026-12-21T11:36:44.787573+00:00",
-      "last_seen_at": "2026-12-21T11:45:36.324799+00:00",
-      "score": 1
-    },
-    {
-      "source": "greenhouse",
-      "job_id": "8244449",
-      "title": "Analytics Engineer, HR Analytics",
-      "company": "elastic",
-      "location": "United States",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8244449&gh_jid=8244449",
-      "posted_at": "2026-12-21T01:19:17+00:00",
-      "first_seen_at": "2026-12-21T11:36:43.578188+00:00",
-      "last_seen_at": "2026-12-21T11:45:36.324799+00:00",
+      "first_seen_at": "2026-12-21T20:47:27.134111+00:00",
+      "last_seen_at": "2026-12-21T20:56:17.871918+00:00",
       "score": 1
     },
     {
@@ -47,8 +107,8 @@
       "location": "Seattle, WA",
       "url": "https://jobs.lever.co/getduranta/6f915682-7dc1-40b7-ac16-6a43ddc60a11",
       "posted_at": "2026-12-19T06:21:59.001000+00:00",
-      "first_seen_at": "2026-12-21T11:37:18.352317+00:00",
-      "last_seen_at": "2026-12-21T11:45:36.324799+00:00",
+      "first_seen_at": "2026-12-21T20:48:03.987631+00:00",
+      "last_seen_at": "2026-12-21T20:56:17.871918+00:00",
       "score": 7
     },
     {
@@ -59,8 +119,8 @@
       "location": "Sunnyvale, CA",
       "url": "https://jobs.lever.co/grailbio/df5d3187-c23d-44de-9cb6-8d44de04c560",
       "posted_at": "2026-12-19T04:15:38.528000+00:00",
-      "first_seen_at": "2026-12-21T11:37:05.181800+00:00",
-      "last_seen_at": "2026-12-21T11:45:36.324799+00:00",
+      "first_seen_at": "2026-12-21T20:47:53.142154+00:00",
+      "last_seen_at": "2026-12-21T20:56:17.871918+00:00",
       "score": 5
     },
     {
@@ -71,8 +131,8 @@
       "location": "New York, NY (Hybrid)",
       "url": "https://job-boards.greenhouse.io/attentive/jobs/4556622009",
       "posted_at": "2026-12-19T00:11:58+00:00",
-      "first_seen_at": "2026-12-21T11:36:48.375987+00:00",
-      "last_seen_at": "2026-12-21T11:45:36.324799+00:00",
+      "first_seen_at": "2026-12-21T20:47:25.902588+00:00",
+      "last_seen_at": "2026-12-21T20:56:17.871918+00:00",
       "score": 0
     },
     {
@@ -83,164 +143,8 @@
       "location": "Remote - US",
       "url": "https://jobs.lever.co/clearcapital/a3ceac91-e31a-4211-b980-ca0a119008e7",
       "posted_at": "2026-12-18T22:59:22.695000+00:00",
-      "first_seen_at": "2026-12-21T11:36:45.337765+00:00",
-      "last_seen_at": "2026-12-21T11:45:36.324799+00:00",
-      "score": 2
-    },
-    {
-      "source": "greenhouse",
-      "job_id": "8940898002",
-      "title": "Backend Engineer (Ruby), AI Engineering: AI Catalog ",
-      "company": "gitlab",
-      "location": "Remote, United Kingdom",
-      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8940898002",
-      "posted_at": "2026-12-18T21:06:59+00:00",
-      "first_seen_at": "2026-12-21T11:36:49.586639+00:00",
-      "last_seen_at": "2026-12-21T11:45:36.324799+00:00",
-      "score": 3
-    },
-    {
-      "source": "greenhouse",
-      "job_id": "8963786002",
-      "title": "Data Scientist, Enterprise Analytics",
-      "company": "gitlab",
-      "location": "Remote, United Kingdom",
-      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8963786002",
-      "posted_at": "2026-12-18T21:06:59+00:00",
-      "first_seen_at": "2026-12-21T11:36:49.586639+00:00",
-      "last_seen_at": "2026-12-21T11:45:36.324799+00:00",
-      "score": 3
-    },
-    {
-      "source": "greenhouse",
-      "job_id": "8698330002",
-      "title": "Fullstack Engineer (Typescript), AI Engineering: Duo Client SDK",
-      "company": "gitlab",
-      "location": "Remote, Canada",
-      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8698330002",
-      "posted_at": "2026-12-18T21:06:59+00:00",
-      "first_seen_at": "2026-12-21T11:36:49.586639+00:00",
-      "last_seen_at": "2026-12-21T11:45:36.324799+00:00",
-      "score": 3
-    },
-    {
-      "source": "greenhouse",
-      "job_id": "8556658002",
-      "title": "Senior Applied AI Engineer, Enterprise AI",
-      "company": "gitlab",
-      "location": "Remote, United States",
-      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8556658002",
-      "posted_at": "2026-12-18T21:06:59+00:00",
-      "first_seen_at": "2026-12-21T11:36:49.586639+00:00",
-      "last_seen_at": "2026-12-21T11:45:36.324799+00:00",
-      "score": 2
-    },
-    {
-      "source": "greenhouse",
-      "job_id": "8922013002",
-      "title": "Senior Data Scientist, Enterprise Analytics",
-      "company": "gitlab",
-      "location": "Remote, Canada; Remote, United States",
-      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8922013002",
-      "posted_at": "2026-12-18T21:06:59+00:00",
-      "first_seen_at": "2026-12-21T11:36:49.586639+00:00",
-      "last_seen_at": "2026-12-21T11:45:36.324799+00:00",
-      "score": 2
-    },
-    {
-      "source": "greenhouse",
-      "job_id": "8937275002",
-      "title": "Senior Threat Research Engineer, Security Factory: Threat Research",
-      "company": "gitlab",
-      "location": "Remote, Israel; Remote, Poland; Remote, United Kingdom",
-      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8937275002",
-      "posted_at": "2026-12-18T21:06:59+00:00",
-      "first_seen_at": "2026-12-21T11:36:49.586639+00:00",
-      "last_seen_at": "2026-12-21T11:45:36.324799+00:00",
-      "score": 2
-    },
-    {
-      "source": "greenhouse",
-      "job_id": "8891698002",
-      "title": "Threat Research Engineer, Security Factory: Threat Research",
-      "company": "gitlab",
-      "location": "Remote, Israel; Remote, Poland; Remote, United Kingdom",
-      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8891698002",
-      "posted_at": "2026-12-18T21:06:59+00:00",
-      "first_seen_at": "2026-12-21T11:36:49.586639+00:00",
-      "last_seen_at": "2026-12-21T11:45:36.324799+00:00",
-      "score": 3
-    },
-    {
-      "source": "lever",
-      "job_id": "70551dd3-4409-4710-a298-7ec0f91a7b06",
-      "title": "Senior Director of Data Engineering",
-      "company": "arcadia",
-      "location": "Remote (USA)",
-      "url": "https://jobs.lever.co/arcadia/70551dd3-4409-4710-a298-7ec0f91a7b06",
-      "posted_at": "2026-12-18T14:35:29.399000+00:00",
-      "first_seen_at": "2026-12-21T11:36:43.563767+00:00",
-      "last_seen_at": "2026-12-21T11:45:36.324799+00:00",
-      "score": 7
-    },
-    {
-      "source": "greenhouse",
-      "job_id": "4765345005",
-      "title": "Senior Data Scientist",
-      "company": "wrike",
-      "location": "Poland - Remote",
-      "url": "https://job-boards.greenhouse.io/wrike/jobs/4765345005",
-      "posted_at": "2026-12-18T13:17:41+00:00",
-      "first_seen_at": "2026-12-21T11:36:48.985399+00:00",
-      "last_seen_at": "2026-12-21T11:45:36.324799+00:00",
-      "score": 2
-    },
-    {
-      "source": "greenhouse",
-      "job_id": "4765347005",
-      "title": "Senior Data Scientist",
-      "company": "wrike",
-      "location": "Estonia - Remote",
-      "url": "https://job-boards.greenhouse.io/wrike/jobs/4765347005",
-      "posted_at": "2026-12-18T13:17:41+00:00",
-      "first_seen_at": "2026-12-21T11:36:48.985399+00:00",
-      "last_seen_at": "2026-12-21T11:45:36.324799+00:00",
-      "score": 2
-    },
-    {
-      "source": "greenhouse",
-      "job_id": "4765346005",
-      "title": "Senior Data Scientist",
-      "company": "wrike",
-      "location": "Lithuania - Remote",
-      "url": "https://job-boards.greenhouse.io/wrike/jobs/4765346005",
-      "posted_at": "2026-12-18T13:17:41+00:00",
-      "first_seen_at": "2026-12-21T11:36:48.985399+00:00",
-      "last_seen_at": "2026-12-21T11:45:36.324799+00:00",
-      "score": 2
-    },
-    {
-      "source": "greenhouse",
-      "job_id": "4713775005",
-      "title": "Senior Data Scientist",
-      "company": "wrike",
-      "location": "Czech Republic - Remote",
-      "url": "https://job-boards.greenhouse.io/wrike/jobs/4713775005",
-      "posted_at": "2026-12-18T13:17:41+00:00",
-      "first_seen_at": "2026-12-21T11:36:48.985399+00:00",
-      "last_seen_at": "2026-12-21T11:45:36.324799+00:00",
-      "score": 2
-    },
-    {
-      "source": "greenhouse",
-      "job_id": "4713777005",
-      "title": "Senior Data Scientist",
-      "company": "wrike",
-      "location": "Cyprus - Remote",
-      "url": "https://job-boards.greenhouse.io/wrike/jobs/4713777005",
-      "posted_at": "2026-12-18T13:17:41+00:00",
-      "first_seen_at": "2026-12-21T11:36:48.985399+00:00",
-      "last_seen_at": "2026-12-21T11:45:36.324799+00:00",
+      "first_seen_at": "2026-12-21T20:47:37.265843+00:00",
+      "last_seen_at": "2026-12-21T20:56:17.871918+00:00",
       "score": 2
     }
   ]
