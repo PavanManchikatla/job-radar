@@ -1,8 +1,20 @@
 {
-  "generated_at": "2026-12-20T23:11:28.451098+00:00",
+  "generated_at": "2026-12-21T04:06:37.928208+00:00",
   "timezone": "America/Chicago",
   "count": 20,
   "jobs": [
+    {
+      "source": "greenhouse",
+      "job_id": "8244449",
+      "title": "Analytics Engineer, HR Analytics",
+      "company": "elastic",
+      "location": "United States",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8244449&gh_jid=8244449",
+      "posted_at": "2026-12-21T01:19:17+00:00",
+      "first_seen_at": "2026-12-21T03:57:41.402757+00:00",
+      "last_seen_at": "2026-12-21T04:06:37.913984+00:00",
+      "score": 1
+    },
     {
       "source": "jobicy",
       "job_id": "170186",
@@ -11,8 +23,8 @@
       "location": "Canada,  USA",
       "url": "https://jobicy.com/jobs/170186-ai-engineer-8",
       "posted_at": "2026-12-20T14:59:13+00:00",
-      "first_seen_at": "2026-12-20T23:03:34.585934+00:00",
-      "last_seen_at": "2026-12-20T23:11:28.436673+00:00",
+      "first_seen_at": "2026-12-21T03:58:40.976705+00:00",
+      "last_seen_at": "2026-12-21T04:06:37.913984+00:00",
       "score": 1
     },
     {
@@ -23,8 +35,8 @@
       "location": "Belgium,  UK,  USA",
       "url": "https://jobicy.com/jobs/170146-product-data-scientist-new-york",
       "posted_at": "2026-12-20T09:16:33+00:00",
-      "first_seen_at": "2026-12-20T23:03:34.585934+00:00",
-      "last_seen_at": "2026-12-20T23:11:28.436673+00:00",
+      "first_seen_at": "2026-12-21T03:58:40.976705+00:00",
+      "last_seen_at": "2026-12-21T04:06:37.913984+00:00",
       "score": 2
     },
     {
@@ -35,8 +47,8 @@
       "location": "Seattle, WA",
       "url": "https://jobs.lever.co/getduranta/6f915682-7dc1-40b7-ac16-6a43ddc60a11",
       "posted_at": "2026-12-19T06:21:59.001000+00:00",
-      "first_seen_at": "2026-12-20T23:03:11.097741+00:00",
-      "last_seen_at": "2026-12-20T23:11:28.436673+00:00",
+      "first_seen_at": "2026-12-21T03:58:17.368700+00:00",
+      "last_seen_at": "2026-12-21T04:06:37.913984+00:00",
       "score": 7
     },
     {
@@ -47,8 +59,8 @@
       "location": "Sunnyvale, CA",
       "url": "https://jobs.lever.co/grailbio/df5d3187-c23d-44de-9cb6-8d44de04c560",
       "posted_at": "2026-12-19T04:15:38.528000+00:00",
-      "first_seen_at": "2026-12-20T23:02:53.104646+00:00",
-      "last_seen_at": "2026-12-20T23:11:28.436673+00:00",
+      "first_seen_at": "2026-12-21T03:57:47.375849+00:00",
+      "last_seen_at": "2026-12-21T04:06:37.913984+00:00",
       "score": 5
     },
     {
@@ -59,8 +71,8 @@
       "location": "New York, NY (Hybrid)",
       "url": "https://job-boards.greenhouse.io/attentive/jobs/4556622009",
       "posted_at": "2026-12-19T00:11:58+00:00",
-      "first_seen_at": "2026-12-20T23:02:41.024111+00:00",
-      "last_seen_at": "2026-12-20T23:11:28.436673+00:00",
+      "first_seen_at": "2026-12-21T03:57:48.601462+00:00",
+      "last_seen_at": "2026-12-21T04:06:37.913984+00:00",
       "score": 0
     },
     {
@@ -71,8 +83,8 @@
       "location": "Remote - US",
       "url": "https://jobs.lever.co/clearcapital/a3ceac91-e31a-4211-b980-ca0a119008e7",
       "posted_at": "2026-12-18T22:59:22.695000+00:00",
-      "first_seen_at": "2026-12-20T23:02:42.292330+00:00",
-      "last_seen_at": "2026-12-20T23:11:28.436673+00:00",
+      "first_seen_at": "2026-12-21T03:58:00.520240+00:00",
+      "last_seen_at": "2026-12-21T04:06:37.913984+00:00",
       "score": 2
     },
     {
@@ -83,8 +95,8 @@
       "location": "Remote, United Kingdom",
       "url": "https://job-boards.greenhouse.io/gitlab/jobs/8940898002",
       "posted_at": "2026-12-18T21:06:59+00:00",
-      "first_seen_at": "2026-12-20T23:02:39.260899+00:00",
-      "last_seen_at": "2026-12-20T23:11:28.436673+00:00",
+      "first_seen_at": "2026-12-21T03:57:48.013596+00:00",
+      "last_seen_at": "2026-12-21T04:06:37.913984+00:00",
       "score": 3
     },
     {
@@ -95,8 +107,8 @@
       "location": "Remote, United Kingdom",
       "url": "https://job-boards.greenhouse.io/gitlab/jobs/8963786002",
       "posted_at": "2026-12-18T21:06:59+00:00",
-      "first_seen_at": "2026-12-20T23:02:39.260899+00:00",
-      "last_seen_at": "2026-12-20T23:11:28.436673+00:00",
+      "first_seen_at": "2026-12-21T03:57:48.013596+00:00",
+      "last_seen_at": "2026-12-21T04:06:37.913984+00:00",
       "score": 3
     },
     {
@@ -107,8 +119,8 @@
       "location": "Remote, Canada",
       "url": "https://job-boards.greenhouse.io/gitlab/jobs/8698330002",
       "posted_at": "2026-12-18T21:06:59+00:00",
-      "first_seen_at": "2026-12-20T23:02:39.260899+00:00",
-      "last_seen_at": "2026-12-20T23:11:28.436673+00:00",
+      "first_seen_at": "2026-12-21T03:57:48.013596+00:00",
+      "last_seen_at": "2026-12-21T04:06:37.913984+00:00",
       "score": 3
     },
     {
@@ -119,8 +131,8 @@
       "location": "Remote, United States",
       "url": "https://job-boards.greenhouse.io/gitlab/jobs/8556658002",
       "posted_at": "2026-12-18T21:06:59+00:00",
-      "first_seen_at": "2026-12-20T23:02:39.260899+00:00",
-      "last_seen_at": "2026-12-20T23:11:28.436673+00:00",
+      "first_seen_at": "2026-12-21T03:57:48.013596+00:00",
+      "last_seen_at": "2026-12-21T04:06:37.913984+00:00",
       "score": 2
     },
     {
@@ -131,8 +143,8 @@
       "location": "Remote, Canada; Remote, United States",
       "url": "https://job-boards.greenhouse.io/gitlab/jobs/8922013002",
       "posted_at": "2026-12-18T21:06:59+00:00",
-      "first_seen_at": "2026-12-20T23:02:39.260899+00:00",
-      "last_seen_at": "2026-12-20T23:11:28.436673+00:00",
+      "first_seen_at": "2026-12-21T03:57:48.013596+00:00",
+      "last_seen_at": "2026-12-21T04:06:37.913984+00:00",
       "score": 2
     },
     {
@@ -143,8 +155,8 @@
       "location": "Remote, Israel; Remote, Poland; Remote, United Kingdom",
       "url": "https://job-boards.greenhouse.io/gitlab/jobs/8937275002",
       "posted_at": "2026-12-18T21:06:59+00:00",
-      "first_seen_at": "2026-12-20T23:02:39.260899+00:00",
-      "last_seen_at": "2026-12-20T23:11:28.436673+00:00",
+      "first_seen_at": "2026-12-21T03:57:48.013596+00:00",
+      "last_seen_at": "2026-12-21T04:06:37.913984+00:00",
       "score": 2
     },
     {
@@ -155,8 +167,8 @@
       "location": "Remote, Israel; Remote, Poland; Remote, United Kingdom",
       "url": "https://job-boards.greenhouse.io/gitlab/jobs/8891698002",
       "posted_at": "2026-12-18T21:06:59+00:00",
-      "first_seen_at": "2026-12-20T23:02:39.260899+00:00",
-      "last_seen_at": "2026-12-20T23:11:28.436673+00:00",
+      "first_seen_at": "2026-12-21T03:57:48.013596+00:00",
+      "last_seen_at": "2026-12-21T04:06:37.913984+00:00",
       "score": 3
     },
     {
@@ -167,20 +179,20 @@
       "location": "Remote (USA)",
       "url": "https://jobs.lever.co/arcadia/70551dd3-4409-4710-a298-7ec0f91a7b06",
       "posted_at": "2026-12-18T14:35:29.399000+00:00",
-      "first_seen_at": "2026-12-20T23:02:41.535785+00:00",
-      "last_seen_at": "2026-12-20T23:11:28.436673+00:00",
+      "first_seen_at": "2026-12-21T03:57:52.776168+00:00",
+      "last_seen_at": "2026-12-21T04:06:37.913984+00:00",
       "score": 7
     },
     {
       "source": "greenhouse",
-      "job_id": "4765346005",
+      "job_id": "4765347005",
       "title": "Senior Data Scientist",
       "company": "wrike",
-      "location": "Lithuania - Remote",
-      "url": "https://job-boards.greenhouse.io/wrike/jobs/4765346005",
+      "location": "Estonia - Remote",
+      "url": "https://job-boards.greenhouse.io/wrike/jobs/4765347005",
       "posted_at": "2026-12-18T13:17:41+00:00",
-      "first_seen_at": "2026-12-20T23:02:38.038906+00:00",
-      "last_seen_at": "2026-12-20T23:11:28.436673+00:00",
+      "first_seen_at": "2026-12-21T03:57:47.399658+00:00",
+      "last_seen_at": "2026-12-21T04:06:37.913984+00:00",
       "score": 2
     },
     {
@@ -191,20 +203,20 @@
       "location": "Poland - Remote",
       "url": "https://job-boards.greenhouse.io/wrike/jobs/4765345005",
       "posted_at": "2026-12-18T13:17:41+00:00",
-      "first_seen_at": "2026-12-20T23:02:38.038906+00:00",
-      "last_seen_at": "2026-12-20T23:11:28.436673+00:00",
+      "first_seen_at": "2026-12-21T03:57:47.399658+00:00",
+      "last_seen_at": "2026-12-21T04:06:37.913984+00:00",
       "score": 2
     },
     {
       "source": "greenhouse",
-      "job_id": "4765347005",
+      "job_id": "4765346005",
       "title": "Senior Data Scientist",
       "company": "wrike",
-      "location": "Estonia - Remote",
-      "url": "https://job-boards.greenhouse.io/wrike/jobs/4765347005",
+      "location": "Lithuania - Remote",
+      "url": "https://job-boards.greenhouse.io/wrike/jobs/4765346005",
       "posted_at": "2026-12-18T13:17:41+00:00",
-      "first_seen_at": "2026-12-20T23:02:38.038906+00:00",
-      "last_seen_at": "2026-12-20T23:11:28.436673+00:00",
+      "first_seen_at": "2026-12-21T03:57:47.399658+00:00",
+      "last_seen_at": "2026-12-21T04:06:37.913984+00:00",
       "score": 2
     },
     {
@@ -215,8 +227,8 @@
       "location": "Czech Republic - Remote",
       "url": "https://job-boards.greenhouse.io/wrike/jobs/4713775005",
       "posted_at": "2026-12-18T13:17:41+00:00",
-      "first_seen_at": "2026-12-20T23:02:38.038906+00:00",
-      "last_seen_at": "2026-12-20T23:11:28.436673+00:00",
+      "first_seen_at": "2026-12-21T03:57:47.399658+00:00",
+      "last_seen_at": "2026-12-21T04:06:37.913984+00:00",
       "score": 2
     },
     {
@@ -227,21 +239,9 @@
       "location": "Cyprus - Remote",
       "url": "https://job-boards.greenhouse.io/wrike/jobs/4713777005",
       "posted_at": "2026-12-18T13:17:41+00:00",
-      "first_seen_at": "2026-12-20T23:02:38.038906+00:00",
-      "last_seen_at": "2026-12-20T23:11:28.436673+00:00",
+      "first_seen_at": "2026-12-21T03:57:47.399658+00:00",
+      "last_seen_at": "2026-12-21T04:06:37.913984+00:00",
       "score": 2
-    },
-    {
-      "source": "greenhouse",
-      "job_id": "8967979002",
-      "title": "Specialist Solutions Architect - Data Engineering (Digital Native Business)",
-      "company": "databricks",
-      "location": "United States",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8967979002",
-      "posted_at": "2026-12-18T02:36:41+00:00",
-      "first_seen_at": "2026-12-20T23:02:35.637986+00:00",
-      "last_seen_at": "2026-12-20T23:11:28.436673+00:00",
-      "score": 1
     }
   ]
 }
