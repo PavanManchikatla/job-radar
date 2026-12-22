@@ -1,7 +1,7 @@
 ## Jobs Feed (auto-updated)
 
 <!-- JOBS:START -->
-_Last updated: 2026-12-21 23:42 CST_
+_Last updated: 2026-12-22 09:41 CST_
 
 | Posted | Company | Title | Location | Source |
 |---|---|---|---|---|
@@ -14,5 +14,4 @@ _Last updated: 2026-12-21 23:42 CST_
 | 2026-12-21 | gitlab | [Threat Research Engineer, Security Factory: Threat Research](https://job-boards.greenhouse.io/gitlab/jobs/8891698002) | Remote, Israel; Remote, Poland; Remote, United Kingdom | greenhouse |
 | 2026-12-21 | databricks | [Specialist Solutions Architect - Data Engineering (Digital Native Business)](https://databricks.com/company/careers/open-positions/job?gh_jid=8967979002) | United States | greenhouse |
 | 2026-12-21 | databricks | [AI Engineer – Forward Deployed Engineering (AI FDE)](https://databricks.com/company/careers/open-positions/job?gh_jid=8410762002) | United States | greenhouse |
-| 2026-12-19 | getduranta | [AI Data Engineer](https://jobs.lever.co/getduranta/6f915682-7dc1-40b7-ac16-6a43ddc60a11) | Seattle, WA | lever |
 <!-- JOBS:END -->

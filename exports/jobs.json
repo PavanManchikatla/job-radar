@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-22T05:42:29.946556+00:00",
+  "generated_at": "2026-12-22T15:41:52.062463+00:00",
   "timezone": "America/Chicago",
-  "count": 10,
+  "count": 9,
   "jobs": [
     {
       "source": "lever",
@@ -11,8 +11,8 @@
       "location": "Cambridge, MA",
       "url": "https://jobs.lever.co/tri/40cd2e02-1c1b-4f58-8504-7e167a550b85",
       "posted_at": "2026-12-21T23:07:41.796000+00:00",
-      "first_seen_at": "2026-12-22T05:34:09.108203+00:00",
-      "last_seen_at": "2026-12-22T05:42:29.936818+00:00",
+      "first_seen_at": "2026-12-22T15:33:12.417737+00:00",
+      "last_seen_at": "2026-12-22T15:41:52.058008+00:00",
       "score": 2
     },
     {
@@ -23,8 +23,8 @@
       "location": "Remote, United Kingdom",
       "url": "https://job-boards.greenhouse.io/gitlab/jobs/8963786002",
       "posted_at": "2026-12-21T17:32:48+00:00",
-      "first_seen_at": "2026-12-22T05:33:36.335686+00:00",
-      "last_seen_at": "2026-12-22T05:42:29.936818+00:00",
+      "first_seen_at": "2026-12-22T15:32:58.053092+00:00",
+      "last_seen_at": "2026-12-22T15:41:52.058008+00:00",
       "score": 3
     },
     {
@@ -35,8 +35,8 @@
       "location": "Remote, Canada",
       "url": "https://job-boards.greenhouse.io/gitlab/jobs/8698330002",
       "posted_at": "2026-12-21T17:32:48+00:00",
-      "first_seen_at": "2026-12-22T05:33:36.335686+00:00",
-      "last_seen_at": "2026-12-22T05:42:29.936818+00:00",
+      "first_seen_at": "2026-12-22T15:32:58.053092+00:00",
+      "last_seen_at": "2026-12-22T15:41:52.058008+00:00",
       "score": 3
     },
     {
@@ -47,8 +47,8 @@
       "location": "Remote, United States",
       "url": "https://job-boards.greenhouse.io/gitlab/jobs/8556658002",
       "posted_at": "2026-12-21T17:32:48+00:00",
-      "first_seen_at": "2026-12-22T05:33:36.335686+00:00",
-      "last_seen_at": "2026-12-22T05:42:29.936818+00:00",
+      "first_seen_at": "2026-12-22T15:32:58.053092+00:00",
+      "last_seen_at": "2026-12-22T15:41:52.058008+00:00",
       "score": 2
     },
     {
@@ -59,8 +59,8 @@
       "location": "Remote, Canada; Remote, United States",
       "url": "https://job-boards.greenhouse.io/gitlab/jobs/8922013002",
       "posted_at": "2026-12-21T17:32:48+00:00",
-      "first_seen_at": "2026-12-22T05:33:36.335686+00:00",
-      "last_seen_at": "2026-12-22T05:42:29.936818+00:00",
+      "first_seen_at": "2026-12-22T15:32:58.053092+00:00",
+      "last_seen_at": "2026-12-22T15:41:52.058008+00:00",
       "score": 2
     },
     {
@@ -71,8 +71,8 @@
       "location": "Remote, Israel; Remote, Poland; Remote, United Kingdom",
       "url": "https://job-boards.greenhouse.io/gitlab/jobs/8937275002",
       "posted_at": "2026-12-21T17:32:48+00:00",
-      "first_seen_at": "2026-12-22T05:33:36.335686+00:00",
-      "last_seen_at": "2026-12-22T05:42:29.936818+00:00",
+      "first_seen_at": "2026-12-22T15:32:58.053092+00:00",
+      "last_seen_at": "2026-12-22T15:41:52.058008+00:00",
       "score": 2
     },
     {
@@ -83,8 +83,8 @@
       "location": "Remote, Israel; Remote, Poland; Remote, United Kingdom",
       "url": "https://job-boards.greenhouse.io/gitlab/jobs/8891698002",
       "posted_at": "2026-12-21T17:32:48+00:00",
-      "first_seen_at": "2026-12-22T05:33:36.335686+00:00",
-      "last_seen_at": "2026-12-22T05:42:29.936818+00:00",
+      "first_seen_at": "2026-12-22T15:32:58.053092+00:00",
+      "last_seen_at": "2026-12-22T15:41:52.058008+00:00",
       "score": 3
     },
     {
@@ -95,8 +95,8 @@
       "location": "United States",
       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8967979002",
       "posted_at": "2026-12-21T09:42:30+00:00",
-      "first_seen_at": "2026-12-22T05:33:38.140649+00:00",
-      "last_seen_at": "2026-12-22T05:42:29.936818+00:00",
+      "first_seen_at": "2026-12-22T15:32:55.669988+00:00",
+      "last_seen_at": "2026-12-22T15:41:52.058008+00:00",
       "score": 1
     },
     {
@@ -107,21 +107,9 @@
       "location": "United States",
       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8410762002",
       "posted_at": "2026-12-21T08:48:20+00:00",
-      "first_seen_at": "2026-12-22T05:33:38.140649+00:00",
-      "last_seen_at": "2026-12-22T05:42:29.936818+00:00",
+      "first_seen_at": "2026-12-22T15:32:55.669988+00:00",
+      "last_seen_at": "2026-12-22T15:41:52.058008+00:00",
       "score": 1
-    },
-    {
-      "source": "lever",
-      "job_id": "6f915682-7dc1-40b7-ac16-6a43ddc60a11",
-      "title": "AI Data Engineer",
-      "company": "getduranta",
-      "location": "Seattle, WA",
-      "url": "https://jobs.lever.co/getduranta/6f915682-7dc1-40b7-ac16-6a43ddc60a11",
-      "posted_at": "2026-12-19T06:21:59.001000+00:00",
-      "first_seen_at": "2026-12-22T05:34:16.554013+00:00",
-      "last_seen_at": "2026-12-22T05:42:29.936818+00:00",
-      "score": 7
     }
   ]
 }
