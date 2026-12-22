@@ -114,3 +114,5 @@ trevipay
 truezerotech
 zaimler
 nextech
+dollskill
+ttecdigital

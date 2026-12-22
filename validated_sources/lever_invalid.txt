@@ -1061,7 +1061,6 @@ node	http_404
 romwe	http_404
 zaful	http_404
 amiclubwear	http_404
-dollskill	no_matching_jobs
 yesstyle	http_404
 princess polly	http_404
 dillons	http_404
@@ -10100,7 +10099,6 @@ tryjeeves	no_matching_jobs
 trueplatform	no_matching_jobs
 tutorintelligence	no_jobs
 twingate	no_matching_jobs
-ttecdigital	no_matching_jobs
 twodots	http_404
 ubiminds	http_404
 uei	no_matching_jobs
