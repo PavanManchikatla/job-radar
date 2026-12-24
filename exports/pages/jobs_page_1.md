@@ -1,9 +1,10 @@
 # Jobs Feed (Page 1/1)
 
-_Last updated: 2026-12-23 15:12 CST_
+_Last updated: 2026-12-23 23:01 CST_
 
 | Posted | Company | Title | Location | Source |
 |---|---|---|---|---|
+| 2026-12-23 | dataiku | [Sr Data Scientist](https://job-boards.greenhouse.io/dataiku/jobs/6292108004) | United States, Remote | greenhouse |
 | 2026-12-23 | databricks | [Specialist Solutions Architect - Data Engineering (Digital Native Business)](https://databricks.com/company/careers/open-positions/job?gh_jid=8967979002) | United States | greenhouse |
 | 2026-12-23 | databricks | [AI Engineer – Forward Deployed Engineering (AI FDE)](https://databricks.com/company/careers/open-positions/job?gh_jid=8410762002) | United States | greenhouse |
 | 2026-12-22 | ttecdigital | [Senior Data Scientist, Marketing Analytics](https://jobs.lever.co/ttecdigital/cb466082-2a41-4f90-99a9-d8b8a5da614f) | Austin, TX | lever |
