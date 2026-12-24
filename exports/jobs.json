@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-24T05:01:54.664910+00:00",
+  "generated_at": "2026-12-24T15:33:59.276097+00:00",
   "timezone": "America/Chicago",
-  "count": 17,
+  "count": 14,
   "jobs": [
     {
       "source": "greenhouse",
@@ -11,8 +11,8 @@
       "location": "United States, Remote",
       "url": "https://job-boards.greenhouse.io/dataiku/jobs/6292108004",
       "posted_at": "2026-12-23T21:18:07+00:00",
-      "first_seen_at": "2026-12-24T04:53:05.595242+00:00",
-      "last_seen_at": "2026-12-24T05:01:54.656372+00:00",
+      "first_seen_at": "2026-12-24T15:25:05.874195+00:00",
+      "last_seen_at": "2026-12-24T15:33:59.270420+00:00",
       "score": 3
     },
     {
@@ -23,8 +23,8 @@
       "location": "United States",
       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8967979002",
       "posted_at": "2026-12-23T01:22:16+00:00",
-      "first_seen_at": "2026-12-24T04:53:05.013755+00:00",
-      "last_seen_at": "2026-12-24T05:01:54.656372+00:00",
+      "first_seen_at": "2026-12-24T15:25:02.303863+00:00",
+      "last_seen_at": "2026-12-24T15:33:59.270420+00:00",
       "score": 1
     },
     {
@@ -35,20 +35,8 @@
       "location": "United States",
       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8410762002",
       "posted_at": "2026-12-23T00:12:19+00:00",
-      "first_seen_at": "2026-12-24T04:53:05.013755+00:00",
-      "last_seen_at": "2026-12-24T05:01:54.656372+00:00",
-      "score": 1
-    },
-    {
-      "source": "lever",
-      "job_id": "cb466082-2a41-4f90-99a9-d8b8a5da614f",
-      "title": "Senior Data Scientist, Marketing Analytics",
-      "company": "ttecdigital",
-      "location": "Austin, TX",
-      "url": "https://jobs.lever.co/ttecdigital/cb466082-2a41-4f90-99a9-d8b8a5da614f",
-      "posted_at": "2026-12-22T22:16:26.684000+00:00",
-      "first_seen_at": "2026-12-24T04:54:03.155477+00:00",
-      "last_seen_at": "2026-12-24T05:01:54.656372+00:00",
+      "first_seen_at": "2026-12-24T15:25:02.303863+00:00",
+      "last_seen_at": "2026-12-24T15:33:59.270420+00:00",
       "score": 1
     },
     {
@@ -59,21 +47,9 @@
       "location": "San Francisco, California, United States",
       "url": "https://boards.greenhouse.io/6sense/jobs/8304090?gh_jid=8304090",
       "posted_at": "2026-12-22T21:31:05+00:00",
-      "first_seen_at": "2026-12-24T04:53:02.009661+00:00",
-      "last_seen_at": "2026-12-24T05:01:54.656372+00:00",
+      "first_seen_at": "2026-12-24T15:25:07.710692+00:00",
+      "last_seen_at": "2026-12-24T15:33:59.270420+00:00",
       "score": 0
-    },
-    {
-      "source": "lever",
-      "job_id": "02942efd-687f-4e35-8ce9-98334a27a15a",
-      "title": "Senior Manager, Data Engineering",
-      "company": "ttecdigital",
-      "location": "Austin, TX",
-      "url": "https://jobs.lever.co/ttecdigital/02942efd-687f-4e35-8ce9-98334a27a15a",
-      "posted_at": "2026-12-22T21:16:29.311000+00:00",
-      "first_seen_at": "2026-12-24T04:54:03.155477+00:00",
-      "last_seen_at": "2026-12-24T05:01:54.656372+00:00",
-      "score": 3
     },
     {
       "source": "lever",
@@ -83,8 +59,8 @@
       "location": "New Orleans, LA",
       "url": "https://jobs.lever.co/agile-defense/b1bbb904-ffdc-4ffd-85db-074035efe0d3",
       "posted_at": "2026-12-22T19:58:32.147000+00:00",
-      "first_seen_at": "2026-12-24T04:53:27.295181+00:00",
-      "last_seen_at": "2026-12-24T05:01:54.656372+00:00",
+      "first_seen_at": "2026-12-24T15:26:11.796060+00:00",
+      "last_seen_at": "2026-12-24T15:33:59.270420+00:00",
       "score": 0
     },
     {
@@ -95,8 +71,8 @@
       "location": "Oakland, CA",
       "url": "https://jobs.lever.co/dollskill/ab1e6ec0-7665-4261-98f3-e1d261dc4cd9",
       "posted_at": "2026-12-22T19:46:00.826000+00:00",
-      "first_seen_at": "2026-12-24T04:53:56.582194+00:00",
-      "last_seen_at": "2026-12-24T05:01:54.656372+00:00",
+      "first_seen_at": "2026-12-24T15:25:59.166247+00:00",
+      "last_seen_at": "2026-12-24T15:33:59.270420+00:00",
       "score": 1
     },
     {
@@ -107,8 +83,8 @@
       "location": "Remote",
       "url": "https://jobs.lever.co/innovativesol-2/c09f9483-be39-4a99-92b3-7a1d44256e8c",
       "posted_at": "2026-12-22T19:11:52.799000+00:00",
-      "first_seen_at": "2026-12-24T04:54:05.458763+00:00",
-      "last_seen_at": "2026-12-24T05:01:54.656372+00:00",
+      "first_seen_at": "2026-12-24T15:26:00.369204+00:00",
+      "last_seen_at": "2026-12-24T15:33:59.270420+00:00",
       "score": 10
     },
     {
@@ -119,8 +95,8 @@
       "location": "United States, Remote",
       "url": "https://boards.greenhouse.io/6sense/jobs/8304082?gh_jid=8304082",
       "posted_at": "2026-12-22T18:16:00+00:00",
-      "first_seen_at": "2026-12-24T04:53:02.009661+00:00",
-      "last_seen_at": "2026-12-24T05:01:54.656372+00:00",
+      "first_seen_at": "2026-12-24T15:25:07.710692+00:00",
+      "last_seen_at": "2026-12-24T15:33:59.270420+00:00",
       "score": 3
     },
     {
@@ -131,8 +107,8 @@
       "location": "Remote, United Kingdom",
       "url": "https://job-boards.greenhouse.io/gitlab/jobs/8963786002",
       "posted_at": "2026-12-22T16:46:55+00:00",
-      "first_seen_at": "2026-12-24T04:52:58.998046+00:00",
-      "last_seen_at": "2026-12-24T05:01:54.656372+00:00",
+      "first_seen_at": "2026-12-24T15:25:04.167804+00:00",
+      "last_seen_at": "2026-12-24T15:33:59.270420+00:00",
       "score": 3
     },
     {
@@ -143,20 +119,8 @@
       "location": "Remote, Israel; Remote, Poland; Remote, United Kingdom",
       "url": "https://job-boards.greenhouse.io/gitlab/jobs/8937275002",
       "posted_at": "2026-12-22T16:46:51+00:00",
-      "first_seen_at": "2026-12-24T04:52:58.998046+00:00",
-      "last_seen_at": "2026-12-24T05:01:54.656372+00:00",
-      "score": 2
-    },
-    {
-      "source": "greenhouse",
-      "job_id": "8922013002",
-      "title": "Senior Data Scientist, Enterprise Analytics",
-      "company": "gitlab",
-      "location": "Remote, Canada; Remote, United States",
-      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8922013002",
-      "posted_at": "2026-12-22T16:46:48+00:00",
-      "first_seen_at": "2026-12-24T04:52:58.998046+00:00",
-      "last_seen_at": "2026-12-24T05:01:54.656372+00:00",
+      "first_seen_at": "2026-12-24T15:25:04.167804+00:00",
+      "last_seen_at": "2026-12-24T15:33:59.270420+00:00",
       "score": 2
     },
     {
@@ -167,8 +131,8 @@
       "location": "Remote, Israel; Remote, Poland; Remote, United Kingdom",
       "url": "https://job-boards.greenhouse.io/gitlab/jobs/8891698002",
       "posted_at": "2026-12-22T16:46:44+00:00",
-      "first_seen_at": "2026-12-24T04:52:58.998046+00:00",
-      "last_seen_at": "2026-12-24T05:01:54.656372+00:00",
+      "first_seen_at": "2026-12-24T15:25:04.167804+00:00",
+      "last_seen_at": "2026-12-24T15:33:59.270420+00:00",
       "score": 3
     },
     {
@@ -179,8 +143,8 @@
       "location": "Remote, Canada",
       "url": "https://job-boards.greenhouse.io/gitlab/jobs/8698330002",
       "posted_at": "2026-12-22T16:46:30+00:00",
-      "first_seen_at": "2026-12-24T04:52:58.998046+00:00",
-      "last_seen_at": "2026-12-24T05:01:54.656372+00:00",
+      "first_seen_at": "2026-12-24T15:25:04.167804+00:00",
+      "last_seen_at": "2026-12-24T15:33:59.270420+00:00",
       "score": 3
     },
     {
@@ -191,8 +155,8 @@
       "location": "Remote, United States",
       "url": "https://job-boards.greenhouse.io/gitlab/jobs/8556658002",
       "posted_at": "2026-12-22T16:46:16+00:00",
-      "first_seen_at": "2026-12-24T04:52:58.998046+00:00",
-      "last_seen_at": "2026-12-24T05:01:54.656372+00:00",
+      "first_seen_at": "2026-12-24T15:25:04.167804+00:00",
+      "last_seen_at": "2026-12-24T15:33:59.270420+00:00",
       "score": 2
     },
     {
@@ -203,8 +167,8 @@
       "location": "Cambridge, MA",
       "url": "https://jobs.lever.co/tri/40cd2e02-1c1b-4f58-8504-7e167a550b85",
       "posted_at": "2026-12-21T23:07:41.796000+00:00",
-      "first_seen_at": "2026-12-24T04:53:39.482905+00:00",
-      "last_seen_at": "2026-12-24T05:01:54.656372+00:00",
+      "first_seen_at": "2026-12-24T15:25:29.854670+00:00",
+      "last_seen_at": "2026-12-24T15:33:59.270420+00:00",
       "score": 2
     }
   ]
