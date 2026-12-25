@@ -1,6 +1,6 @@
 # Jobs Feed (Page 1/1)
 
-_Last updated: 2026-12-24 15:09 CST_
+_Last updated: 2026-12-24 22:48 CST_
 
 | Posted | Company | Title | Location | Source |
 |---|---|---|---|---|
@@ -17,6 +17,5 @@ _Last updated: 2026-12-24 15:09 CST_
 | 2026-12-22 | gitlab | [Threat Research Engineer, Security Factory: Threat Research](https://job-boards.greenhouse.io/gitlab/jobs/8891698002) | Remote, Israel; Remote, Poland; Remote, United Kingdom | greenhouse |
 | 2026-12-22 | gitlab | [Fullstack Engineer (Typescript), AI Engineering: Duo Client SDK](https://job-boards.greenhouse.io/gitlab/jobs/8698330002) | Remote, Canada | greenhouse |
 | 2026-12-22 | gitlab | [Senior Applied AI Engineer, Enterprise AI](https://job-boards.greenhouse.io/gitlab/jobs/8556658002) | Remote, United States | greenhouse |
-| 2026-12-21 | tri | [Research Scientist, Agentic Robot Learning](https://jobs.lever.co/tri/40cd2e02-1c1b-4f58-8504-7e167a550b85) | Cambridge, MA | lever |
 
 [Back to README](../../README.md)
