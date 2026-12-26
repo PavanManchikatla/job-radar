@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-26T20:04:13.668666+00:00",
+  "generated_at": "2026-12-26T23:32:10.172841+00:00",
   "timezone": "America/Chicago",
   "count": 1,
   "jobs": [
     {
-      "source": "greenhouse",
-      "job_id": "6292108004",
-      "title": "Sr Data Scientist",
-      "company": "dataiku",
-      "location": "United States, Remote",
-      "url": "https://job-boards.greenhouse.io/dataiku/jobs/6292108004",
-      "posted_at": "2026-12-23T21:18:07+00:00",
-      "first_seen_at": "2026-12-26T19:55:18.770164+00:00",
-      "last_seen_at": "2026-12-26T20:04:13.659271+00:00",
-      "score": 3
+      "source": "jobicy",
+      "job_id": "171887",
+      "title": "Senior Machine Learning Engineer, Ads - Quora",
+      "company": "Quora",
+      "location": "Canada,  Ireland,  USA",
+      "url": "https://jobicy.com/jobs/171887-senior-machine-learning-engineer-ads-quora-2",
+      "posted_at": "2026-12-26T17:00:28+00:00",
+      "first_seen_at": "2026-12-26T23:24:17.858613+00:00",
+      "last_seen_at": "2026-12-26T23:32:10.159764+00:00",
+      "score": 0
     }
   ]
 }

@@ -1,9 +1,9 @@
 # Jobs Feed (Page 1/1)
 
-_Last updated: 2026-12-26 14:04 CST_
+_Last updated: 2026-12-26 17:32 CST_
 
 | Posted | Company | Title | Location | Source |
 |---|---|---|---|---|
-| 2026-12-23 | dataiku | [Sr Data Scientist](https://job-boards.greenhouse.io/dataiku/jobs/6292108004) | United States, Remote | greenhouse |
+| 2026-12-26 | Quora | [Senior Machine Learning Engineer, Ads - Quora](https://jobicy.com/jobs/171887-senior-machine-learning-engineer-ads-quora-2) | Canada,  Ireland,  USA | jobicy |
 
 [Back to README](../../README.md)
