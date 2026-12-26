@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-25T21:14:32.280823+00:00",
+  "generated_at": "2026-12-26T04:45:33.683340+00:00",
   "timezone": "America/Chicago",
-  "count": 4,
+  "count": 1,
   "jobs": [
     {
       "source": "greenhouse",
@@ -11,45 +11,9 @@
       "location": "United States, Remote",
       "url": "https://job-boards.greenhouse.io/dataiku/jobs/6292108004",
       "posted_at": "2026-12-23T21:18:07+00:00",
-      "first_seen_at": "2026-12-25T21:05:36.774536+00:00",
-      "last_seen_at": "2026-12-25T21:14:32.276009+00:00",
+      "first_seen_at": "2026-12-26T04:36:43.104022+00:00",
+      "last_seen_at": "2026-12-26T04:45:33.671282+00:00",
       "score": 3
-    },
-    {
-      "source": "greenhouse",
-      "job_id": "8967979002",
-      "title": "Specialist Solutions Architect - Data Engineering (Digital Native Business)",
-      "company": "databricks",
-      "location": "United States",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8967979002",
-      "posted_at": "2026-12-23T01:22:16+00:00",
-      "first_seen_at": "2026-12-25T21:05:42.798023+00:00",
-      "last_seen_at": "2026-12-25T21:14:32.276009+00:00",
-      "score": 1
-    },
-    {
-      "source": "greenhouse",
-      "job_id": "8410762002",
-      "title": "AI Engineer \u2013 Forward Deployed Engineering (AI FDE)",
-      "company": "databricks",
-      "location": "United States",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8410762002",
-      "posted_at": "2026-12-23T00:12:19+00:00",
-      "first_seen_at": "2026-12-25T21:05:42.798023+00:00",
-      "last_seen_at": "2026-12-25T21:14:32.276009+00:00",
-      "score": 1
-    },
-    {
-      "source": "greenhouse",
-      "job_id": "8304090",
-      "title": "Staff Data Scientist, Forward Deployed",
-      "company": "6sense",
-      "location": "San Francisco, California, United States",
-      "url": "https://boards.greenhouse.io/6sense/jobs/8304090?gh_jid=8304090",
-      "posted_at": "2026-12-22T21:31:05+00:00",
-      "first_seen_at": "2026-12-25T21:05:37.381198+00:00",
-      "last_seen_at": "2026-12-25T21:14:32.276009+00:00",
-      "score": 0
     }
   ]
 }
