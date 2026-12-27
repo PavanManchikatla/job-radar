@@ -1,6 +1,4 @@
-acumatica
 coherusbiosciences
-evolutioniq
 modernloop
 shaped
 kombo

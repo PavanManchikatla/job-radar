@@ -2,14 +2,8 @@ hp
 databricks
 descript
 6sense
-elastic
 netlify
 stackblitz
 gitlab
 wrike
 dataiku
-appen
-arcadiascience
-attentive
-eve
-livefront

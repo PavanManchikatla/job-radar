@@ -20250,3 +20250,19 @@ applied-electrodynamics-inc
 applied
 gradon
 jinko
+
+# --- YC hiring companies ---
+harnessrouter
+octolaneai
+octolane-ai
+octolane
+exintherapeutics
+exin-therapeutics
+exin
+florin
+topos
+verno
+phoneharness
+phone-harness
+phone
+mayter
