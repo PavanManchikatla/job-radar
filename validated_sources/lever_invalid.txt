@@ -16845,7 +16845,6 @@ lambdal	http_404
 kungfu	http_404
 laminiai	http_404
 lambdaschool	http_404
-jushico	no_matching_jobs
 landmarkbio	no_matching_jobs
 lamudi	no_matching_jobs
 lalamove	no_matching_jobs
