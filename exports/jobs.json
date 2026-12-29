@@ -1,6 +1,43 @@
 {
-  "generated_at": "2026-12-29T12:08:06.358847+00:00",
+  "generated_at": "2026-12-29T19:59:49.028108+00:00",
   "timezone": "America/Chicago",
-  "count": 0,
-  "jobs": []
+  "count": 3,
+  "jobs": [
+    {
+      "source": "lever",
+      "job_id": "1191efd4-d1d2-4834-9347-d2d04d8efb22",
+      "title": "Data Scientist (3-5 years experience) (12296)",
+      "company": "datalabusa",
+      "location": "Germantown, MD",
+      "url": "https://jobs.lever.co/datalabusa/1191efd4-d1d2-4834-9347-d2d04d8efb22",
+      "posted_at": "2026-12-29T18:34:43.082000+00:00",
+      "first_seen_at": "2026-12-29T19:51:44.694447+00:00",
+      "last_seen_at": "2026-12-29T19:59:49.017111+00:00",
+      "score": 1
+    },
+    {
+      "source": "lever",
+      "job_id": "c20a55df-0ad4-4ff7-8988-70e54bd60f2c",
+      "title": "Senior Data Analyst, Go-to-Market",
+      "company": "emburse",
+      "location": "Dallas, TX",
+      "url": "https://jobs.lever.co/emburse/c20a55df-0ad4-4ff7-8988-70e54bd60f2c",
+      "posted_at": "2026-12-29T17:07:50.716000+00:00",
+      "first_seen_at": "2026-12-29T19:53:05.228732+00:00",
+      "last_seen_at": "2026-12-29T19:59:49.017111+00:00",
+      "score": 0
+    },
+    {
+      "source": "smartrecruiters",
+      "job_id": "744000169240421",
+      "title": "Aviation Safety Data Analyst",
+      "company": "sgs",
+      "location": "Remote REMOTE us",
+      "url": "https://api.smartrecruiters.com/v1/companies/sgs/postings/744000169240421",
+      "posted_at": "2026-12-29T14:36:34.497000+00:00",
+      "first_seen_at": "2026-12-29T19:59:21.047481+00:00",
+      "last_seen_at": "2026-12-29T19:59:49.017111+00:00",
+      "score": 3
+    }
+  ]
 }

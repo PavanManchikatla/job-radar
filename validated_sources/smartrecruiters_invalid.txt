@@ -14737,7 +14737,6 @@ shipengine	no_postings
 shrapnelstudio	no_postings
 sierrallc	no_postings
 sibros	no_postings
-sgs	no_matching_jobs
 sidebycare	no_postings
 sibelhealth	no_postings
 signaladvisors	no_postings

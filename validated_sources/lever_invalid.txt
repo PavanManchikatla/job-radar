@@ -9628,7 +9628,6 @@ getwingapp	no_matching_jobs
 futureof-life	no_matching_jobs
 gatchealth	no_matching_jobs
 gate	no_matching_jobs
-emburse	no_matching_jobs
 gopuff	no_matching_jobs
 gotogroup	http_404
 goswift	no_matching_jobs
