@@ -1,8 +1,32 @@
 {
-  "generated_at": "2026-12-29T19:59:49.028108+00:00",
+  "generated_at": "2026-12-30T01:19:28.210983+00:00",
   "timezone": "America/Chicago",
-  "count": 3,
+  "count": 5,
   "jobs": [
+    {
+      "source": "greenhouse",
+      "job_id": "8967979002",
+      "title": "Specialist Solutions Architect - Data Engineering (Digital Native Business)",
+      "company": "databricks",
+      "location": "United States",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8967979002",
+      "posted_at": "2026-12-29T22:28:51+00:00",
+      "first_seen_at": "2026-12-30T01:10:43.495790+00:00",
+      "last_seen_at": "2026-12-30T01:19:28.202155+00:00",
+      "score": 1
+    },
+    {
+      "source": "lever",
+      "job_id": "8b483b27-3d7e-4898-b1c9-f69ac3745ed5",
+      "title": "Data Engineer",
+      "company": "allegiantair",
+      "location": "Las Vegas, NV",
+      "url": "https://jobs.lever.co/allegiantair/8b483b27-3d7e-4898-b1c9-f69ac3745ed5",
+      "posted_at": "2026-12-29T21:31:05.305000+00:00",
+      "first_seen_at": "2026-12-30T01:10:46.179076+00:00",
+      "last_seen_at": "2026-12-30T01:19:28.202155+00:00",
+      "score": 5
+    },
     {
       "source": "lever",
       "job_id": "1191efd4-d1d2-4834-9347-d2d04d8efb22",
@@ -11,8 +35,8 @@
       "location": "Germantown, MD",
       "url": "https://jobs.lever.co/datalabusa/1191efd4-d1d2-4834-9347-d2d04d8efb22",
       "posted_at": "2026-12-29T18:34:43.082000+00:00",
-      "first_seen_at": "2026-12-29T19:51:44.694447+00:00",
-      "last_seen_at": "2026-12-29T19:59:49.017111+00:00",
+      "first_seen_at": "2026-12-30T01:11:43.457893+00:00",
+      "last_seen_at": "2026-12-30T01:19:28.202155+00:00",
       "score": 1
     },
     {
@@ -23,8 +47,8 @@
       "location": "Dallas, TX",
       "url": "https://jobs.lever.co/emburse/c20a55df-0ad4-4ff7-8988-70e54bd60f2c",
       "posted_at": "2026-12-29T17:07:50.716000+00:00",
-      "first_seen_at": "2026-12-29T19:53:05.228732+00:00",
-      "last_seen_at": "2026-12-29T19:59:49.017111+00:00",
+      "first_seen_at": "2026-12-30T01:11:49.456198+00:00",
+      "last_seen_at": "2026-12-30T01:19:28.202155+00:00",
       "score": 0
     },
     {
@@ -35,8 +59,8 @@
       "location": "Remote REMOTE us",
       "url": "https://api.smartrecruiters.com/v1/companies/sgs/postings/744000169240421",
       "posted_at": "2026-12-29T14:36:34.497000+00:00",
-      "first_seen_at": "2026-12-29T19:59:21.047481+00:00",
-      "last_seen_at": "2026-12-29T19:59:49.017111+00:00",
+      "first_seen_at": "2026-12-30T01:11:43.458302+00:00",
+      "last_seen_at": "2026-12-30T01:19:28.202155+00:00",
       "score": 3
     }
   ]
