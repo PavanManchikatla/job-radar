@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T23:36:58.627762+00:00",
+  "generated_at": "2026-12-31T01:01:21.632406+00:00",
   "timezone": "America/Chicago",
   "count": 5,
   "jobs": [
@@ -11,8 +11,8 @@
       "location": "United States",
       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8967979002",
       "posted_at": "2026-12-29T22:28:51+00:00",
-      "first_seen_at": "2026-12-30T23:28:14.574415+00:00",
-      "last_seen_at": "2026-12-30T23:36:58.613374+00:00",
+      "first_seen_at": "2026-12-31T00:52:39.232664+00:00",
+      "last_seen_at": "2026-12-31T01:01:21.615092+00:00",
       "score": 1
     },
     {
@@ -23,8 +23,8 @@
       "location": "Las Vegas, NV",
       "url": "https://jobs.lever.co/allegiantair/8b483b27-3d7e-4898-b1c9-f69ac3745ed5",
       "posted_at": "2026-12-29T21:31:05.305000+00:00",
-      "first_seen_at": "2026-12-30T23:28:40.244570+00:00",
-      "last_seen_at": "2026-12-30T23:36:58.613374+00:00",
+      "first_seen_at": "2026-12-31T00:52:40.448298+00:00",
+      "last_seen_at": "2026-12-31T01:01:21.615092+00:00",
       "score": 5
     },
     {
@@ -35,8 +35,8 @@
       "location": "Germantown, MD",
       "url": "https://jobs.lever.co/datalabusa/1191efd4-d1d2-4834-9347-d2d04d8efb22",
       "posted_at": "2026-12-29T18:34:43.082000+00:00",
-      "first_seen_at": "2026-12-30T23:29:15.739998+00:00",
-      "last_seen_at": "2026-12-30T23:36:58.613374+00:00",
+      "first_seen_at": "2026-12-31T00:53:10.903885+00:00",
+      "last_seen_at": "2026-12-31T01:01:21.615092+00:00",
       "score": 1
     },
     {
@@ -47,8 +47,8 @@
       "location": "Dallas, TX",
       "url": "https://jobs.lever.co/emburse/c20a55df-0ad4-4ff7-8988-70e54bd60f2c",
       "posted_at": "2026-12-29T17:07:50.716000+00:00",
-      "first_seen_at": "2026-12-30T23:29:11.545825+00:00",
-      "last_seen_at": "2026-12-30T23:36:58.613374+00:00",
+      "first_seen_at": "2026-12-31T00:53:32.550046+00:00",
+      "last_seen_at": "2026-12-31T01:01:21.615092+00:00",
       "score": 0
     },
     {
@@ -59,8 +59,8 @@
       "location": "Remote REMOTE us",
       "url": "https://api.smartrecruiters.com/v1/companies/sgs/postings/744000169240421",
       "posted_at": "2026-12-29T14:36:34.497000+00:00",
-      "first_seen_at": "2026-12-30T23:29:13.335844+00:00",
-      "last_seen_at": "2026-12-30T23:36:58.613374+00:00",
+      "first_seen_at": "2026-12-31T00:53:35.228291+00:00",
+      "last_seen_at": "2026-12-31T01:01:21.615092+00:00",
       "score": 3
     }
   ]
