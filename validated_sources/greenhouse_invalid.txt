@@ -128,7 +128,6 @@ heroku	http_404
 cloudfoundry	http_404
 fly.io	http_404
 railway	http_404
-elastic	no_matching_jobs
 replit	http_404
 codesandbox	http_404
 glitch	http_404

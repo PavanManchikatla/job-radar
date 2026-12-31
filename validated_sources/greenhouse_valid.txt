@@ -7,3 +7,4 @@ stackblitz
 gitlab
 wrike
 dataiku
+elastic
