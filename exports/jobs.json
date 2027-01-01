@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T01:20:02.054628+00:00",
+  "generated_at": "2027-01-01T12:18:23.477044+00:00",
   "timezone": "America/Chicago",
   "count": 6,
   "jobs": [
@@ -10,9 +10,9 @@
       "company": "databricks",
       "location": "United States",
       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8967979002",
-      "posted_at": "2026-12-31T23:14:10+00:00",
-      "first_seen_at": "2027-01-01T01:11:19.055718+00:00",
-      "last_seen_at": "2027-01-01T01:20:02.037598+00:00",
+      "posted_at": "2027-01-01T08:30:54+00:00",
+      "first_seen_at": "2027-01-01T12:09:39.277563+00:00",
+      "last_seen_at": "2027-01-01T12:18:23.466794+00:00",
       "score": 1
     },
     {
@@ -22,9 +22,9 @@
       "company": "databricks",
       "location": "United States",
       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8410762002",
-      "posted_at": "2026-12-31T22:12:07+00:00",
-      "first_seen_at": "2027-01-01T01:11:19.055718+00:00",
-      "last_seen_at": "2027-01-01T01:20:02.037598+00:00",
+      "posted_at": "2027-01-01T07:30:16+00:00",
+      "first_seen_at": "2027-01-01T12:09:39.277563+00:00",
+      "last_seen_at": "2027-01-01T12:18:23.466794+00:00",
       "score": 1
     },
     {
@@ -35,8 +35,8 @@
       "location": "Las Vegas, NV",
       "url": "https://jobs.lever.co/allegiantair/8b483b27-3d7e-4898-b1c9-f69ac3745ed5",
       "posted_at": "2026-12-29T21:31:05.305000+00:00",
-      "first_seen_at": "2027-01-01T01:11:21.363741+00:00",
-      "last_seen_at": "2027-01-01T01:20:02.037598+00:00",
+      "first_seen_at": "2027-01-01T12:09:41.300515+00:00",
+      "last_seen_at": "2027-01-01T12:18:23.466794+00:00",
       "score": 5
     },
     {
@@ -47,8 +47,8 @@
       "location": "Germantown, MD",
       "url": "https://jobs.lever.co/datalabusa/1191efd4-d1d2-4834-9347-d2d04d8efb22",
       "posted_at": "2026-12-29T18:34:43.082000+00:00",
-      "first_seen_at": "2027-01-01T01:11:52.046401+00:00",
-      "last_seen_at": "2027-01-01T01:20:02.037598+00:00",
+      "first_seen_at": "2027-01-01T12:10:27.870987+00:00",
+      "last_seen_at": "2027-01-01T12:18:23.466794+00:00",
       "score": 1
     },
     {
@@ -59,8 +59,8 @@
       "location": "Dallas, TX",
       "url": "https://jobs.lever.co/emburse/c20a55df-0ad4-4ff7-8988-70e54bd60f2c",
       "posted_at": "2026-12-29T17:07:50.716000+00:00",
-      "first_seen_at": "2027-01-01T01:12:22.959105+00:00",
-      "last_seen_at": "2027-01-01T01:20:02.037598+00:00",
+      "first_seen_at": "2027-01-01T12:10:41.345867+00:00",
+      "last_seen_at": "2027-01-01T12:18:23.466794+00:00",
       "score": 0
     },
     {
@@ -71,8 +71,8 @@
       "location": "Remote REMOTE us",
       "url": "https://api.smartrecruiters.com/v1/companies/sgs/postings/744000169240421",
       "posted_at": "2026-12-29T14:36:34.497000+00:00",
-      "first_seen_at": "2027-01-01T01:12:19.055581+00:00",
-      "last_seen_at": "2027-01-01T01:20:02.037598+00:00",
+      "first_seen_at": "2027-01-01T12:10:38.456125+00:00",
+      "last_seen_at": "2027-01-01T12:18:23.466794+00:00",
       "score": 3
     }
   ]
