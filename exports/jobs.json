@@ -1,8 +1,20 @@
 {
-  "generated_at": "2027-01-02T05:00:09.395349+00:00",
+  "generated_at": "2027-01-02T15:12:40.595149+00:00",
   "timezone": "America/Chicago",
-  "count": 2,
+  "count": 3,
   "jobs": [
+    {
+      "source": "jobicy",
+      "job_id": "174634",
+      "title": "Senior Software Engineer, AI Engineer",
+      "company": "TRM Labs",
+      "location": "Canada,  USA",
+      "url": "https://jobicy.com/jobs/174634-senior-software-engineer-ai-engineer",
+      "posted_at": "2027-01-02T10:40:53+00:00",
+      "first_seen_at": "2027-01-02T15:04:55.346215+00:00",
+      "last_seen_at": "2027-01-02T15:12:40.585646+00:00",
+      "score": 0
+    },
     {
       "source": "greenhouse",
       "job_id": "8967979002",
@@ -11,8 +23,8 @@
       "location": "United States",
       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8967979002",
       "posted_at": "2027-01-02T00:54:34+00:00",
-      "first_seen_at": "2027-01-02T04:51:28.609196+00:00",
-      "last_seen_at": "2027-01-02T05:00:09.388175+00:00",
+      "first_seen_at": "2027-01-02T15:03:52.110861+00:00",
+      "last_seen_at": "2027-01-02T15:12:40.585646+00:00",
       "score": 1
     },
     {
@@ -23,8 +35,8 @@
       "location": "United States",
       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8410762002",
       "posted_at": "2027-01-01T23:52:15+00:00",
-      "first_seen_at": "2027-01-02T04:51:28.609196+00:00",
-      "last_seen_at": "2027-01-02T05:00:09.388175+00:00",
+      "first_seen_at": "2027-01-02T15:03:52.110861+00:00",
+      "last_seen_at": "2027-01-02T15:12:40.585646+00:00",
       "score": 1
     }
   ]
