@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T22:05:46.638819+00:00",
+  "generated_at": "2027-01-02T05:00:09.395349+00:00",
   "timezone": "America/Chicago",
   "count": 2,
   "jobs": [
@@ -10,9 +10,9 @@
       "company": "databricks",
       "location": "United States",
       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8967979002",
-      "posted_at": "2027-01-01T08:30:54+00:00",
-      "first_seen_at": "2027-01-01T21:57:02.103571+00:00",
-      "last_seen_at": "2027-01-01T22:05:46.626426+00:00",
+      "posted_at": "2027-01-02T00:54:34+00:00",
+      "first_seen_at": "2027-01-02T04:51:28.609196+00:00",
+      "last_seen_at": "2027-01-02T05:00:09.388175+00:00",
       "score": 1
     },
     {
@@ -22,9 +22,9 @@
       "company": "databricks",
       "location": "United States",
       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8410762002",
-      "posted_at": "2027-01-01T07:30:16+00:00",
-      "first_seen_at": "2027-01-01T21:57:02.103571+00:00",
-      "last_seen_at": "2027-01-01T22:05:46.626426+00:00",
+      "posted_at": "2027-01-01T23:52:15+00:00",
+      "first_seen_at": "2027-01-02T04:51:28.609196+00:00",
+      "last_seen_at": "2027-01-02T05:00:09.388175+00:00",
       "score": 1
     }
   ]
